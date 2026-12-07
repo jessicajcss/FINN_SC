@@ -272,7 +272,7 @@ def chapters(lang):
                  "seasons (Spearman ρ = −0.68 with fire-season precipitation).</li>"
                  "<li><b>Recurrence on the highland grasslands.</b> Fire returns to the same places: 53.6% of the 2 km cells "
                  "dominated by grassland burned in at least 7 of 14 years, mostly on the Serrana plateau.</li>"
-                 "<li><b>Methodological choices rival the years.</b> Adding VIIRS raised CO<sub>2</sub> by 40% to 56%. For the same "
+                 "<li><b>Methodological choices rival the years.</b> Adding VIIRS raised CO<sub>2</sub> by 40% to 56%. For nearly the same "
                  "2020 MODIS detections, FINN v1.5 gave 2.8 times the FINN v2.5 CO<sub>2</sub>. A tropical forest class would "
                  "multiply the FINN v2.5 CO<sub>2</sub> by 2.4 to 2.7. FINN burned area exceeded the mapped burned area by median "
                  "factors of 17 (MapBiomas Fire) and 34 (MODIS MCD64A1).</li>"
@@ -285,7 +285,7 @@ def chapters(lang):
                  "<li><b>Recorrência nos campos de altitude.</b> O fogo volta aos mesmos lugares: 53,6% das células de 2 km "
                  "dominadas por campo queimaram em pelo menos 7 de 14 anos, sobretudo no planalto da Serrana.</li>"
                  "<li><b>Escolhas metodológicas rivalizam com os anos.</b> Incluir o VIIRS elevou o CO<sub>2</sub> em 40% a 56%. "
-                 "Para as mesmas detecções MODIS de 2020, o FINN v1.5 deu 2,8 vezes o CO<sub>2</sub> do FINN v2.5. Uma classe de "
+                 "Para praticamente as mesmas detecções MODIS de 2020, o FINN v1.5 deu 2,8 vezes o CO<sub>2</sub> do FINN v2.5. Uma classe de "
                  "floresta tropical multiplicaria o CO<sub>2</sub> do FINN v2.5 por 2,4 a 2,7. A área queimada do FINN superou a área "
                  "mapeada por fatores medianos de 17 (MapBiomas Fogo) e 34 (MODIS MCD64A1).</li>"
                  "<li><b>Estimativas anteriores contam focos presumidos.</b> O FINN v1.5 acrescenta uma cópia com metade do tamanho de "
@@ -344,12 +344,12 @@ def chapters(lang):
               + ("<h2>3.3 The FINN equation</h2>" if E else "<h2>3.3 A equação do FINN</h2>") + svg_equation(lang)
               + ("<p>For each detection, FINN assigns a burned area (A) from the pixel and the vegetation map, the fuel loading (B) "
                  "and the fraction burned (CF) of the vegetation type, and an emission factor (EF) for each compound (Wiedinmyer et "
-                 "al., 2011, 2023). The vegetation types are six generic classes (GENVEG): grassland and savanna, woody savanna and "
-                 "shrubland, tropical forest, temperate forest, boreal forest and cropland.</p>" if E else
+                 "al., 2011, 2023). FINN v2.5 uses seven generic vegetation types (GENVEG codes 1 to 6 and 9): grassland and savanna, "
+                 "woody savanna and shrubland, tropical forest, temperate forest, boreal forest, temperate evergreen forest and cropland.</p>" if E else
                  "<p>Para cada detecção, o FINN atribui uma área queimada (A) a partir do pixel e do mapa de vegetação, a carga de "
                  "combustível (B) e a fração queimada (CF) do tipo de vegetação e um fator de emissão (EF) para cada composto "
-                 "(Wiedinmyer et al., 2011, 2023). Os tipos de vegetação são seis classes genéricas (GENVEG): campo e savana, savana "
-                 "arborizada e arbustos, floresta tropical, floresta temperada, floresta boreal e agricultura.</p>")
+                 "(Wiedinmyer et al., 2011, 2023). O FINN v2.5 usa sete tipos genéricos de vegetação (códigos GENVEG 1 a 6 e 9): campo e "
+                 "savana, savana arborizada e arbustos, floresta tropical, floresta temperada, floresta boreal, floresta temperada perenifólia e agricultura.</p>")
               + ("<h2>3.4 Record, detection and event</h2>" if E else "<h2>3.4 Registro, detecção e evento</h2>") + svg_units(lang)
               + B("key", L(lang, "key"),
                   "<p>Counts change by unit. In 2025: 8,581 records, 5,489 detections and 5,160 fire events (5,121 after the screening "
@@ -724,10 +724,10 @@ def chapters(lang):
     ch.append(dict(
         title="FINN v1.5, v2.5 and the other inventories" if E else "FINN v1.5, v2.5 e os outros inventários", minutes=10,
         **{"for": "inventory makers and modellers" if E else "quem faz inventários e modelagem"},
-        tldr=("<p>For the same 2020 detections, FINN v1.5 gives 2.82 times the FINN v2.5 CO<sub>2</sub>. The earlier state "
+        tldr=("<p>For nearly the same 2020 MODIS detections, FINN v1.5 gives 2.82 times the FINN v2.5 CO<sub>2</sub>. The earlier state "
               "inventory, BRAIN and Teixeira et al. (2025) used FINN v1.5 with its next-day continuations; removing them lowers "
               "their totals by 27.0% to 32.4% per year.</p>" if E else
-              "<p>Para as mesmas detecções de 2020, o FINN v1.5 dá 2,82 vezes o CO<sub>2</sub> do FINN v2.5. O inventário estadual "
+              "<p>Para praticamente as mesmas detecções MODIS de 2020, o FINN v1.5 dá 2,82 vezes o CO<sub>2</sub> do FINN v2.5. O inventário estadual "
               "anterior, o BRAIN e Teixeira et al. (2025) usaram o FINN v1.5 com suas continuações no dia seguinte; removê-las reduz "
               "seus totais em 27,0% a 32,4% por ano.</p>"),
         learn=(["decompose the difference between versions", "compare an external inventory fairly"] if E else

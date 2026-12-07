@@ -56,11 +56,11 @@ GROUPS = [  # key, class ids, colour (MapBiomas C10), PT label, EN label
 ]
 TXT = {
     'pt': dict(out='Fig01_study_area_pt.png', lon='Longitude (°)', lat='Latitude (°)', legend=f'Uso e cobertura do solo, {YEAR}\n(% da área classificada do Estado)',
-               sa='América do Sul', ocean='Oceano Atlântico', capital='Capital', city='Município (sede aproximada)', meso='Limite de mesorregião',
+               sa='América do Sul', ocean='Oceano Atlântico', capital='Capital', city='Sede municipal\n(localização aproximada)', meso='Limite de mesorregião',
                PR='PR', RS='RS', AR='ARGENTINA', BR='BRASIL',
                note=f'Uso e cobertura do solo: MapBiomas, Coleção {COLL} ({YEAR}). Limites: IBGE (municípios e UF de 2024; América do Sul de 2021).\nMesorregiões: agregação dos municípios. Coordenadas geográficas, SIRGAS 2000.'),
     'en': dict(out='Fig01_study_area_en.png', lon='Longitude (°)', lat='Latitude (°)', legend=f'Land use and land cover, {YEAR}\n(% of the classified state area)',
-               sa='South America', ocean='Atlantic Ocean', capital='State capital', city='Municipality (approximate seat)', meso='Mesoregion boundary',
+               sa='South America', ocean='Atlantic Ocean', capital='State capital', city='Municipal seat\n(approximate location)', meso='Mesoregion boundary',
                PR='PR', RS='RS', AR='ARGENTINA', BR='BRAZIL',
                note=f'Land use and land cover: MapBiomas, Collection {COLL} ({YEAR}). Boundaries: IBGE (2024; South America, 2021).\nMesoregions: aggregation of municipalities. Geographic coordinates, SIRGAS 2000.'),
 }

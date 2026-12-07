@@ -1,5 +1,134 @@
 # Changelog
 
+## 2026-12-07 (ES&T manuscript v6, Supporting Information v3)
+
+* `python/analysis/a23_est_v6_review.py` (new; in `run_analysis.py` after a20): the values added to the ES&T manuscript
+  v6 and SI v3. (A) counting units by FINN version, `units_by_version.csv`: detections per event 1.16-1.21 in v2.5
+  (2012-2021) and 1.06 in v2.5.1 (2022-2025); (B) persistent thermal anomalies by municipality,
+  `screening_by_municipality.csv` (Siderópolis 0.05-0.11 % of the annual CO2; 2020: 2.50 %); (C) CO from May to December by
+  year and product, `co_may_dec_by_year.csv` (FINN v2.5 MODIS 2003-2018: 0.08-0.62 Tg); (D) precipitation of each
+  mesoregion against the State and mesoregion totals, `climate_mesoregion_correlations.csv`; (E) shares from the
+  MapBiomas Fire report 2025; (F) values already in a11/a12 tables, repeated with their source. Log
+  `results/logs/a23_est_v6_review.txt`. Test `tests/test_est_v6.py`. The five new files are in `results/MANIFEST.sha256`;
+  the other 107 files are unchanged (`tools/verify_manifest.py`: 112 OK).
+* `data/external/era5land_SC_mesoregions_monthly_2012_2025.csv` and `data/external/mapbiomas_fogo_raf2025_values.csv`
+  (new; `docs/provenance.md`, section 13).
+* `gee/era5land_SC_mesoregions_monthly.ipynb` and `gee/mapbiomas_lulc_annual_2012_2025.ipynb` (new): ERA5-Land by
+  mesoregion; the 14 annual maps of 2012-2025 of the most recent MapBiomas collection in Earth Engine (Collection 11.0
+  on 2026-12-07). `python/analysis/a22_recurrence_yearpaired.py` (new): recurrence of a13 with those maps (fixed 2019
+  and 2025 maps, modal class, year-paired cell-years; 20 km block bootstrap). Tested with the Collection 10 maps in
+  place of Collection 11 (it reproduced the a13 selection ratios); `run_analysis.py` runs it only when the 14 `.npz`
+  files exist.
+* `tools/toc_est_v6/` (new): the two TOC graphics drawn for the ES&T revision (notebook sketch, transparent with
+  `--no-paper`; realistic and watercolour scene).
+* `docs/results_map.md` and `.pt-BR.md`: new section for the ES&T v6 values. `README.md` and `.pt-BR.md`: a01-a23.
+  Nothing else in the pipeline changed.
+
+## 2026-11-18 (ES&T v7 round): figure of the 2024-2025 NRT gap; Figure 4 of the ES&T paper in the style of Figure S4
+
+* `python/analysis/figures_gap_v12.py` (new): daily CO2 of 2024 and 2025 on the 753 cells of 0.1 degree entirely inside
+  Santa Catarina (NRT records and final FINNv2.9.1 grids; days without an NRT file shaded) and annual CO2 by product,
+  2012-2025, with the 2024 and 2025 totals expected with the missing days filled. Reads only
+  `results/FINN_check/out_v291/gridded_daily.csv`, `gridded_series_2012_2025.csv` and
+  `results/FINN_check/v9_analysis/expected_totals_2024_2025.csv` and `nrt_vs_v291_daily_agreement.csv` (checked
+  against them: 40 and 2 missing days, 15.0% and 0.9% of the FINNv2.9.1 CO2 on those days, daily r 0.993 and 0.991).
+  `en`, `pt` and `ems` versions (ES&T SI Figure S5, article Figure 10, report Figura 8, EM&S Fig. 5).
+* `python/analysis/figures_est_v12.py` (new): the three main-text figures of the ES&T paper (from figures_est_v10)
+  and `maps_s4`, Figure 4 in the style of Figure S4 (five Fisher-Jenks classes, ColorBrewer ramps, hatched
+  municipalities without records; kernel density classed by an exact weighted Fisher-Jenks on the 1 km pixels).
+  Nothing else in the pipeline changed.
+
+## 2026-11-18 (FINNv2.9.1 caution)
+
+* FINNv2.9.1 stays available in the code with a caution: `README.md`, `README.pt-BR.md`, the "Choose the FINN product"
+  markdown cell of `notebooks/FINN_SC_Python.ipynb` and `FINN_SC_R.ipynb`, `notebooks/finn_check/README.md` and the
+  introduction of `notebooks/finn_check/FINN_2024_2025_NRT_vs_v291_colab.ipynb` (`build_nb3.py`; code cells unchanged)
+  now state that FINNv2.9.1 is not a continuation of the files of 2012-2023 or of the NRT files (newer model code:
+  0.84 times the CO2 of the final FINN v2.5.1 files over Santa Catarina for January-April 2024, from the same
+  detections; no GEOS-Chem file; columns and units not checked) and that the change of version must be reported.
+  The pipeline itself still reads the NRT files for 2024-2025. In the R package open.burning.finnr,
+  `finn_catalogue(version = "v2.9.1")` and `finn_read()` list and read the FINNv2.9.1 archives with a warning.
+
+## 2026-11-18 (article v9): missing NRT days of 2024-2025, expected totals and comparison with FINNv2.9.1
+
+* `python/analysis/a21_v9_nrt_gaps.py` (new): days without an NRT file by month; share of each annual total on the
+  same calendar dates in the other 13 MODIS+VIIRS years (screened events, area, ten species); the same share from
+  the FINNv2.9.1 grids (gases of the grids); expected 2024-2025 totals as observed / (1 - share); changes 2023-2025;
+  FINN/MapBiomas ratio of 2024; municipal events of 2024; Mann-Kendall tests with 2024-2025 filled, replaced by the
+  FINNv2.9.1 CO2, or removed; day-by-day agreement between the NRT records and the FINNv2.9.1 grids; January-April
+  2024 final v2.5.1 / NRT ratios. Outputs in `results/FINN_check/v9_analysis/` (9 CSV files), log
+  `results/logs/a21_v9_nrt_gaps.txt`. Inputs already in the repository; nothing is downloaded. The pipeline and the
+  2012-2025 records are unchanged: the article v9 keeps the NRT values and reports these estimates alongside them.
+
+## 2026-11-18: NRT option in the walkthrough notebooks; FINNv2.9.1 per-fire archives; lab notebook
+
+* `notebooks/FINN_SC_Python.ipynb` and `FINN_SC_R.ipynb`: new cell "0b. Choose the FINN product" after the setup cell.
+  It lists the products by period and lets the user override `config/config.yml` for the session (`YEARS`,
+  `START_DATE`, `END_DATE`, `USE_NRT`). `USE_NRT` selects FINN v2.5.1 MODIS+VIIRS daily near-real-time files for any
+  year from 2024 on (`FINN2nrt_<year>/` or the root folder, both addresses tried); the cell stops with a message if a
+  year from 2024 on is asked with another version or sensor, or if `USE_NRT` is combined with a year before 2024.
+  Tested offline for 2024–2026 and date ranges across a year change (Python and R). No pipeline code changed.
+* `notebooks/finn_check/build_nb3.py` and `FINN_2024_2025_NRT_vs_v291_colab.ipynb` (as built): FINNv2.9.1, released in
+  2026 after the NRT files used by FINN_SC had been downloaded, distributes its per-fire files of 2024–2025 as yearly
+  `.tgz` archives (`<year>_eachfire_modisviirs/FINNv2.9.1_modvrs_{MOZART,SAPRC,base_FRP}_<year>.tgz`, and `_mod_` in
+  `<year>_eachfire_modis/`; no GEOS-Chem archive; GDEX folder listing saved in `results/FINN_check/out_v291/gdex_catalog.csv`).
+  The comparison of 17 Nov used the FINNv2.9.1 grids (route G). Route T can now download the archives, extract their
+  text members and read them (speciation order GEOS-Chem, `base_FRP`, MOZART, SAPRC; absent species listed and left out
+  of the comparisons). Tested offline only (`tests/make_tgz.py`, `tests/run_dl_tgz.log`, `tests/run_reuse_tgz.log`).
+  The executed copy of 17 Nov keeps the code and outputs of that run.
+* Same notebook, second version of 18 Nov 2026: `MECH_PREFERENCE = "auto"` reads the header of each archive (only its
+  first bytes, saved in `v291_archive_headers_<years>.csv`) and takes the speciation file that holds every species of
+  the article in every year (order GEOS-Chem, `base_FRP`, MOZART, SAPRC; otherwise the one with the most species);
+  the six MODIS+VIIRS archives of 2024–2025 seen in the GDEX listing of 17 Nov are written in `MANUAL_URLS`, so route T
+  does not depend on the folder listing; outputs go to `MyDrive/FINN_check/out_v291_perfire/` (the 17 Nov outputs in
+  `out_v291/` stay as they are). Tested offline only (`tests/run_dl_v18b.log`, `run_reuse_v18b.log`,
+  `run_reuse_noovl.log`, `run_dl_manual.log`). Previous version kept outside the repository copy.
+* `docs/finn_2024_2025_check.md` and `.pt-BR.md`: download date of the 2024 NRT files (30 May 2025); section "Update of
+  18 November 2026"; the folders `2024_FINNv2.7/` and `FINN2.9/` of the NCAR ACOM folder noted as not inspected.
+  `notebooks/finn_check/README.md` and `tests/README.md` updated.
+* `docs/lab_notebook.md` and `.pt-BR.md` (new): lab notebook in tutorial form (concepts, workflow, ten entries with
+  question, method, command, result and reading, open questions, glossary), with eight SVG figures per language in
+  `docs/lab_notebook/fig/` and PDFs `docs/lab_notebook/LAB_NOTEBOOK_FINN_SC_en.pdf`, `_pt.pdf`. Built by
+  `docs/lab_notebook/build_lab_notebook.py`, which reads every number from the tables of `results/` and
+  `data/external/`. README (EN, PT): new row in the documentation map.
+* No pipeline code, table, log or manifest entry changed.
+
+## 2026-11-17: checks of the 2024–2025 FINN files (manuscript v8.1, inventory Rev 08)
+
+* `notebooks/finn_check/` (new): two Colab notebooks and their builders, run by J. C. S. Silva on 17 Nov 2026, with the
+  executed copies. `FINN_2024_2025_check_colab.ipynb` rebuilds the 2024–2025 records from the 689 NCAR near-real-time
+  (NRT) daily files and reproduces the 17,567 FINN_SC records exactly; `FINN_2024_2025_NRT_vs_v291_colab.ipynb`
+  compares them with the final FINNv2.9.1 0.1° grids of NCAR GDEX (d312009). `tests/`: offline test on synthetic data.
+* `results/FINN_check/` (new; outside `MANIFEST.sha256`, produced in Colab): `out/`, `out_v291/` (with `SUMMARY.md`) and
+  `gap_analysis/` (`gap_2024_2025.py`). Findings: no NRT file for 40 days of 2024 and 2 days of 2025; on the cells
+  entirely inside the state, FINNv2.9.1 puts 15.0% of its 2024 CO2 on those days and gives 0.813 (2024) and 0.834 (2025)
+  times the NRT CO2 on the other days; state CO2 3.542 Mt (2024) and 2.992 Mt (2025) against 3.677 and 3.555 Mt in
+  FINN_SC; gridded FINN v2.5 CO2 of 2012–2023 within 1.000–1.003 of the FINN_SC records on the same cells.
+* `docs/finn_2024_2025_check.md` and `.pt-BR.md` (new): why and how the checks were run, results, consequences for the
+  manuscripts and the report, what was not checked. README (EN, PT): new row in the documentation map.
+* `python/finn_sc/download.py` unchanged: it prints `skipped (not available / too small)` for a missing daily file and
+  continues, which is why the 42 missing days did not stop the pipeline; `results/FINN_check/out/nrt_coverage.csv`
+  lists them.
+* No pipeline code, table, log or manifest entry changed; the 2024–2025 records stay NRT-based and are described as
+  provisional in the texts.
+
+## 2026-11-16: manuscript v8 (review of P. Teles, 14 Nov 2026)
+
+* `tools/study_area_map.py`: legend label of the municipal points changed from "Municipality (approximate seat)" /
+  "Município (sede aproximada)" to "Municipal seat (approximate location)" / "Sede municipal (localização aproximada)",
+  in two lines so that the legend does not overlap the axis (layout check: no overlaps). Figure 1 regenerated
+  (`Fig01_study_area_en.png`, `_pt.png`, `_2019_pt.png`, `_2019_en.png`); `landcover2019_mesoregion.csv` and
+  `landcover2023_mesoregion.csv` unchanged.
+* `python/analysis/figures_est_v8.py` (new): TOC graphic of the ES&T version v8 (`results/figures/TOC_graphic_est_v8.png`),
+  same values as `figures_est_v72.py`; the version row reads "nearly the same MODIS detections" (2,716 FINN v1.5 and
+  2,689 FINN v2.5 detections, 97.8% matched within 2 km).
+* Tutorial (`docs/tutorial_v2/content.py`, PDFs rebuilt): "the same 2020 detections" now reads "nearly the same 2020 MODIS
+  detections" in the highlights and in the FINN v1.5 chapter (EN and PT).
+* Identifier check used in the v8 text (no code change): in `data/derived/finn_sc_records_2003_2025.csv.gz`, 99.997% of
+  the year-day-FIREID combinations have one coordinate (100% in MODIS+VIIRS) and 16.7% of the year-day-POLYID
+  combinations group 2 to 17 FIREIDs (11.1% in MODIS+VIIRS), the reverse of the convention described in the FINN README.
+* Tables, logs and manifest unchanged (`tools/verify_manifest.py`: OK 107); 96 tests pass.
+
 ## 2026-11-11: FINN v1.5 2002, 2016 and 2017 from the NCAR annual files; 2002 address; ES&T figure resolution
 
 * `tools/finn15_raw_to_grid.py` (new): cuts a FINN v1.5 GEOS-Chem annual file of NCAR to the SC grid box and converts it to

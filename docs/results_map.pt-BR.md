@@ -48,6 +48,19 @@ da última coluna (`python -m pytest -q tests`). As tabelas ficam em `results/ta
 | Figura da área de estudo: percentuais de uso e cobertura do solo em 2019 (formação florestal 40,2%, mosaico de usos 17,3%, lavouras temporárias 13,2%, silvicultura 10,5%, pastagem 9,9%, formação campestre 5,2%, área urbanizada 1,9%) | M Figura 1, 2.1 | `tools/study_area_map.py` | `data/external/mapbiomas_c10_lulc2019_SC_class_areas.csv` | `test_round5.py::test_study_area_land_cover_shares` |
 | Uso e cobertura do solo por mesorregião, 2019 (Serrana: 97,7% da formação campestre do Estado, 21,6% de sua área; 37,5% da silvicultura; Oeste: 45,3% das lavouras temporárias e 41,3% do mosaico de usos; formação florestal em 62,1% da Grande Florianópolis e 53,9% do Vale do Itajaí) | M 2.1 | `tools/study_area_map.py` | `results/tables/landcover2019_mesoregion.csv` | `test_round5.py::test_study_area_mesoregion_land_cover` |
 
+## Manuscrito v6 da ES&T e Supporting Information v3 (07/12/2026)
+
+| Resultado | Onde está publicado | Script | Saída | Teste |
+|---|---|---|---|---|
+| Detections per event 1.16–1.21 (FINN v2.5, 2012–2021) and 1.06 (v2.5.1, 2022–2025); 96 536 FIREIDs, none with more than one coordinate; 9 287 of 83 512 POLYIDs (11.1 %) with 2 to 17 FIREIDs | ES&T Counting Units; SI opening note | `a23_est_v6_review.py` (A) | `units_by_version.csv` | `test_est_v6.py::test_units_by_version` |
+| Siderópolis 0.05–0.11 % of the annual CO₂ (28, 21, 20, 41, 39 events, 2021–2025); 2020: 2.50 % (Ponte Alta do Norte 1.97, Timbó Grande 0.35, Campo Belo do Sul 0.18 %) | ES&T Counting Units; SI S6 | `a23_est_v6_review.py` (B) | `screening_by_municipality.csv` | `test_est_v6.py::test_screening_by_municipality` |
+| CO from May to December, FINN v2.5 MODIS, 2003–2018: 0.08–0.62 Tg (2015, 2003) | ES&T Interannual Variability | `a23_est_v6_review.py` (C) | `co_may_dec_by_year.csv` | `test_est_v6.py::test_co_may_dec` |
+| Precipitation of each mesoregion vs State and mesoregion totals (Spearman, Holm) | SI S19 (a incluir) | `a23_est_v6_review.py` (D) | `climate_mesoregion_correlations.csv` | `test_est_v6.py::test_climate_mesoregions` |
+| MapBiomas Fire 2025: Santa Catarina 161 km², 7.4 % of the Atlantic Forest, 0.13 % of Brazil, 21st of 27, −26 % vs 1985–2025 mean; 2020→2023 −28 % (Atlantic Forest), −22 % (Brazil); Atlantic Forest 2024 largest since 1985 | ES&T Interannual Variability | `a23_est_v6_review.py` (E) | `data/external/mapbiomas_fogo_raf2025_values.csv` | `test_est_v6.py::test_raf2025_and_other_tables` |
+| MCD64A1 = 32–78 % of the MapBiomas area per year, r = 0.87; largest FINN area of 2020: Lages 407 km² (9.8 %) | ES&T Burned-Area Term, Table 1 note; SI S18 | `a12_gee_review_outputs.py`, `a11_coauthor_review.py` | `mcd64a1_comparison_summary.csv`, `max_area_2020.csv` | `test_est_v6.py::test_raf2025_and_other_tables` |
+| Recurrence with the annual MapBiomas maps (Collection 11; fixed 2019 and 2025 maps, modal class, year-paired cell-years) | SI S22 (pendente) | `a22_recurrence_yearpaired.py` (precisa dos 14 arquivos `.npz`) | `recurrence_yearpaired_*.csv` | — |
+| TOC graphics (notebook sketch; realistic and watercolour scene) | ES&T TOC (options) | `tools/toc_est_v6/toc_caderno.py`, `toc_aquarela.py` | PNG (fora de `results/`) | — |
+
 ## Comparação com o BRAIN, 2019 e 2020 (notebook e ferramenta, fora do `run_analysis.py`)
 
 | Resultado | Onde é publicado | Notebook ou ferramenta | Saída em `results/` |

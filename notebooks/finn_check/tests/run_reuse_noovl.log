@@ -1,0 +1,393 @@
+
+######## cell 2 (0s)
+
+######## cell 4 (0s)
+
+######## cell 5 (1s)
+16 municipalities; CRS EPSG:4674 ; bbox [-53.1   -29.1   -48.9   -25.567]
+FINN_SC could not be cloned (private repository?): fatal: repository '/tmp/claude-0/-home-claude/205bd0e1-853a-5c2c-b6b9-36306d93baf9/scratchpad/nbtest3/no_such_repo' does not exist
+archived records: /tmp/claude-0/-home-claude/205bd0e1-853a-5c2c-b6b9-36306d93baf9/scratchpad/nbtest3/drive/FINN_check/inputs/finn_sc_records_2003_2025.csv.gz
+FINN_SC 2023: {'CO2': 3325478.180364, 'CO': 210361.9302385, 'PM25': 25161.99954, 'events_screened': 4940, 'area_km2': 2114.27041}
+
+######## cell 7 (1s)
+
+######## cell 9 (1s)
+
+######## cell 11 (1s)
+NRT records reused from /tmp/claude-0/-home-claude/205bd0e1-853a-5c2c-b6b9-36306d93baf9/scratchpad/nbtest3/drive/FINN_check/out
+NRT 2024: ID convention FIREID=detection (single coordinate per FIREID 100.0%, per POLYID 33.791%)
+NRT 2025: ID convention FIREID=detection (single coordinate per FIREID 100.0%, per POLYID 33.1%)
+NRT SC records by year: {2024: 11106, 2025: 13247} (FINN_SC: 8,986 and 8,581)
+Days without an NRT file: 42 (2024: 40, 2025: 2)
+
+######## cell 13 (1s)
+/tmp/claude-0/-home-claude/205bd0e1-853a-5c2c-b6b9-36306d93baf9/scratchpad/nbtest3/drive/FINN_check/gdex-download.ipynb: 20 FINN links
+/tmp/claude-0/-home-claude/205bd0e1-853a-5c2c-b6b9-36306d93baf9/scratchpad/nbtest3/drive/FINN_check/gdex-download__1_.py: 10 FINN links
+files listed at http://127.0.0.1:8765/gdex/d312009/
+folder listing: HTTP 200 for 7 of 86 addresses
+Text files and archives of text files found, by version and year:
+year     2023.0  2024.0  2025.0
+version                        
+2.9.1         1       2       2
+                                  name  year   mech                                         member  n_columns  n_species                             missing_species
+0    FINNv2.9.1_modvrs_MOZART_2024.tgz  2024    MOZ       out/FINNv2.9.1_modvrs_MOZART_2024.txt.gz         19         10                                            
+1  FINNv2.9.1_modvrs_base_FRP_2024.tgz  2024   base            FINNv2.9.1_modvrs_base_FRP_2024.txt         18          9                                        NMOC
+2     FINNv2.9.1_modvrs_SAPRC_2025.tgz  2025  SAPRC                                           None          0          0  CO2|CO|PM25|OC|NOXasNO|CH4|NH3|NMOC|BC|SO2
+3  FINNv2.9.1_modvrs_base_FRP_2025.tgz  2025   base  2025/FINNv2.9.1_modvrs_base_FRP_202501.txt.gz         18          9                                        NMOC
+Route T: speciation file chosen from the archive headers (v291_archive_headers_2024_2025.csv): base | holds all species in every year: False
+netCDF files known, by year and version:
+ver   2.5  2.9.1
+year            
+2023   10      0
+2024    0     10
+2025    0     10
+                                  base                     folder                                 name    year granularity cdate
+0  http://127.0.0.1:8765/gdex/d312009/  2024_eachfire_modisviirs/  FINNv2.9.1_modvrs_base_FRP_2024.tgz  2024.0      annual      
+1  http://127.0.0.1:8765/gdex/d312009/  2025_eachfire_modisviirs/  FINNv2.9.1_modvrs_base_FRP_2025.tgz  2025.0      annual      
+Route T: FINNv2.9.1 text files selected for 2024-2025: 2 - FINNv2.9.1_modvrs_base_FRP_2024.tgz, FINNv2.9.1_modvrs_base_FRP_2025.tgz
+Route G: netCDF files to read: 0 | 
+Years <= 2023 with v2.9.1 text files: [np.int64(2023)] | overlap year(s) for section 12: []
+
+######## cell 15 (1s)
+FINNv2.9.1_modvrs_base_FRP_2024.tgz: 1 text file(s) extracted, e.g. FINNv2.9.1_modvrs_base_FRP_2024.txt
+FINNv2.9.1_modvrs_base_FRP_2025.tgz: 12 text file(s) extracted, e.g. FINNv2.9.1_modvrs_base_FRP_202501.txt.gz
+  v2.9.1: 13/13 files
+done in 0.0 min; errors: 0
+v2.9.1 SC records: 28,379; exact duplicate rows removed: 0; by year: {2024: 15096, 2025: 13283}
+v2.9.1 2024: ID convention POLYID=detection (single coordinate per FIREID 33.525%, per POLYID 100.0%)
+  v2.9.1 2024: FIREID and POLYID swapped so that detections and events are counted as in FINN_SC
+v2.9.1 2025: ID convention FIREID=detection (single coordinate per FIREID 100.0%, per POLYID 33.093%)
+Species absent from the FINNv2.9.1 text files, left out of the comparisons: ['NMOC']
+
+######## cell 17 (2s)
+2024: v2.9.1 has global records on 366 of 366 days; days without any v2.9.1 record worldwide: 0 []
+2024: on the 40 days without an NRT file, v2.9.1 has global records on 40 days (median 108 rows/day, against 56 on the other days), and 3990 SC records with 2,811.4 kt CO2
+2025: v2.9.1 has global records on 365 of 365 days; days without any v2.9.1 record worldwide: 0 []
+2025: on the 2 days without an NRT file, v2.9.1 has global records on 2 days (median 48 rows/day, against 57 on the other days), and 36 SC records with 26.0 kt CO2
+
+######## cell 19 (2s)
+columns only in NRT: ['NMOC']
+columns only in v2.9.1: []
+v2.9.1 header: DAY, POLYID, FIREID, GENVEG, LATI, LONGI, AREA, BMASS, CO2, CO, CH4, NOXasNO, SO2, NH3, PM25, PM10, OC, BC
+Median implied emission factor (species / biomass burned), v2.9.1 over NRT, by FINN vegetation class:
+        n_NRT  n_v291  CO2   CO  PM25   OC  NOXasNO  CH4  NH3   BC  SO2
+GENVEG                                                                 
+1.0      4867    5706  0.9  0.9   0.9  0.9      0.9  0.9  0.9  0.9  0.9
+2.0      4983    5779  0.9  0.9   0.9  0.9      0.9  0.9  0.9  0.9  0.9
+3.0      4760    5561  0.9  0.9   0.9  0.9      0.9  0.9  0.9  0.9  0.9
+4.0      4888    5681  0.9  0.9   0.9  0.9      0.9  0.9  0.9  0.9  0.9
+9.0      4855    5652  0.9  0.9   0.9  0.9      0.9  0.9  0.9  0.9  0.9
+Implied emission factors of v2.9.1 within 0.8-1.25 of NRT for every species and vegetation class: same units and similar emission factors
+
+######## cell 21 (2s)
+year                                   2024          2025
+records_NRT                    1.110600e+04  1.324700e+04
+detections_NRT                 7.425000e+03  8.884000e+03
+events_NRT                     3.714000e+03  4.426000e+03
+points_NRT                     7.403000e+03  8.855000e+03
+area_km2_NRT                   4.155307e+03  4.940931e+03
+events_screened_NRT            3.518000e+03  4.213000e+03
+CO2_NRT                        8.705457e+06  1.049457e+07
+CO_NRT                         3.252929e+05  3.921460e+05
+PM25_NRT                       3.717633e+04  4.481668e+04
+OC_NRT                         1.342479e+04  1.618380e+04
+NOXasNO_NRT                    2.013718e+04  2.427570e+04
+CH4_NRT                        1.032676e+04  1.244908e+04
+NH3_NRT                        2.891492e+03  3.485742e+03
+BC_NRT                         1.910450e+03  2.303080e+03
+SO2_NRT                        4.647041e+03  5.602085e+03
+records_v291                   1.509600e+04  1.328300e+04
+detections_v291                1.008800e+04  8.905000e+03
+events_v291                    5.038000e+03  4.436000e+03
+points_v291                    1.004500e+04  8.876000e+03
+area_km2_v291                  5.648605e+03  4.954880e+03
+events_screened_v291           4.782000e+03  4.223000e+03
+CO2_v291                       1.064631e+07  1.104533e+07
+CO_v291                        3.978160e+05  4.127257e+05
+PM25_v291                      4.546469e+04  4.716866e+04
+OC_v291                        1.641780e+04  1.703313e+04
+NOXasNO_v291                   2.462671e+04  2.554969e+04
+CH4_v291                       1.262908e+04  1.310240e+04
+NH3_v291                       3.536142e+03  3.668673e+03
+BC_v291                        2.336380e+03  2.423945e+03
+SO2_v291                       5.683086e+03  5.896082e+03
+records_v291_over_NRT          1.359265e+00  1.002718e+00
+detections_v291_over_NRT       1.358653e+00  1.002364e+00
+events_v291_over_NRT           1.356489e+00  1.002259e+00
+events_screened_v291_over_NRT  1.359295e+00  1.002374e+00
+points_v291_over_NRT           1.356882e+00  1.002372e+00
+area_km2_v291_over_NRT         1.359371e+00  1.002823e+00
+CO2_v291_over_NRT              1.222947e+00  1.052480e+00
+CO_v291_over_NRT               1.222947e+00  1.052480e+00
+PM25_v291_over_NRT             1.222947e+00  1.052480e+00
+OC_v291_over_NRT               1.222947e+00  1.052480e+00
+NOXasNO_v291_over_NRT          1.222947e+00  1.052480e+00
+CH4_v291_over_NRT              1.222947e+00  1.052480e+00
+NH3_v291_over_NRT              1.222947e+00  1.052480e+00
+BC_v291_over_NRT               1.222947e+00  1.052480e+00
+SO2_v291_over_NRT              1.222947e+00  1.052480e+00
+   year  nrt_file_day  records  detections  events  points     area_km2  events_screened           CO2             CO          PM25            OC       NOXasNO           CH4          NH3           BC          SO2  \
+0  2024         False     3990        2663    1324    2642  1493.297435             1264  2.811403e+06  105052.438964  12005.993024   4335.497481   6503.246222   3334.998062   933.799457   616.974642  1500.749128   
+1  2024          True    11106        7425    3714    7403  4155.307173             3518  7.834911e+06  292763.587864  33458.695756  12082.306801  18123.460201   9294.082154  2602.343003  1719.405199  4182.336969   
+2  2025         False       36          21      10      21    13.948403               10  2.602519e+04     972.471444    111.139594     40.133742     60.200613     30.872109     8.644191     5.711340    13.892449   
+3  2025          True    13247        8884    4426    8855  4940.931447             4213  1.101930e+07  411753.269734  47057.516541  16992.992084  25489.488126  13071.532373  3660.029064  2418.233489  5882.189568   
+
+   pct_of_year_events_screened  pct_of_year_area_km2  pct_of_year_CO2  pct_of_year_CO  pct_of_year_PM25  
+0                    26.432455             26.436572        26.407292       26.407292         26.407292  
+1                    73.567545             73.563428        73.592708       73.592708         73.592708  
+2                     0.236798              0.281508         0.235622        0.235622          0.235622  
+3                    99.763202             99.718492        99.764378       99.764378         99.764378  
+2024: the days without an NRT file hold, in v2.9.1, 26.4% of the CO2, 26.4% of the screened events and 26.4% of the area (estimate from the other years: median 20.92%, IQR 12.11-23.82%, range 6.88-37.3%)
+2025: the days without an NRT file hold, in v2.9.1, 0.2% of the CO2, 0.2% of the screened events and 0.3% of the area
+2024, days covered by both: v2.9.1/NRT = 0.900 (CO2), 1.000 (screened events), 1.000 (area), 1.000 (detection points)
+2025, days covered by both: v2.9.1/NRT = 1.050 (CO2), 1.000 (screened events), 1.000 (area), 1.000 (detection points)
+2024, all days: CO2 NRT 8.705 Mt, v2.9.1 10.646 Mt (ratio 1.223); screened events 3518 vs 4782; area 4155.3 vs 5648.6 km2
+2025, all days: CO2 NRT 10.495 Mt, v2.9.1 11.045 Mt (ratio 1.052); screened events 4213 vs 4223; area 4940.9 vs 4954.9 km2
+    year  month  events_screened_NRT  events_screened_v291       CO2_NRT      CO2_v291  CO2_v291_over_NRT
+0   2024      1                  239                   239  5.794293e+05  5.214864e+05           0.900000
+1   2024      2                  216                   219  5.407215e+05  4.940929e+05           0.913766
+2   2024      3                  208                   208  5.279616e+05  4.751654e+05           0.900000
+3   2024      4                  266                   266  6.301129e+05  5.671016e+05           0.900000
+4   2024      5                  244                   244  6.162269e+05  5.546043e+05           0.900000
+5   2024      6                  220                   220  5.553357e+05  4.998021e+05           0.900000
+6   2024      7                  278                   827  6.687825e+05  1.785301e+06           2.669480
+7   2024      8                  888                  1146  2.218761e+06  2.608257e+06           1.175547
+8   2024      9                  271                   631  6.704500e+05  1.407349e+06           2.099112
+9   2024     10                  268                   268  6.581356e+05  5.923221e+05           0.900000
+10  2024     11                  176                   270  4.236164e+05  5.865008e+05           1.384509
+11  2024     12                  244                   244  6.159237e+05  5.543313e+05           0.900000
+12  2025      1                  239                   239  6.252770e+05  6.565408e+05           1.050000
+13  2025      2                  201                   201  4.648730e+05  4.881167e+05           1.050000
+14  2025      3                  207                   207  5.157631e+05  5.415513e+05           1.050000
+15  2025      4                  230                   238  5.899094e+05  6.409878e+05           1.086587
+16  2025      5                  223                   223  5.713804e+05  5.999494e+05           1.050000
+17  2025      6                  272                   272  6.829736e+05  7.171223e+05           1.050000
+18  2025      7                  568                   568  1.411067e+06  1.481621e+06           1.050000
+19  2025      8                 1055                  1055  2.636491e+06  2.768315e+06           1.050000
+20  2025      9                  502                   502  1.225601e+06  1.286881e+06           1.050000
+21  2025     10                  268                   268  7.005934e+05  7.356230e+05           1.050000
+22  2025     11                  223                   225  5.336055e+05  5.647281e+05           1.058325
+23  2025     12                  225                   225  5.370386e+05  5.638906e+05           1.050000
+   year           mesorregiao  events_screened_NRT       CO2_NRT  pct_events_NRT  events_screened_v291      CO2_v291  pct_events_v291
+0  2024  Grande Florianópolis                  895  2.563479e+06       25.440591                  1212  3.100782e+06        25.345044
+1  2024     Norte Catarinense                 1119  2.628122e+06       31.807845                  1478  3.121610e+06        30.907570
+2  2024               Serrana                 1504  3.513856e+06       42.751563                  2092  4.423923e+06        43.747386
+3  2025  Grande Florianópolis                 1101  3.033400e+06       26.133397                  1104  3.191766e+06        26.142553
+4  2025     Norte Catarinense                 1321  3.109372e+06       31.355329                  1326  3.279898e+06        31.399479
+5  2025               Serrana                 1791  4.351801e+06       42.511275                  1793  4.573663e+06        42.457968
+
+######## cell 23 (2s)
+final v2.5.1 Jan-Apr 2024: 200 122 files listed, 121 selected
+  final v2.5.1: 50/121 files
+  final v2.5.1: 100/121 files
+  final v2.5.1: 121/121 files
+final v2.5.1 2024: ID convention FIREID=detection (single coordinate per FIREID 100.0%, per POLYID 33.943%)
+
+######## cell 24 (3s)
+   month  points_final251_over_NRT  points_v291_over_final251  points_v291_over_NRT  area_km2_final251_over_NRT  area_km2_v291_over_final251  area_km2_v291_over_NRT  CO2_final251_over_NRT  CO2_v291_over_final251  \
+0    1.0                  0.980507                   1.019881              1.000000                    0.963654                     1.037717                1.000000               0.835351                1.077391   
+1    2.0                  1.006522                   1.010799              1.017391                    0.994635                     1.020712                1.015235               0.869795                1.050554   
+2    3.0                  0.982262                   1.018059              1.000000                    0.967090                     1.034030                1.000000               0.841234                1.069856   
+3    4.0                  0.979630                   1.020794              1.000000                    0.963193                     1.038214                1.000000               0.835558                1.077124   
+4    0.0                  0.986762                   1.017544              1.004073                    0.971666                     1.032874                1.003609               0.844947                1.069023   
+
+   CO2_v291_over_NRT  
+0           0.900000  
+1           0.913766  
+2           0.900000  
+3           0.900000  
+4           0.903267  
+Jan-Apr 2024 CO2: final v2.5.1 / NRT = 0.845 (detections: NRT -> final, same code); v2.9.1 / final v2.5.1 = 1.069 (code, same final detections); v2.9.1 / NRT = 0.903
+                                                      0
+points_final251                             1938.000000
+points_v291                                 1972.000000
+pct_final251_points_found_in_v291             99.226006
+pct_v291_points_found_in_final251             97.515213
+pct_final251_CO2_on_matched_points            99.258540
+pct_v291_CO2_on_matched_points                98.142572
+CO2_v291_over_final251_matched_points          1.057004
+median_point_CO2_ratio_v291_over_final251      1.034483
+median_point_area_ratio_v291_over_final251     1.000000
+                                                     0
+points_NRT                                 1964.000000
+points_final251                            1938.000000
+pct_NRT_points_found_in_final251             97.912424
+pct_final251_points_found_in_NRT             99.226006
+pct_NRT_CO2_on_matched_points                98.498854
+pct_final251_CO2_on_matched_points           99.258540
+CO2_final251_over_NRT_matched_points          0.851464
+median_point_CO2_ratio_final251_over_NRT      0.870000
+median_point_area_ratio_final251_over_NRT     1.000000
+Jan-Apr 2024 points: 99.2% of the final v2.5.1 points are in v2.9.1 and 97.5% of the v2.9.1 points are in final v2.5.1; on matched points v2.9.1/final v2.5.1 CO2 = 1.057 (median per point 1.034)
+Jan-Apr 2024 points: 97.9% of the NRT points are in final v2.5.1 and 99.2% of the final v2.5.1 points are in NRT; on matched points final/NRT CO2 = 0.851 (median per point 0.870)
+
+######## cell 26 (3s)
+                                            0        1
+year                                   2024.0  2025.00
+points_NRT                             7403.0  8855.00
+points_v291                            7403.0  8855.00
+pct_NRT_points_found_in_v291            100.0   100.00
+pct_v291_points_found_in_NRT            100.0   100.00
+pct_NRT_CO2_on_matched_points           100.0   100.00
+pct_v291_CO2_on_matched_points          100.0   100.00
+CO2_v291_over_NRT_matched_points          0.9     1.05
+median_point_CO2_ratio_v291_over_NRT      0.9     1.05
+median_point_area_ratio_v291_over_NRT     1.0     1.00
+        ym  points_NRT  points_v291  pct_NRT_points_found_in_v291  pct_v291_points_found_in_NRT  pct_NRT_CO2_on_matched_points  pct_v291_CO2_on_matched_points  CO2_v291_over_NRT_matched_points  \
+0   202401         513          513                         100.0                         100.0                          100.0                           100.0                              0.90   
+1   202402         460          460                         100.0                         100.0                          100.0                           100.0                              0.90   
+2   202403         451          451                         100.0                         100.0                          100.0                           100.0                              0.90   
+3   202404         540          540                         100.0                         100.0                          100.0                           100.0                              0.90   
+4   202405         513          513                         100.0                         100.0                          100.0                           100.0                              0.90   
+5   202406         466          466                         100.0                         100.0                          100.0                           100.0                              0.90   
+6   202407         572          572                         100.0                         100.0                          100.0                           100.0                              0.90   
+7   202408        1861         1861                         100.0                         100.0                          100.0                           100.0                              0.90   
+8   202409         577          577                         100.0                         100.0                          100.0                           100.0                              0.90   
+9   202410         567          567                         100.0                         100.0                          100.0                           100.0                              0.90   
+10  202411         370          370                         100.0                         100.0                          100.0                           100.0                              0.90   
+11  202412         513          513                         100.0                         100.0                          100.0                           100.0                              0.90   
+12  202501         519          519                         100.0                         100.0                          100.0                           100.0                              1.05   
+13  202502         402          402                         100.0                         100.0                          100.0                           100.0                              1.05   
+14  202503         440          440                         100.0                         100.0                          100.0                           100.0                              1.05   
+15  202504         477          477                         100.0                         100.0                          100.0                           100.0                              1.05   
+16  202505         496          496                         100.0                         100.0                          100.0                           100.0                              1.05   
+17  202506         576          576                         100.0                         100.0                          100.0                           100.0                              1.05   
+18  202507        1214         1214                         100.0                         100.0                          100.0                           100.0                              1.05   
+19  202508        2213         2213                         100.0                         100.0                          100.0                           100.0                              1.05   
+20  202509        1024         1024                         100.0                         100.0                          100.0                           100.0                              1.05   
+21  202510         553          553                         100.0                         100.0                          100.0                           100.0                              1.05   
+22  202511         460          460                         100.0                         100.0                          100.0                           100.0                              1.05   
+23  202512         481          481                         100.0                         100.0                          100.0                           100.0                              1.05   
+
+    median_point_CO2_ratio_v291_over_NRT  median_point_area_ratio_v291_over_NRT  
+0                                   0.90                                    1.0  
+1                                   0.90                                    1.0  
+2                                   0.90                                    1.0  
+3                                   0.90                                    1.0  
+4                                   0.90                                    1.0  
+5                                   0.90                                    1.0  
+6                                   0.90                                    1.0  
+7                                   0.90                                    1.0  
+8                                   0.90                                    1.0  
+9                                   0.90                                    1.0  
+10                                  0.90                                    1.0  
+11                                  0.90                                    1.0  
+12                                  1.05                                    1.0  
+13                                  1.05                                    1.0  
+14                                  1.05                                    1.0  
+15                                  1.05                                    1.0  
+16                                  1.05                                    1.0  
+17                                  1.05                                    1.0  
+18                                  1.05                                    1.0  
+19                                  1.05                                    1.0  
+20                                  1.05                                    1.0  
+21                                  1.05                                    1.0  
+22                                  1.05                                    1.0  
+23                                  1.05                                    1.0  
+2024: 100.0% of the NRT detection points (with 100.0% of the NRT CO2) are in v2.9.1, and 100.0% of the v2.9.1 points are in NRT; on matched points v2.9.1/NRT CO2 = 0.900
+2025: 100.0% of the NRT detection points (with 100.0% of the NRT CO2) are in v2.9.1, and 100.0% of the v2.9.1 points are in NRT; on matched points v2.9.1/NRT CO2 = 1.050
+
+######## cell 28 (6s)
+No v2.9.1 file for a year up to 2023 was found in the folders listed: the version effect can only be measured on January-April 2024 (section 10).
+
+######## cell 30 (6s)
+product                               NRT (texts v8)        v2.9.1
+CO2_2024                                8.705457e+06  1.064631e+07
+CO2_2025                                1.049457e+07  1.104533e+07
+CO2_change_2023_2024_pct                1.617806e+02  2.201439e+02
+CO2_change_2024_2025_pct                2.055166e+01  3.747892e+00
+events_screened_2024                    3.518000e+03  4.782000e+03
+events_screened_2025                    4.213000e+03  4.223000e+03
+events_screened_change_2023_2024_pct   -2.878543e+01 -3.198381e+00
+events_screened_change_2024_2025_pct    1.975554e+01 -1.168967e+01
+area_km2_2024                           4.155307e+03  5.648605e+03
+area_km2_2025                           4.940931e+03  4.954880e+03
+area_km2_change_2023_2024_pct           9.653622e+01  1.671657e+02
+area_km2_change_2024_2025_pct           1.890653e+01 -1.228135e+01
+FINN_over_MapBiomas_2024                2.372155e+01  3.224639e+01
+FINN_area_change_2023_2024_pct          9.653622e+01  1.671657e+02
+MapBiomas area 2023 -> 2024: +57.0%
+NRT (texts v8): CO2 2023->2024 +161.8%, 2024->2025 +20.6%; screened events -28.8% and +19.8%; FINN area 2023->2024 +96.5%; FINN/MapBiomas 2024 23.7
+v2.9.1: CO2 2023->2024 +220.1%, 2024->2025 +3.7%; screened events -3.2% and -11.7%; FINN area 2023->2024 +167.2%; FINN/MapBiomas 2024 32.2
+Note: under v2.9.1 the 2023->2024 change compares v2.5.1 (2023) with v2.9.1 (2024); see sections 10 and 12.
+year          NRT_2024  NRT_2025  v291_2024  v291_2025
+mun_event                                             
+Município 22       238       289        310        289
+Município 12       205       285        297        285
+Município 21       221       284        327        284
+Município 31       192       281        272        281
+Município 13       235       279        316        281
+São Joaquim        230       275        325        275
+Município 02       215       272        286        273
+Município 32       239       268        309        270
+Município 11       242       265        315        265
+Município 23       227       258        309        258
+Município 20       196       258        259        260
+Município 03       215       254        290        254
+Município 10       230       252        314        253
+Município 30       205       249        285        250
+Município 33       220       229        292        230
+check Lages 2024: NRT here 208, FINN_SC 626
+check São Joaquim 2024: NRT here 230, FINN_SC 429
+check Lages 2025: NRT here 215, FINN_SC 429
+check São Joaquim 2025: NRT here 275, FINN_SC 340
+NRT: municipalities with >= 100 screened events: 2024: 16, 2025: 16; Lages 208 -> 215; São Joaquim 230 -> 275
+v291: municipalities with >= 100 screened events: 2024: 16, 2025: 16; Lages 276 -> 215; São Joaquim 325 -> 275
+NRT 2025: Serrana 42.5% of the screened events; July-September 50.4%
+v291 2025: Serrana 42.5% of the screened events; July-September 50.3%
+
+######## cell 32 (6s)
+
+######## cell 33 (6s)
+route G not run
+
+######## cell 35 (6s)
+
+######## cell 37 (6s)
+# FINN 2024-2025: NRT v2.5.1 against FINNv2.9.1 (final detections), Santa Catarina
+
+Run of 2026-11-18 01:00 (Colab). Files: gdex_catalog.csv, v291_file_stats.csv.
+
+- NRT 2024: ID convention FIREID=detection (single coordinate per FIREID 100.0%, per POLYID 33.791%)
+- NRT 2025: ID convention FIREID=detection (single coordinate per FIREID 100.0%, per POLYID 33.1%)
+- Days without an NRT file: 42 (2024: 40, 2025: 2)
+- Route T: speciation file chosen from the archive headers (v291_archive_headers_2024_2025.csv): base | holds all species in every year: False
+- Route T: FINNv2.9.1 text files selected for 2024-2025: 2 - FINNv2.9.1_modvrs_base_FRP_2024.tgz, FINNv2.9.1_modvrs_base_FRP_2025.tgz
+- Route G: netCDF files to read: 0 | 
+- Years <= 2023 with v2.9.1 text files: [np.int64(2023)] | overlap year(s) for section 12: []
+- FINNv2.9.1_modvrs_base_FRP_2024.tgz: 1 text file(s) extracted, e.g. FINNv2.9.1_modvrs_base_FRP_2024.txt
+- FINNv2.9.1_modvrs_base_FRP_2025.tgz: 12 text file(s) extracted, e.g. FINNv2.9.1_modvrs_base_FRP_202501.txt.gz
+- v2.9.1 SC records: 28,379; exact duplicate rows removed: 0; by year: {2024: 15096, 2025: 13283}
+- v2.9.1 2024: ID convention POLYID=detection (single coordinate per FIREID 33.525%, per POLYID 100.0%)
+-   v2.9.1 2024: FIREID and POLYID swapped so that detections and events are counted as in FINN_SC
+- v2.9.1 2025: ID convention FIREID=detection (single coordinate per FIREID 100.0%, per POLYID 33.093%)
+- Species absent from the FINNv2.9.1 text files, left out of the comparisons: ['NMOC']
+- 2024: v2.9.1 has global records on 366 of 366 days; days without any v2.9.1 record worldwide: 0 []
+- 2024: on the 40 days without an NRT file, v2.9.1 has global records on 40 days (median 108 rows/day, against 56 on the other days), and 3990 SC records with 2,811.4 kt CO2
+- 2025: v2.9.1 has global records on 365 of 365 days; days without any v2.9.1 record worldwide: 0 []
+- 2025: on the 2 days without an NRT file, v2.9.1 has global records on 2 days (median 48 rows/day, against 57 on the other days), and 36 SC records with 26.0 kt CO2
+- Implied emission factors of v2.9.1 within 0.8-1.25 of NRT for every species and vegetation class: same units and similar emission factors
+- 2024: the days without an NRT file hold, in v2.9.1, 26.4% of the CO2, 26.4% of the screened events and 26.4% of the area (estimate from the other years: median 20.92%, IQR 12.11-23.82%, range 6.88-37.3%)
+- 2025: the days without an NRT file hold, in v2.9.1, 0.2% of the CO2, 0.2% of the screened events and 0.3% of the area
+- 2024, days covered by both: v2.9.1/NRT = 0.900 (CO2), 1.000 (screened events), 1.000 (area), 1.000 (detection points)
+- 2025, days covered by both: v2.9.1/NRT = 1.050 (CO2), 1.000 (screened events), 1.000 (area), 1.000 (detection points)
+- 2024, all days: CO2 NRT 8.705 Mt, v2.9.1 10.646 Mt (ratio 1.223); screened events 3518 vs 4782; area 4155.3 vs 5648.6 km2
+- 2025, all days: CO2 NRT 10.495 Mt, v2.9.1 11.045 Mt (ratio 1.052); screened events 4213 vs 4223; area 4940.9 vs 4954.9 km2
+- final v2.5.1 2024: ID convention FIREID=detection (single coordinate per FIREID 100.0%, per POLYID 33.943%)
+- Jan-Apr 2024 CO2: final v2.5.1 / NRT = 0.845 (detections: NRT -> final, same code); v2.9.1 / final v2.5.1 = 1.069 (code, same final detections); v2.9.1 / NRT = 0.903
+- Jan-Apr 2024 points: 99.2% of the final v2.5.1 points are in v2.9.1 and 97.5% of the v2.9.1 points are in final v2.5.1; on matched points v2.9.1/final v2.5.1 CO2 = 1.057 (median per point 1.034)
+- Jan-Apr 2024 points: 97.9% of the NRT points are in final v2.5.1 and 99.2% of the final v2.5.1 points are in NRT; on matched points final/NRT CO2 = 0.851 (median per point 0.870)
+- 2024: 100.0% of the NRT detection points (with 100.0% of the NRT CO2) are in v2.9.1, and 100.0% of the v2.9.1 points are in NRT; on matched points v2.9.1/NRT CO2 = 0.900
+- 2025: 100.0% of the NRT detection points (with 100.0% of the NRT CO2) are in v2.9.1, and 100.0% of the v2.9.1 points are in NRT; on matched points v2.9.1/NRT CO2 = 1.050
+- No v2.9.1 file for a year up to 2023 was found in the folders listed: the version effect can only be measured on January-April 2024 (section 10).
+- MapBiomas area 2023 -> 2024: +57.0%
+- NRT (texts v8): CO2 2023->2024 +161.8%, 2024->2025 +20.6%; screened events -28.8% and +19.8%; FINN area 2023->2024 +96.5%; FINN/MapBiomas 2024 23.7
+- v2.9.1: CO2 2023->2024 +220.1%, 2024->2025 +3.7%; screened events -3.2% and -11.7%; FINN area 2023->2024 +167.2%; FINN/MapBiomas 2024 32.2
+- Note: under v2.9.1 the 2023->2024 change compares v2.5.1 (2023) with v2.9.1 (2024); see sections 10 and 12.
+- NRT: municipalities with >= 100 screened events: 2024: 16, 2025: 16; Lages 208 -> 215; São Joaquim 230 -> 275
+- v291: municipalities with >= 100 screened events: 2024: 16, 2025: 16; Lages 276 -> 215; São Joaquim 325 -> 275
+- NRT 2025: Serrana 42.5% of the screened events; July-September 50.4%
+- v291 2025: Serrana 42.5% of the screened events; July-September 50.3%
+
+['SUMMARY.md', 'coverage_daily_nrt_vs_v291.csv', 'daily_CO2_nrt_vs_v291.png', 'final2024_v251_file_stats.csv', 'gdex_catalog.csv', 'gdex_listing_log.csv', 'implied_EF_ratio_v291_over_nrt.csv', 'implied_emission_factors_g_per_kg.csv', 'jan_apr_2024_implied_EF.csv', 'jan_apr_2024_points_NRT_vs_final251.csv', 'jan_apr_2024_points_final251_vs_v291.csv', 'jan_apr_2024_three_products.csv', 'jan_apr_2024_three_products.png', 'mesoregion_nrt_vs_v291.csv', 'monthly_CO2_nrt_vs_v291.png', 'monthly_nrt_vs_v291.csv', 'municipal_events_nrt_vs_v291.csv', 'points_nrt_vs_v291_monthly.csv', 'points_nrt_vs_v291_yearly.csv', 'statements_nrt_vs_v291.csv', 'v291_SC_records_2024_2025.csv.gz', 'v291_archive_headers_2024_2025.csv', 'v291_file_stats.csv', 'v291_split_by_nrt_file_days.csv', 'yearly_common_days_nrt_vs_v291.csv', 'yearly_nrt_vs_v291.csv']
+ALL CELLS OK 6s

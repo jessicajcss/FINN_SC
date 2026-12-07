@@ -92,7 +92,7 @@ FINN_SC/
 ├── data/external/                    MapBiomas, MCD64A1, ERA5-Land, ONI, IBGE, 2020 inventory
 ├── data/inputs/                      IBGE 2024 municipal mesh of SC
 ├── python/00_… 06_*.py               route A in Python
-├── python/analysis/a01_… a20_*.py    route B, one script per group of results
+├── python/analysis/a01_… a23_*.py    route B, one script per group of results
 ├── python/finn_sc/                   shared functions (units, dates, events, statistics, maps)
 ├── python/run_analysis.py            route B in one command
 ├── R/                                route A in R and the kernel density (R/analysis/kde_events.R)
@@ -102,7 +102,7 @@ FINN_SC/
 ├── tools/                            study-area map, flowchart, BRAIN cell-day check, verify_manifest.py
 ├── tests/                            96 automated tests
 ├── results/                          published tables, figures and run logs (brain_2019/, brain_2020/: BRAIN)
-└── docs/                             methods, provenance, data dictionary, results map
+└── docs/                             methods, provenance, data dictionary, results map, lab notebook
 ```
 
 ## Documentation map
@@ -116,6 +116,10 @@ FINN_SC/
 | know where each input comes from, with SHA-256 sums | [`docs/provenance.md`](docs/provenance.md) |
 | look up a field, a unit or a code | [`docs/data_dictionary.md`](docs/data_dictionary.md) |
 | see how the reproduction was tested | [`docs/reproducibility.md`](docs/reproducibility.md) |
+| check the 2024–2025 near-real-time files against the final FINNv2.9.1 emissions | [`docs/finn_2024_2025_check.md`](docs/finn_2024_2025_check.md) |
+| follow the work as a lab notebook: each question, what was run, how to run it again and what it showed | [`docs/lab_notebook.md`](docs/lab_notebook.md) (PDF: [`docs/lab_notebook/LAB_NOTEBOOK_FINN_SC_en.pdf`](docs/lab_notebook/LAB_NOTEBOOK_FINN_SC_en.pdf)) |
+
+**FINNv2.9.1 (2024–2025): use with care.** The pipeline reads the NRT files for 2024 and 2025. The FINNv2.9.1 emissions of these years (NCAR GDEX, dataset d312009) are read only by `notebooks/finn_check/` and by the R package open.burning.finnr (`finn_catalogue(version = "v2.9.1")`, with a warning). They are not a continuation of the files of 2012–2023: a newer model code (over Santa Catarina, 0.84 times the CO2 of the final FINN v2.5.1 files for January–April 2024, from the same detections), no GEOS-Chem speciation file, and columns and units not checked against the FINN v2.5 README. Report the change of version whenever they are set beside or joined with other years.
 
 ## Google Colab and Earth Engine
 

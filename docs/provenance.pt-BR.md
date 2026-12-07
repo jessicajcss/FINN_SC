@@ -121,3 +121,24 @@ e para compará-las com os totais do FINN v2.5 de 2020 calculados a partir do §
 * Figura: `tools/study_area_map.py` → `results/figures/Fig01_study_area_pt.png` (português; Figura 1 do artigo) e
   `Fig01_study_area_en.png` (inglês). Pendência: trocar 2019 pelo ano da análise de cobertura do solo (2023) ou pelo mais recente (2024) quando o
   arquivo completo estiver disponível.
+
+## 13. Revisão da ES&T de 07/12/2026: ERA5-Land por mesorregião, MapBiomas Coleção 11 e relatório do MapBiomas Fogo 2025
+
+* `data/external/era5land_SC_mesoregions_monthly_2012_2025.csv`: células 1 a 6 de `gee/era5land_SC_mesoregions_monthly.ipynb`,
+  rodadas pelos autores no Colab em 07/12/2026 (projeto `ee-jessicajcss`), com a mesma receita da seção 12
+  (`ECMWF/ERA5_LAND/MONTHLY_AGGR`, médias nos polígonos a 11 132 m) no Estado e nas seis mesorregiões; 7 regiões × 168
+  meses. Temperatura, déficit de pressão de vapor e umidade do solo do Estado e da Serrana são idênticos aos de
+  `era5land_SC_serrana_monthly_2012_2025.csv`. A precipitação mensal difere em até 2,80 mm (somas de julho a novembro em
+  até 0,35 mm; causa não identificada), e os coeficientes de Spearman da Tabela S19 se repetem (−0,684 e −0,626).
+  SHA-256 `0c2f95c779ae6542137b6cde19852bc74804a7196e466aa6898f5ca7ddf531f9` (igual ao impresso no Colab).
+  Correlações em `python/analysis/a23_est_v6_review.py` (bloco D), saída `results/tables/climate_mesoregion_correlations.csv`.
+* `gee/mapbiomas_lulc_annual_2012_2025.ipynb`, rodado no Colab em 07/12/2026. O asset `projects/mapbiomas-public/assets/brazil/lulc/v1`
+  tem collection_id 10.0 e 10.1 (versão v1, 1985 a 2024) e 11.0 (versão v1, 1985 a 2025). Os 14 mapas de 2012 a 2025 da
+  Coleção 11.0 foram exportados com 4 vezes o pixel original (0,0010780°, cerca de 120 m, vizinho mais próximo). Em
+  07/12/2026 só `brazil_coverage_c11_2012_SC.tif` e `brazil_coverage_c11_2013_SC.tif` tinham sido baixados (5 204 × 3 274
+  pixels, EPSG:4326; não distribuídos), e `tools/extract_mapbiomas_sc.py` com FACTOR 1 os lê. Os `.npz` de 2012 a 2025 e
+  `python/analysis/a22_recurrence_yearpaired.py` esperam os outros 12 mapas.
+* `data/external/mapbiomas_fogo_raf2025_values.csv`: 12 valores transcritos à mão do *RAF 2025: Relatório anual do fogo
+  no Brasil* (MapBiomas Fogo, Coleção 5, 1985 a 2025; DOI 10.58053/MapBiomas/4HQABO; PDF `RAF2025_17.07.26_v2.pdf`),
+  Tabela 4 (área queimada anual por bioma) e Tabela 15 (estados), com a tabela de cada valor. As proporções citadas no
+  artigo saem de `a23_est_v6_review.py` (bloco E). SHA-256 `566690c4e1f2f75a028c649dfbc2553bdd81a2bf0cbee992813590fc9a0855da`.

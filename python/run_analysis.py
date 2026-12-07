@@ -45,6 +45,12 @@ run([sys.executable, str(A / "a17_v72_review.py")])              # FINN v1.5 two
 run([sys.executable, str(A / "a18_exports.py")])                  # Comex Stat exports 2025 by mesoregion and municipality (v7.2)
 run([sys.executable, str(A / "a19_v72_followup.py")])             # FINNv1 two-day rule check, forest class scenario, NOx check (v7.2)
 run([sys.executable, str(A / "a20_finn15_correction.py")])         # FINN v1.5 studies with and without the next-day continuations
+run([sys.executable, str(A / "a23_est_v6_review.py")])            # values added to the ES&T manuscript v6 (units by version, anomalies by
+                                                                 # municipality, May-December CO, precipitation of each mesoregion)
+if all((ROOT / "data" / "external" / f"mapbiomas_c11_lulc{y}_SC_120m.npz").is_file() for y in range(2012, 2026)):
+    run([sys.executable, str(A / "a22_recurrence_yearpaired.py")])   # recurrence with the annual MapBiomas maps (Collection 11)
+else:
+    print("\n>>> a22_recurrence_yearpaired.py skipped: run gee/mapbiomas_lulc_annual_2012_2025.ipynb first (14 annual maps)")
 run([sys.executable, str(ROOT / "tools" / "study_area_map.py")], FIG1_YEAR="2019")   # report figure (2019) and results/tables/landcover2019_mesoregion.csv
 run([sys.executable, str(ROOT / "tools" / "study_area_map.py")])      # manuscript Figure 1 (2023) and landcover2023_mesoregion.csv
 run([sys.executable, str(ROOT / "tools" / "fig7_flowchart.py")])      # report Figure 7 (repository structure)

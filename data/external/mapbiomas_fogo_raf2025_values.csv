@@ -1,0 +1,13 @@
+item,value,unit,source
+SC_mean_1985_2025_ha,21895,ha,"RAF 2025, Table 15 (Santa Catarina, annual mean of the burned area 1985-2025)"
+SC_burned_2025_ha,16141,ha,"RAF 2025, Table 15 (Santa Catarina, burned area in 2025)"
+SC_rank_2025,21,rank,"RAF 2025, Table 15 (ranking 2025 among the 27 federative units)"
+SC_change_vs_mean_2025_pct,-26,%,"RAF 2025, Table 15 (variation of 2025 against the mean)"
+AF_burned_2020_ha,291673,ha,"RAF 2025, Table 4 (Mata Atlantica, 2020)"
+AF_burned_2023_ha,210082,ha,"RAF 2025, Table 4 (Mata Atlantica, 2023)"
+AF_burned_2024_ha,945650,ha,"RAF 2025, Table 4 (Mata Atlantica, 2024)"
+AF_burned_2025_ha,216863,ha,"RAF 2025, Table 4 (Mata Atlantica, 2025)"
+AF_max_other_year_1985_2025_ha,695877,ha,"RAF 2025, Table 4 (Mata Atlantica, largest value of the other years: 2003)"
+BR_burned_2020_ha,20496937,ha,"RAF 2025, Table 4 (Total, 2020)"
+BR_burned_2023_ha,16030842,ha,"RAF 2025, Table 4 (Total, 2023)"
+BR_burned_2025_ha,12703585,ha,"RAF 2025, Table 4 (Total, 2025)"

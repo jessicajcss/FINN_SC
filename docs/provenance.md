@@ -175,3 +175,24 @@ archived as `gee/*_run_2026-10-21.ipynb`. Municipal polygons sent to Earth Engin
   230 km²). SHA-256 `830bf811f245cf7c68b6443b20aca872b2f28b856d30a65704101270f20f672d`.
 * Figure 1: `tools/study_area_map.py` with the 2023 files (default); `FIG1_YEAR=2019` reproduces the
   previous figure and `results/tables/landcover2019_mesoregion.csv` byte for byte.
+
+## 13. ES&T revision of 2026-12-07: ERA5-Land by mesoregion, MapBiomas Collection 11, MapBiomas Fire report 2025
+
+* `data/external/era5land_SC_mesoregions_monthly_2012_2025.csv`: `gee/era5land_SC_mesoregions_monthly.ipynb`, cells 1-6,
+  run by the authors in Colab on 2026-12-07 (project `ee-jessicajcss`); same recipe as section 12 (`ECMWF/ERA5_LAND/MONTHLY_AGGR`,
+  polygon means at 11 132 m) over the State and the six mesoregions dissolved from `gee/SC_municipios_2024_simplified.gpkg`;
+  7 regions × 168 months. Temperature, vapour-pressure deficit and soil moisture of the State and Serrana are identical
+  to `era5land_SC_serrana_monthly_2012_2025.csv`; monthly precipitation differs by at most 2.80 mm (July-November sums
+  by at most 0.35 mm; cause not identified), and the Spearman coefficients of Table S19 are reproduced (−0.684 and
+  −0.626). SHA-256 `0c2f95c779ae6542137b6cde19852bc74804a7196e466aa6898f5ca7ddf531f9` (identical to the value printed in Colab).
+  Correlations: `python/analysis/a23_est_v6_review.py` (block D) → `results/tables/climate_mesoregion_correlations.csv`.
+* `gee/mapbiomas_lulc_annual_2012_2025.ipynb`, run in Colab on 2026-12-07: the asset `projects/mapbiomas-public/assets/brazil/lulc/v1`
+  holds collection_id 10.0 and 10.1 (version v1, 1985-2024) and 11.0 (version v1, 1985-2025); the 14 maps of 2012-2025 of
+  Collection 11.0 were exported at 4 × the native pixel (0.0010780°, about 120 m, nearest neighbour). As of 2026-12-07 only
+  `brazil_coverage_c11_2012_SC.tif` and `brazil_coverage_c11_2013_SC.tif` had been downloaded (5 204 × 3 274 pixels,
+  EPSG:4326; not distributed); `tools/extract_mapbiomas_sc.py` with FACTOR 1 reads them. The `.npz` files of
+  2012-2025 and `python/analysis/a22_recurrence_yearpaired.py` wait for the other 12 maps.
+* `data/external/mapbiomas_fogo_raf2025_values.csv`: 12 values transcribed by hand from MapBiomas, *RAF 2025: Relatório
+  anual do fogo no Brasil* (Collection 5 of MapBiomas Fire, 1985-2025; DOI 10.58053/MapBiomas/4HQABO; PDF
+  `RAF2025_17.07.26_v2.pdf`), Table 4 (annual burned area by biome) and Table 15 (states), with the table of each value.
+  Shares used in the manuscript: `a23_est_v6_review.py` (block E). SHA-256 `566690c4e1f2f75a028c649dfbc2553bdd81a2bf0cbee992813590fc9a0855da`.

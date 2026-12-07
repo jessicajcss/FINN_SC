@@ -98,7 +98,7 @@ FINN_SC/
 ├── data/external/                    MapBiomas, MCD64A1, ERA5-Land, ONI, IBGE, inventário de 2020
 ├── data/inputs/                      malha municipal de SC do IBGE de 2024
 ├── python/00_… 06_*.py               rota A em Python
-├── python/analysis/a01_… a20_*.py    rota B, um script por grupo de resultados
+├── python/analysis/a01_… a23_*.py    rota B, um script por grupo de resultados
 ├── python/finn_sc/                   funções comuns (unidades, datas, eventos, estatística, mapas)
 ├── python/run_analysis.py            rota B em um comando
 ├── R/                                rota A em R e a densidade kernel (R/analysis/kde_events.R)
@@ -108,7 +108,7 @@ FINN_SC/
 ├── tools/                            mapa da área de estudo, fluxograma, verificação BRAIN, verify_manifest.py
 ├── tests/                            96 testes automáticos
 ├── results/                          tabelas, figuras e registros de execução publicados (brain_2019/, brain_2020/: BRAIN)
-└── docs/                             métodos, procedência, dicionário de dados, mapa dos resultados
+└── docs/                             métodos, procedência, dicionário de dados, mapa dos resultados, caderno de laboratório
 ```
 
 ## Mapa da documentação
@@ -122,6 +122,10 @@ FINN_SC/
 | saber de onde vem cada insumo, com somas SHA-256 | [`docs/provenance.pt-BR.md`](docs/provenance.pt-BR.md) |
 | consultar um campo, uma unidade ou um código | [`docs/data_dictionary.pt-BR.md`](docs/data_dictionary.pt-BR.md) |
 | ver como a reprodução foi testada | [`docs/reproducibility.pt-BR.md`](docs/reproducibility.pt-BR.md) |
+| comparar os arquivos em tempo quase real de 2024 e 2025 com as emissões finais do FINNv2.9.1 | [`docs/finn_2024_2025_check.pt-BR.md`](docs/finn_2024_2025_check.pt-BR.md) |
+| acompanhar o trabalho como caderno de laboratório, com cada pergunta, o que foi rodado, como repetir e o que apareceu | [`docs/lab_notebook.pt-BR.md`](docs/lab_notebook.pt-BR.md) (PDF: [`docs/lab_notebook/LAB_NOTEBOOK_FINN_SC_pt.pdf`](docs/lab_notebook/LAB_NOTEBOOK_FINN_SC_pt.pdf)) |
+
+**FINNv2.9.1 (2024 e 2025): usar com cautela.** A rotina lê os arquivos NRT de 2024 e 2025. As emissões do FINNv2.9.1 desses anos (NCAR GDEX, conjunto d312009) só são lidas por `notebooks/finn_check/` e pelo pacote R open.burning.finnr (`finn_catalogue(version = "v2.9.1")`, com aviso). Elas diferem dos arquivos de 2012 a 2023 em três pontos: código do modelo mais novo (em Santa Catarina, 0,84 vez o CO2 dos arquivos finais do FINN v2.5.1 em janeiro a abril de 2024, com as mesmas detecções), ausência de arquivo com especiação GEOS-Chem e colunas e unidades sem verificação em relação ao README do FINN v2.5. Informe a mudança de versão sempre que esses valores forem comparados ou combinados com outros anos.
 
 ## Google Colab e Earth Engine
 

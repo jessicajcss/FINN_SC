@@ -1,0 +1,259 @@
+
+######## cell 2 (0s)
+
+######## cell 4 (0s)
+
+######## cell 5 (1s)
+16 municipalities; CRS EPSG:4674 ; bbox [-53.1   -29.1   -48.9   -25.567]
+FINN_SC could not be cloned (private repository?): fatal: repository '/tmp/claude-0/-home-claude/205bd0e1-853a-5c2c-b6b9-36306d93baf9/scratchpad/nbtest/no_such_repo' does not exist
+archived records: /tmp/claude-0/-home-claude/205bd0e1-853a-5c2c-b6b9-36306d93baf9/scratchpad/nbtest/drive/FINN_check/inputs/finn_sc_records_2003_2025.csv.gz
+FINN_SC 2023: {'CO2': 3325478.180364, 'CO': 210361.9302385, 'PM25': 25161.99954, 'events_screened': 4940, 'area_km2': 2114.27041}
+
+######## cell 7 (1s)
+
+######## cell 9 (1s)
+
+######## cell 11 (1s)
+NRT records reused from /tmp/claude-0/-home-claude/205bd0e1-853a-5c2c-b6b9-36306d93baf9/scratchpad/nbtest/drive/FINN_check/out
+NRT 2024: ID convention FIREID=detection (single coordinate per FIREID 100.0%, per POLYID 33.791%)
+NRT 2025: ID convention FIREID=detection (single coordinate per FIREID 100.0%, per POLYID 33.1%)
+NRT SC records by year: {2024: 11106, 2025: 13247} (FINN_SC: 8,986 and 8,581)
+Days without an NRT file: 42 (2024: 40, 2025: 2)
+
+######## cell 13 (1s)
+/tmp/claude-0/-home-claude/205bd0e1-853a-5c2c-b6b9-36306d93baf9/scratchpad/nbtest/drive/FINN_check/gdex-download.ipynb: 20 FINN links
+/tmp/claude-0/-home-claude/205bd0e1-853a-5c2c-b6b9-36306d93baf9/scratchpad/nbtest/drive/FINN_check/gdex-download__1_.py: 10 FINN links
+folder listing: HTTP 200 for 0 of 43 addresses
+netCDF files known, by year and version:
+ver   2.5  2.9.1
+year            
+2023   10      0
+2024    0     10
+2025    0     10
+Route T skipped: no FINNv2.9.1 text (each fire) file for 2024-2025 was found. Sections 6-13 and 15 do not run; the emissions are compared with the gridded files (section 14). For detections, events, area and municipalities, save the GDEX download list of the text files in /tmp/claude-0/-home-claude/205bd0e1-853a-5c2c-b6b9-36306d93baf9/scratchpad/nbtest/drive/FINN_check.
+Route G: netCDF files to read: 22 | 2023: CO2/NH3 (v2.5), 2024: BC/CH4/CO/CO2/NH3/NO/NO2/OC/PM25/SO2 (v2.9.1), 2025: BC/CH4/CO/CO2/NH3/NO/NO2/OC/PM25/SO2 (v2.9.1)
+Years <= 2023 with v2.9.1 text files: [] | overlap year(s) for section 12: []
+
+######## cell 15 (1s)
+skipped: no FINNv2.9.1 text (each fire) file was found (section 5)
+
+######## cell 17 (1s)
+skipped: no FINNv2.9.1 text (each fire) file was found (section 5)
+
+######## cell 19 (1s)
+skipped: no FINNv2.9.1 text (each fire) file was found (section 5)
+
+######## cell 21 (1s)
+skipped: no FINNv2.9.1 text (each fire) file was found (section 5)
+
+######## cell 23 (1s)
+final v2.5.1 Jan-Apr 2024: 200 122 files listed, 121 selected
+  final v2.5.1: 50/121 files
+  final v2.5.1: 100/121 files
+  final v2.5.1: 121/121 files
+final v2.5.1 2024: ID convention FIREID=detection (single coordinate per FIREID 100.0%, per POLYID 33.943%)
+
+######## cell 24 (2s)
+skipped: no FINNv2.9.1 text (each fire) file was found (section 5)
+
+######## cell 26 (2s)
+skipped: no FINNv2.9.1 text (each fire) file was found (section 5)
+
+######## cell 28 (2s)
+skipped: no FINNv2.9.1 text (each fire) file was found (section 5)
+
+######## cell 30 (2s)
+skipped: no FINNv2.9.1 text (each fire) file was found (section 5)
+
+######## cell 32 (2s)
+file sizes (MB): {'FINNv2.9.1_modvrs_BC_0.1x0.1_20240101_20241231.nc': 0.1, 'FINNv2.9.1_modvrs_CH4_0.1x0.1_20240101_20241231.nc': 0.1, 'FINNv2.9.1_modvrs_CO2_0.1x0.1_20240101_20241231.nc': 0.1, 'FINNv2.9.1_modvrs_CO_0.1x0.1_20240101_20241231.nc': 0.1, 'FINNv2.9.1_modvrs_NH3_0.1x0.1_20240101_20241231.nc': 0.1, 'FINNv2.9.1_modvrs_NO2_0.1x0.1_20240101_20241231.nc': 0.1, 'FINNv2.9.1_modvrs_NO_0.1x0.1_20240101_20241231.nc': 0.1, 'FINNv2.9.1_modvrs_OC_0.1x0.1_20240101_20241231.nc': 0.1, 'FINNv2.9.1_modvrs_PM25_0.1x0.1_20240101_20241231.nc': 0.1, 'FINNv2.9.1_modvrs_SO2_0.1x0.1_20240101_20241231.nc': 0.1, 'FINNv2.9.1_modvrs_BC_0.1x0.1_20250101_20251231.nc': 0.1, 'FINNv2.9.1_modvrs_CH4_0.1x0.1_20250101_20251231.nc': 0.1, 'FINNv2.9.1_modvrs_CO2_0.1x0.1_20250101_20251231.nc': 0.1, 'FINNv2.9.1_modvrs_CO_0.1x0.1_20250101_20251231.nc': 0.1, 'FINNv2.9.1_modvrs_NH3_0.1x0.1_20250101_20251231.nc': 0.1, 'FINNv2.9.1_modvrs_NO2_0.1x0.1_20250101_20251231.nc': 0.1, 'FINNv2.9.1_modvrs_NO_0.1x0.1_20250101_20251231.nc': 0.1, 'FINNv2.9.1_modvrs_OC_0.1x0.1_20250101_20251231.nc': 0.1, 'FINNv2.9.1_modvrs_PM25_0.1x0.1_20250101_20251231.nc': 0.1, 'FINNv2.9.1_modvrs_SO2_0.1x0.1_20250101_20251231.nc': 0.1, 'emissions-finnv2.5modvrs_CO2_bb_surface_daily_20230101-20231231_0.1x0.1.nc': 0.1, 'emissions-finnv2.5modvrs_MOZART-NH3_bb_surface_daily_20230101-20231231_0.1x0.1.nc': 0.1}
+Grid 0.100 x 0.100 deg, 150 x 180 cells; SC box 37 x 44; 1273 cells entirely inside SC, 153 on the border; area inside SC from the cell fractions 146,429 km2 (IBGE: about 95,700 km2)
+                                                 file version species  year variable            units                                         conversion  steps      first       last  seconds_per_step  minutes
+0   emissions-finnv2.5modvrs_CO2_bb_surface_daily_...     2.5     CO2  2023      CO2  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    365 2023-01-01 2023-12-31           86400.0      0.0
+1   emissions-finnv2.5modvrs_MOZART-NH3_bb_surface...     2.5     NH3  2023      NH3  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    365 2023-01-01 2023-12-31           86400.0      0.0
+2   FINNv2.9.1_modvrs_BC_0.1x0.1_20240101_20241231.nc   2.9.1      BC  2024       BC  molecules/cm2/s  'molecules/cm2/s': molecules (attribute molecu...    366 2024-01-01 2024-12-31           86400.0      0.0
+3   FINNv2.9.1_modvrs_CH4_0.1x0.1_20240101_2024123...   2.9.1     CH4  2024      CH4  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    366 2024-01-01 2024-12-31           86400.0      0.0
+4   FINNv2.9.1_modvrs_CO_0.1x0.1_20240101_20241231.nc   2.9.1      CO  2024       CO  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    366 2024-01-01 2024-12-31           86400.0      0.0
+5   FINNv2.9.1_modvrs_CO2_0.1x0.1_20240101_2024123...   2.9.1     CO2  2024      CO2  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    366 2024-01-01 2024-12-31           86400.0      0.0
+6   FINNv2.9.1_modvrs_NH3_0.1x0.1_20240101_2024123...   2.9.1     NH3  2024      NH3  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    366 2024-01-01 2024-12-31           86400.0      0.0
+7   FINNv2.9.1_modvrs_NO_0.1x0.1_20240101_20241231.nc   2.9.1      NO  2024       NO  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    366 2024-01-01 2024-12-31           86400.0      0.0
+8   FINNv2.9.1_modvrs_NO2_0.1x0.1_20240101_2024123...   2.9.1     NO2  2024      NO2  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    366 2024-01-01 2024-12-31           86400.0      0.0
+9   FINNv2.9.1_modvrs_OC_0.1x0.1_20240101_20241231.nc   2.9.1      OC  2024       OC       kg m-2 s-1  'kg m-2 s-1': kg (-), per m2, rate x seconds o...    366 2024-01-01 2024-12-31           86400.0      0.0
+10  FINNv2.9.1_modvrs_PM25_0.1x0.1_20240101_202412...   2.9.1    PM25  2024     PM25       kg m-2 s-1  'kg m-2 s-1': kg (-), per m2, rate x seconds o...    366 2024-01-01 2024-12-31           86400.0      0.0
+11  FINNv2.9.1_modvrs_SO2_0.1x0.1_20240101_2024123...   2.9.1     SO2  2024      SO2  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    366 2024-01-01 2024-12-31           86400.0      0.0
+12  FINNv2.9.1_modvrs_BC_0.1x0.1_20250101_20251231.nc   2.9.1      BC  2025       BC  molecules/cm2/s  'molecules/cm2/s': molecules (attribute molecu...    365 2025-01-01 2025-12-31           86400.0      0.0
+13  FINNv2.9.1_modvrs_CH4_0.1x0.1_20250101_2025123...   2.9.1     CH4  2025      CH4  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    365 2025-01-01 2025-12-31           86400.0      0.0
+14  FINNv2.9.1_modvrs_CO_0.1x0.1_20250101_20251231.nc   2.9.1      CO  2025       CO  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    365 2025-01-01 2025-12-31           86400.0      0.0
+15  FINNv2.9.1_modvrs_CO2_0.1x0.1_20250101_2025123...   2.9.1     CO2  2025      CO2  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    365 2025-01-01 2025-12-31           86400.0      0.0
+16  FINNv2.9.1_modvrs_NH3_0.1x0.1_20250101_2025123...   2.9.1     NH3  2025      NH3  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    365 2025-01-01 2025-12-31           86400.0      0.0
+17  FINNv2.9.1_modvrs_NO_0.1x0.1_20250101_20251231.nc   2.9.1      NO  2025       NO  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    365 2025-01-01 2025-12-31           86400.0      0.0
+18  FINNv2.9.1_modvrs_NO2_0.1x0.1_20250101_2025123...   2.9.1     NO2  2025      NO2  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    365 2025-01-01 2025-12-31           86400.0      0.0
+19  FINNv2.9.1_modvrs_OC_0.1x0.1_20250101_20251231.nc   2.9.1      OC  2025       OC       kg m-2 s-1  'kg m-2 s-1': kg (-), per m2, rate x seconds o...    365 2025-01-01 2025-12-31           86400.0      0.0
+20  FINNv2.9.1_modvrs_PM25_0.1x0.1_20250101_202512...   2.9.1    PM25  2025     PM25       kg m-2 s-1  'kg m-2 s-1': kg (-), per m2, rate x seconds o...    365 2025-01-01 2025-12-31           86400.0      0.0
+21  FINNv2.9.1_modvrs_SO2_0.1x0.1_20250101_2025123...   2.9.1     SO2  2025      SO2  molecules/cm2/s  'molecules/cm2/s': molecules (molar mass table...    365 2025-01-01 2025-12-31           86400.0      0.0
+Route G units, v2.5: CO2: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1; NH3: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1
+Route G units, v2.9.1: BC: 'molecules/cm2/s': molecules (attribute molecular_weight), per cm2, rate x seconds of the step x 1; CH4: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1; CO2: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1; CO: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1; NH3: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1; NO2: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1; NO: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1; OC: 'kg m-2 s-1': kg (-), per m2, rate x seconds of the step x 1; PM25: 'kg m-2 s-1': kg (-), per m2, rate x seconds of the step x 1; SO2: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1
+
+######## cell 33 (4s)
+   year species grid_version  grid_interior  FINN_SC_interior  grid_over_FINN_SC_interior  days_differing_1pct  grid_State_cell_fraction  FINN_SC_point_in_polygon  grid_State_over_FINN_SC  FINN_SC_interior_share_pct
+0  2023     CO2          2.5   1.035231e+07      1.035231e+07                         1.0                    0              1.054792e+07              1.055698e+07                 0.999141                   98.061264
+1  2023     NH3          2.5   3.438490e+03      3.438490e+03                         1.0                    0              3.503461e+03              3.506471e+03                 0.999141                   98.061264
+Route G check CO2, 2023-2023 (gridded v2.5 files against the FINN_SC records): interior cells ratio 1.000-1.000; State from the cell fractions over FINN_SC point in polygon 0.999-0.999; interior cells hold 98.1-98.1% of the FINN_SC CO2
+Route G check NH3, 2023-2023 (gridded v2.5 files against the FINN_SC records): interior cells ratio 1.000-1.000; State from the cell fractions over FINN_SC point in polygon 0.999-0.999; interior cells hold 98.1-98.1% of the FINN_SC CO2
+Route G 2024 (v2.9.1): 366 daily steps of 366 days; days with zero CO2 worldwide: 0 []
+Route G 2024: on the 40 days without an NRT file, v2.9.1 has CO2 in the interior cells of SC on 40 days (2,750.4 kt)
+Route G 2025 (v2.9.1): 365 daily steps of 365 days; days with zero CO2 worldwide: 0 []
+Route G 2025: on the 2 days without an NRT file, v2.9.1 has CO2 in the interior cells of SC on 2 days (26.0 kt)
+    year species  nrt_SC_point_in_polygon  nrt_interior  v291_interior  v291_interior_days_with_nrt  v291_interior_days_without_nrt  v291_SC_cell_fraction  nrt_interior_share_pct  v291_over_nrt_days_with_nrt  \
+0   2024     CO2             8.705457e+06  8.548784e+06   1.044428e+07                 7.693906e+06                    2.750370e+06           1.064350e+07               98.200293                         0.90   
+1   2024      CO             3.252929e+05  3.194386e+05   3.902665e+05                 2.874947e+05                    1.027718e+05           3.977108e+05               98.200293                         0.90   
+2   2024     CH4             1.032676e+04  1.014091e+04   1.238941e+04                 9.126816e+03                    3.262598e+03           1.262574e+04               98.200293                         0.90   
+3   2024     NH3             2.891492e+03  2.839454e+03   3.469036e+03                 2.555508e+03                    9.135274e+02           3.535207e+03               98.200293                         0.90   
+4   2024     SO2             4.647041e+03  4.563408e+03   5.575236e+03                 4.107067e+03                    1.468169e+03           5.681583e+03               98.200293                         0.90   
+5   2024      NO                      NaN           NaN   0.000000e+00                 0.000000e+00                    0.000000e+00           0.000000e+00                     NaN                          NaN   
+6   2024     NO2                      NaN           NaN   0.000000e+00                 0.000000e+00                    0.000000e+00           0.000000e+00                     NaN                          NaN   
+7   2024    PM25             3.717633e+04  3.650726e+04   4.460189e+04                 3.285654e+04                    1.174535e+04           4.545267e+04               98.200293                         0.90   
+8   2024      OC             1.342479e+04  1.318318e+04   1.610624e+04                 1.186486e+04                    4.241377e+03           1.641346e+04               98.200293                         0.90   
+9   2024      BC             1.910450e+03  1.876068e+03   2.292042e+03                 1.688461e+03                    6.035806e+02           2.335762e+03               98.200293                         0.90   
+10  2025     CO2             1.049457e+07  1.024247e+07   1.078062e+07                 1.075459e+07                    2.602519e+04           1.104193e+07               97.597751                         1.05   
+11  2025      CO             3.921460e+05  3.827256e+05   4.028344e+05                 4.018619e+05                    9.724715e+02           4.125986e+05               97.597751                         1.05   
+12  2025     CH4             1.244908e+04  1.215002e+04   1.278839e+04                 1.275752e+04                    3.087211e+01           1.309837e+04               97.597751                         1.05   
+13  2025     NH3             3.485742e+03  3.402006e+03   3.580750e+03                 3.572106e+03                    8.644191e+00           3.667544e+03               97.597751                         1.05   
+14  2025     SO2             5.602085e+03  5.467509e+03   5.754777e+03                 5.740885e+03                    1.389245e+01           5.894266e+03               97.597751                         1.05   
+15  2025      NO                      NaN           NaN   0.000000e+00                 0.000000e+00                    0.000000e+00           0.000000e+00                     NaN                          NaN   
+16  2025     NO2                      NaN           NaN   0.000000e+00                 0.000000e+00                    0.000000e+00           0.000000e+00                     NaN                          NaN   
+17  2025    PM25             4.481668e+04  4.374007e+04   4.603822e+04                 4.592708e+04                    1.111396e+02           4.715413e+04               97.597751                         1.05   
+18  2025      OC             1.618380e+04  1.579503e+04   1.662491e+04                 1.658478e+04                    4.013374e+01           1.702788e+04               97.597751                         1.05   
+19  2025      BC             2.303080e+03  2.247754e+03   2.365853e+03                 2.360141e+03                    5.711340e+00           2.423198e+03               97.597751                         1.05   
+
+    v291_over_nrt_all_days  pct_v291_on_days_without_nrt  
+0                 1.221726                     26.333754  
+1                 1.221726                     26.333754  
+2                 1.221726                     26.333754  
+3                 1.221726                     26.333754  
+4                 1.221726                     26.333754  
+5                      NaN                           NaN  
+6                      NaN                           NaN  
+7                 1.221726                     26.333754  
+8                 1.221726                     26.333754  
+9                 1.221726                     26.333754  
+10                1.052541                      0.241407  
+11                1.052541                      0.241407  
+12                1.052541                      0.241407  
+13                1.052541                      0.241407  
+14                1.052541                      0.241407  
+15                     NaN                           NaN  
+16                     NaN                           NaN  
+17                1.052541                      0.241407  
+18                1.052541                      0.241407  
+19                1.052541                      0.241407  
+Route G 2024 CO2, interior cells (98.2% of the NRT SC CO2): v2.9.1/NRT = 0.900 on the days with an NRT file and 1.222 on all days; 26.3% of the v2.9.1 CO2 fell on the days without an NRT file (estimate from the other years: median 20.92%, IQR 12.11-23.82%)
+Route G 2024 CO2, State: v2.9.1 10.643 Mt (cells weighted by their area in SC; see the check above for its accuracy) against NRT 8.705 Mt (texts v8)
+Route G 2025 CO2, interior cells (97.6% of the NRT SC CO2): v2.9.1/NRT = 1.050 on the days with an NRT file and 1.053 on all days; 0.2% of the v2.9.1 CO2 fell on the days without an NRT file
+Route G 2025 CO2, State: v2.9.1 11.042 Mt (cells weighted by their area in SC; see the check above for its accuracy) against NRT 10.495 Mt (texts v8)
+CO2 v2.9.1/NRT (interior, days with NRT): [0.9, 1.05] | share on days without NRT (%): [26.3, 0.2]
+CO v2.9.1/NRT (interior, days with NRT): [0.9, 1.05] | share on days without NRT (%): [26.3, 0.2]
+CH4 v2.9.1/NRT (interior, days with NRT): [0.9, 1.05] | share on days without NRT (%): [26.3, 0.2]
+NH3 v2.9.1/NRT (interior, days with NRT): [0.9, 1.05] | share on days without NRT (%): [26.3, 0.2]
+SO2 v2.9.1/NRT (interior, days with NRT): [0.9, 1.05] | share on days without NRT (%): [26.3, 0.2]
+NO v2.9.1/NRT (interior, days with NRT): [nan, nan] | share on days without NRT (%): [nan, nan]
+NO2 v2.9.1/NRT (interior, days with NRT): [nan, nan] | share on days without NRT (%): [nan, nan]
+PM25 v2.9.1/NRT (interior, days with NRT): [0.9, 1.05] | share on days without NRT (%): [26.3, 0.2]
+OC v2.9.1/NRT (interior, days with NRT): [0.9, 1.05] | share on days without NRT (%): [26.3, 0.2]
+BC v2.9.1/NRT (interior, days with NRT): [0.9, 1.05] | share on days without NRT (%): [26.3, 0.2]
+    year  month  days_without_nrt  v291_int_CO2   nrt_int_CO2  CO2_v291_over_nrt_days_with_nrt
+0   2024      1                 0  5.059549e+05  5.621722e+05                             0.90
+1   2024      2                 1  4.852540e+05  5.309006e+05                             0.90
+2   2024      3                 0  4.614400e+05  5.127111e+05                             0.90
+3   2024      4                 0  5.575898e+05  6.195442e+05                             0.90
+4   2024      5                 0  5.489517e+05  6.099464e+05                             0.90
+5   2024      6                 0  4.879533e+05  5.421703e+05                             0.90
+6   2024      7                17  1.747219e+06  6.586585e+05                             0.90
+7   2024      8                 4  2.569539e+06  2.184480e+06                             0.90
+8   2024      9                12  1.380145e+06  6.563792e+05                             0.90
+9   2024     10                 0  5.823747e+05  6.470831e+05                             0.90
+10  2024     11                 6  5.721256e+05  4.183733e+05                             0.90
+11  2024     12                 0  5.457286e+05  6.063651e+05                             0.90
+12  2025      1                 0  6.343243e+05  6.041184e+05                             1.05
+13  2025      2                 0  4.856075e+05  4.624833e+05                             1.05
+14  2025      3                 0  5.352188e+05  5.097322e+05                             1.05
+15  2025      4                 1  6.346135e+05  5.838387e+05                             1.05
+16  2025      5                 0  5.760416e+05  5.486110e+05                             1.05
+17  2025      6                 0  6.968443e+05  6.636613e+05                             1.05
+18  2025      7                 0  1.438560e+06  1.370057e+06                             1.05
+19  2025      8                 0  2.703380e+06  2.574648e+06                             1.05
+20  2025      9                 0  1.258050e+06  1.198143e+06                             1.05
+21  2025     10                 0  7.195178e+05  6.852551e+05                             1.05
+22  2025     11                 1  5.455085e+05  5.153012e+05                             1.05
+23  2025     12                 0  5.529497e+05  5.266188e+05                             1.05
+   year           mesorregiao      v291_CO2       nrt_CO2   v291_pct    nrt_pct
+0  2024  Grande Florianópolis  3.110465e+06  2.558532e+06  29.224080  29.389977
+1  2024     Norte Catarinense  3.116023e+06  2.619541e+06  29.276303  30.090798
+2  2024               Serrana  4.417012e+06  3.527384e+06  41.499617  40.519225
+3  2025  Grande Florianópolis  3.220183e+06  3.047520e+06  29.163241  29.039004
+4  2025     Norte Catarinense  3.267912e+06  3.100126e+06  29.595494  29.540276
+5  2025               Serrana  4.553830e+06  4.346928e+06  41.241266  41.420720
+                     days species           NRT    final_v251          v291  final251_over_NRT  v291_over_final251  v291_over_NRT
+0                all days     CO2  2.225328e+06  1.879967e+06  2.010239e+06           0.844805            1.069295       0.903345
+1                all days      CO  8.315283e+04  7.024788e+04  7.511568e+04           0.844805            1.069295       0.903345
+2                all days     CH4  2.639772e+03  2.230091e+03  2.384625e+03           0.844805            1.069295       0.903345
+3                all days     NH3  7.391362e+02  6.244256e+02  6.676949e+02           0.844805            1.069295       0.903345
+4                all days     SO2  1.187898e+03  1.003541e+03  1.073081e+03           0.844805            1.069295       0.903345
+5                all days    PM25  9.503180e+03  8.028329e+03  8.584649e+03           0.844805            1.069295       0.903345
+6                all days      OC  3.431704e+03  2.899119e+03  3.100012e+03           0.844805            1.069295       0.903345
+7                all days      BC  4.883579e+02  4.125669e+02  4.411556e+02           0.844805            1.069295       0.903345
+8   days with an NRT file     CO2  2.225328e+06  1.865694e+06  2.002795e+06           0.838391            1.073485       0.900000
+9   days with an NRT file      CO  8.315283e+04  6.971455e+04  7.483754e+04           0.838391            1.073485       0.900000
+10  days with an NRT file     CH4  2.639772e+03  2.213160e+03  2.375795e+03           0.838391            1.073485       0.900000
+11  days with an NRT file     NH3  7.391362e+02  6.196849e+02  6.652226e+02           0.838391            1.073485       0.900000
+12  days with an NRT file     SO2  1.187898e+03  9.959222e+02  1.069108e+03           0.838391            1.073485       0.900000
+13  days with an NRT file    PM25  9.503180e+03  7.967377e+03  8.552862e+03           0.838391            1.073485       0.900000
+14  days with an NRT file      OC  3.431704e+03  2.877108e+03  3.088534e+03           0.838391            1.073485       0.900000
+15  days with an NRT file      BC  4.883579e+02  4.094347e+02  4.395221e+02           0.838391            1.073485       0.900000
+Route G Jan-Apr 2024 CO2 (interior cells, days with an NRT file): final v2.5.1/NRT = 0.838 (detections, same code); v2.9.1/final v2.5.1 = 1.073 (code, final detections); v2.9.1/NRT = 0.900
+   year species grid_version  grid_State_cell_fraction  grid_interior   texts_State  texts_interior         texts_source  grid_State_cell_fraction_change_pct  grid_interior_change_pct  texts_State_change_pct  \
+0  2023     CO2          2.5              1.054792e+07   1.035231e+07  1.055698e+07    1.035231e+07  FINN_SC v2.5/v2.5.1                                  NaN                       NaN                     NaN   
+1  2024     CO2        2.9.1              1.064350e+07   1.044428e+07  8.705457e+06    8.548784e+06           NRT v2.5.1                             0.906152                  0.888347              -17.538404   
+4  2025     CO2        2.9.1              1.104193e+07   1.078062e+07  1.049457e+07    1.024247e+07           NRT v2.5.1                             3.743375                  3.220330               20.551663   
+
+   texts_interior_change_pct  
+0                        NaN  
+1                 -17.421492  
+4                  19.811976  
+Route G CO2 2023->2024: final gridded files +0.9% (interior cells) and +0.9% (State, cell fractions); texts v8 -17.4% (interior cells) and -17.5% (State)
+Route G CO2 2024->2025: final gridded files +3.2% (interior cells) and +3.7% (State, cell fractions); texts v8 +19.8% (interior cells) and +20.6% (State)
+
+######## cell 35 (4s)
+skipped: no FINNv2.9.1 text (each fire) file was found (section 5)
+
+######## cell 37 (4s)
+# FINN 2024-2025: NRT v2.5.1 against FINNv2.9.1 (final detections), Santa Catarina
+
+Run of 2026-11-17 18:57 (Colab). Files: gdex_catalog.csv, v291_file_stats.csv.
+
+- NRT 2024: ID convention FIREID=detection (single coordinate per FIREID 100.0%, per POLYID 33.791%)
+- NRT 2025: ID convention FIREID=detection (single coordinate per FIREID 100.0%, per POLYID 33.1%)
+- Days without an NRT file: 42 (2024: 40, 2025: 2)
+- Route T skipped: no FINNv2.9.1 text (each fire) file for 2024-2025 was found. Sections 6-13 and 15 do not run; the emissions are compared with the gridded files (section 14). For detections, events, area and municipalities, save the GDEX download list of the text files in /tmp/claude-0/-home-claude/205bd0e1-853a-5c2c-b6b9-36306d93baf9/scratchpad/nbtest/drive/FINN_check.
+- Route G: netCDF files to read: 22 | 2023: CO2/NH3 (v2.5), 2024: BC/CH4/CO/CO2/NH3/NO/NO2/OC/PM25/SO2 (v2.9.1), 2025: BC/CH4/CO/CO2/NH3/NO/NO2/OC/PM25/SO2 (v2.9.1)
+- Years <= 2023 with v2.9.1 text files: [] | overlap year(s) for section 12: []
+- final v2.5.1 2024: ID convention FIREID=detection (single coordinate per FIREID 100.0%, per POLYID 33.943%)
+- Grid 0.100 x 0.100 deg, 150 x 180 cells; SC box 37 x 44; 1273 cells entirely inside SC, 153 on the border; area inside SC from the cell fractions 146,429 km2 (IBGE: about 95,700 km2)
+- Route G units, v2.5: CO2: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1; NH3: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1
+- Route G units, v2.9.1: BC: 'molecules/cm2/s': molecules (attribute molecular_weight), per cm2, rate x seconds of the step x 1; CH4: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1; CO2: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1; CO: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1; NH3: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1; NO2: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1; NO: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1; OC: 'kg m-2 s-1': kg (-), per m2, rate x seconds of the step x 1; PM25: 'kg m-2 s-1': kg (-), per m2, rate x seconds of the step x 1; SO2: 'molecules/cm2/s': molecules (molar mass table), per cm2, rate x seconds of the step x 1
+- Route G check CO2, 2023-2023 (gridded v2.5 files against the FINN_SC records): interior cells ratio 1.000-1.000; State from the cell fractions over FINN_SC point in polygon 0.999-0.999; interior cells hold 98.1-98.1% of the FINN_SC CO2
+- Route G check NH3, 2023-2023 (gridded v2.5 files against the FINN_SC records): interior cells ratio 1.000-1.000; State from the cell fractions over FINN_SC point in polygon 0.999-0.999; interior cells hold 98.1-98.1% of the FINN_SC CO2
+- Route G 2024 (v2.9.1): 366 daily steps of 366 days; days with zero CO2 worldwide: 0 []
+- Route G 2024: on the 40 days without an NRT file, v2.9.1 has CO2 in the interior cells of SC on 40 days (2,750.4 kt)
+- Route G 2025 (v2.9.1): 365 daily steps of 365 days; days with zero CO2 worldwide: 0 []
+- Route G 2025: on the 2 days without an NRT file, v2.9.1 has CO2 in the interior cells of SC on 2 days (26.0 kt)
+- Route G 2024 CO2, interior cells (98.2% of the NRT SC CO2): v2.9.1/NRT = 0.900 on the days with an NRT file and 1.222 on all days; 26.3% of the v2.9.1 CO2 fell on the days without an NRT file (estimate from the other years: median 20.92%, IQR 12.11-23.82%)
+- Route G 2024 CO2, State: v2.9.1 10.643 Mt (cells weighted by their area in SC; see the check above for its accuracy) against NRT 8.705 Mt (texts v8)
+- Route G 2025 CO2, interior cells (97.6% of the NRT SC CO2): v2.9.1/NRT = 1.050 on the days with an NRT file and 1.053 on all days; 0.2% of the v2.9.1 CO2 fell on the days without an NRT file
+- Route G 2025 CO2, State: v2.9.1 11.042 Mt (cells weighted by their area in SC; see the check above for its accuracy) against NRT 10.495 Mt (texts v8)
+- Route G Jan-Apr 2024 CO2 (interior cells, days with an NRT file): final v2.5.1/NRT = 0.838 (detections, same code); v2.9.1/final v2.5.1 = 1.073 (code, final detections); v2.9.1/NRT = 0.900
+- Route G CO2 2023->2024: final gridded files +0.9% (interior cells) and +0.9% (State, cell fractions); texts v8 -17.4% (interior cells) and -17.5% (State)
+- Route G CO2 2024->2025: final gridded files +3.2% (interior cells) and +3.7% (State, cell fractions); texts v8 +19.8% (interior cells) and +20.6% (State)
+
+['SUMMARY.md', 'final2024_v251_file_stats.csv', 'gdex_catalog.csv', 'gdex_listing_log.csv', 'grid_cells_SC.csv', 'gridded_check_2012_2023.csv', 'gridded_daily.csv', 'gridded_daily_CO2_2024_2025.png', 'gridded_jan_apr_2024_three_products.csv', 'gridded_mesoregion_2024_2025.csv', 'gridded_monthly_2024_2025.csv', 'gridded_series_2012_2025.csv', 'gridded_series_CO2.png', 'gridded_yearly_2024_2025.csv', 'nc_file_info.csv']
+ALL CELLS OK 4s
