@@ -66,3 +66,52 @@ references:
       name: "NSF National Center for Atmospheric Research"
     year: 2022
     doi: "10.5065/XNPA-AF09"
+  # Article that this repository accompanies (ES&T manuscript, 2026). Journal, year, volume, issue, pages and DOI
+  # are left out until publication; add them here (journal, year, volume, issue, start, end, doi) and change
+  # status to "in-press" or remove it when the article is published.
+  - type: article
+    status: in-preparation
+    title: "Methodological choices rival interannual variability in satellite-based fire emission estimates for a subtropical region of southern Brazil"
+    authors:
+      - family-names: "Santos-Silva"
+        given-names: "Jéssica Caroline"
+        orcid: "https://orcid.org/0000-0001-9456-4234"
+        affiliation: "Universidade da Região de Joinville (UNIVILLE), Joinville, Santa Catarina, Brazil"
+      - family-names: "Oliveira e Silva"
+        given-names: "Paulo Teles"
+        name-particle: "de"
+        orcid: "https://orcid.org/0009-0008-1819-417X"
+        affiliation: "Universidade do Planalto Catarinense (UNIPLAC), Lages, Santa Catarina, Brazil"
+      - family-names: "Nunes"
+        given-names: "Carina"
+        orcid: "https://orcid.org/0000-0003-0734-3463"
+        affiliation: "Universidade do Extremo Sul Catarinense (UNESC), Criciúma, Santa Catarina, Brazil"
+      - family-names: "Siegloch"
+        given-names: "Ana Emília"
+        orcid: "https://orcid.org/0000-0002-4200-8532"
+        affiliation: "Universidade do Planalto Catarinense (UNIPLAC), Lages, Santa Catarina, Brazil"
+      - family-names: "Silva"
+        given-names: "Bruna Fernanda"
+        name-particle: "da"
+        orcid: "https://orcid.org/0000-0002-3513-8072"
+        affiliation: "Universidade do Planalto Catarinense (UNIPLAC), Lages, Santa Catarina, Brazil"
+      - family-names: "Rosa"
+        given-names: "Cleonice Gonçalves"
+        name-particle: "da"
+        orcid: "https://orcid.org/0000-0003-0894-8464"
+        affiliation: "Universidade da Região de Joinville (UNIVILLE), Joinville, Santa Catarina, Brazil"
+      - family-names: "Agostinetto"
+        given-names: "Lenita"
+        orcid: "https://orcid.org/0000-0002-0468-883X"
+        affiliation: "Universidade do Planalto Catarinense (UNIPLAC), Lages, Santa Catarina, Brazil"
+      - family-names: "Montedo"
+        given-names: "Oscar Rubem Klegues"
+        orcid: "https://orcid.org/0000-0002-3350-6732"
+        affiliation: "Universidade do Extremo Sul Catarinense (UNESC), Criciúma, Santa Catarina, Brazil"
+    # journal:
+    # year:
+    # volume:
+    # issue:
+    # start:
+    # end:
+    # doi:

@@ -19,10 +19,29 @@
   and 2025 maps, modal class, year-paired cell-years; 20 km block bootstrap). Tested with the Collection 10 maps in
   place of Collection 11 (it reproduced the a13 selection ratios); `run_analysis.py` runs it only when the 14 `.npz`
   files exist.
-* `tools/toc_est_v6/` (new): the two TOC graphics drawn for the ES&T revision (notebook sketch, transparent with
-  `--no-paper`; realistic and watercolour scene).
+* `tools/toc_est_v6/` (new): the TOC graphics drawn for the ES&T revision: notebook sketch (`toc_caderno.py`,
+  transparent with `--no-paper`; `toc_caderno_v3.py`, transparent by default, each ratio labelled with the two
+  estimates it compares; `toc_caderno_v4.py`, which replaces v3: a short note in small grey type under each ratio
+  names the two estimates, e.g. "CO2: highest ÷ lowest year", "area: FINN ÷ mapped, medians"; `toc_caderno_v5.py`,
+  which replaces v4: adds an inset of Brazil with the South region and Santa Catarina (from
+  `data/external/ibge_br_uf_2024_simplified.geojson`), "southern Brazil, 95,700 km2" (IBGE 2024 AREA_KM2 sum,
+  95,730.685 km2) and the 2025 burned area, 161 km2 mapped (`mapbiomas_fogo_raf2025_values.csv`, 16,141 ha) and
+  2,242 km2 in FINN (`series_state_all_products.csv`, MODIS+VIIRS v2.5.1); "FINN, 2012-2025" moved to the title line;
+  `toc_caderno_v6.py`, which replaces v5: maps moved up, the 2025 burned area below them, title "Open burning emission
+  inventory" with "method choices vs. year-to-year change" as the heading of the ratio panel, font Inter (`FONT`);
+  `toc_caderno_v7.py`, which replaces v6: that heading right-aligned and set lower, away from the orange rule)
+  and realistic and watercolour scene (`toc_aquarela.py`).
 * `docs/results_map.md` and `.pt-BR.md`: new section for the ES&T v6 values. `README.md` and `.pt-BR.md`: a01-a23.
   Nothing else in the pipeline changed.
+* `a23_est_v6_review.py`, block A, extended the same day (formal definition of the counting units, ES&T SI Section
+  S28): per year and version, detections in more than one POLYID (none), FIREIDs and POLYIDs that reappear on another
+  day of the same year (385 and 320 in 2012-2025; 364 and 318 in the NRT files of 2024-2025), the largest number of
+  records per detection (6), detections per screened event (1.16-1.22 in v2.5, 1.06-1.07 in v2.5.1) and the literal
+  reading of the README (96 536 FIREIDs against 83 512 events, +15.6 %). Checked in `tests/test_est_v6.py`; the hashes
+  of `units_by_version.csv` and of the a23 log were refreshed in `results/MANIFEST.sha256` (112 OK). `docs/analysis.md` and `.pt-BR.md`,
+  section 3: the formal definition.
+* `CITATION.cff`: the ES&T article added under `references` (`status: in-preparation`); journal, year, volume, issue,
+  pages and DOI are left as comments until publication.
 
 ## 2026-11-18 (ES&T v7 round): figure of the 2024-2025 NRT gap; Figure 4 of the ES&T paper in the style of Figure S4
 

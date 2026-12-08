@@ -16,6 +16,9 @@ def test_units_by_version():
     assert U.detections.sum() == 96536 and U.events.sum() == 83512
     assert U.fireids_with_more_than_one_coordinate.sum() == 0
     assert U.polyids_with_more_than_one_fireid.sum() == 9287 and U.max_fireids_per_polyid.max() == 17
+    assert U.detections_in_more_than_one_polyid.sum() == 0                     # record < detection < event
+    assert [U.fireids_on_more_than_one_day.sum(), U.polyids_on_more_than_one_day.sum()] == [385, 320]
+    assert r(100 * (U.detections.sum() / U.events.sum() - 1), 1) == 15.6           # README reading
     v25, v251 = U[U.version == "v2.5"], U[U.version == "v2.5.1"]
     assert [r(v25.detections_per_event.min(), 2), r(v25.detections_per_event.max(), 2)] == [1.16, 1.21]
     assert [r(v251.detections_per_event.min(), 2), r(v251.detections_per_event.max(), 2)] == [1.06, 1.06]

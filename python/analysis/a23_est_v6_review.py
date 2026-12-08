@@ -43,10 +43,19 @@ for (y, v), g in mv.groupby(["year", "version"]):
     coords = g.groupby(["DAY", "FIREID"])[["LONGI", "LATI"]].nunique()
     multi_coord = int(((coords.LONGI > 1) | (coords.LATI > 1)).sum())
     per_poly = g.groupby(["DAY", "POLYID"]).FIREID.nunique()
+    det_poly = g.groupby(["DAY", "FIREID"]).POLYID.nunique()
     rows.append(dict(year=y, version=v, records=len(g), detections=len(det), events=len(ev),
                      detections_per_event=len(det) / len(ev), fireids_with_more_than_one_coordinate=multi_coord,
-                     polyids_with_more_than_one_fireid=int((per_poly > 1).sum()), max_fireids_per_polyid=int(per_poly.max())))
+                     polyids_with_more_than_one_fireid=int((per_poly > 1).sum()), max_fireids_per_polyid=int(per_poly.max()),
+                     detections_in_more_than_one_polyid=int((det_poly > 1).sum()),
+                     fireids_on_more_than_one_day=int((g.groupby("FIREID").DAY.nunique() > 1).sum()),
+                     polyids_on_more_than_one_day=int((g.groupby("POLYID").DAY.nunique() > 1).sum()),
+                     max_records_per_detection=int(g.groupby(["DAY", "FIREID"]).size().max())))
 U = pd.DataFrame(rows)
+EV = pd.read_csv(TAB / "events.csv.gz")
+scr = EV[(EV.sensor == "MODIS+VIIRS") & (~EV.flag)].groupby(["year", "version"]).size().rename("events_screened")
+U = U.merge(scr.reset_index(), on=["year", "version"], how="left")
+U["detections_per_screened_event"] = U.detections / U.events_screened
 U.to_csv(TAB / "units_by_version.csv", index=False)
 L("A. counting units, MODIS+VIIRS records (events include the persistent thermal anomalies)")
 L(U.round(3).to_string(index=False))
@@ -56,6 +65,15 @@ for v, g in U.groupby("version"):
 L(f"   all years: {U.detections.sum()} (DAY, FIREID) combinations, {U.fireids_with_more_than_one_coordinate.sum()} with more "
   f"than one coordinate; {U.events.sum()} (DAY, POLYID) combinations, {U.polyids_with_more_than_one_fireid.sum()} "
   f"({100 * U.polyids_with_more_than_one_fireid.sum() / U.events.sum():.1f}%) with 2 to {U.max_fireids_per_polyid.max()} FIREIDs")
+L(f"   every detection in exactly one POLYID: {U.detections_in_more_than_one_polyid.sum() == 0} "
+  f"({U.detections_in_more_than_one_polyid.sum()} exceptions); identifiers reused on another day of the same year: "
+  f"{U.fireids_on_more_than_one_day.sum()} FIREIDs, {U.polyids_on_more_than_one_day.sum()} POLYIDs (DAY must be in both keys); "
+  f"up to {U.max_records_per_detection.max()} records per detection")
+L(f"   reading of the README (each FIREID a fire): {U.detections.sum()} fires instead of {U.events.sum()} events "
+  f"(+{100 * (U.detections.sum() / U.events.sum() - 1):.1f}%)")
+for v, g in U.groupby("version"):
+    L(f"   {v}: detections per screened event (the events of Table S1) {g.detections_per_screened_event.min():.3f} to "
+      f"{g.detections_per_screened_event.max():.3f}")
 
 # ------------------------------------------------------------------ B. persistent thermal anomalies by municipality
 E = pd.read_csv(TAB / "events.csv.gz")

@@ -55,6 +55,19 @@ sua AREA (empates resolvidos pela ordem alfabética), e as contagens municipais 
 dos eventos de 2012 a 2025 tiveram registros em mais de um município. Os antigos "focos" da versão preliminar
 contavam registros.
 
+Definição formal (Informação Suplementar do artigo da ES&T, seção S28). Para um produto e um ano, a detecção é
+uma combinação distinta (ano, sensor, versão, DAY, FIREID) e o evento uma combinação distinta (ano, sensor,
+versão, DAY, POLYID) (`finn_sc.events.DET_KEY` e `EVENT_KEY`). Nos registros MODIS+VIIRS de 2012 a 2025, toda
+detecção tem uma coordenada e um POLYID, o que encaixa as unidades (registro ⊂ detecção ⊂ evento) e impede que
+haja mais eventos do que detecções. O DAY entra nas duas chaves porque 385 FIREIDs e 320 POLYIDs reaparecem em
+outro dia do mesmo ano (364 e 318 nos arquivos NRT de 2024 e 2025). Área e emissões de um evento ou de uma
+detecção são somas sobre os seus registros, e os totais anuais somam todos os registros, de modo que só as
+contagens dependem da unidade. Com todos os eventos antes da triagem, as detecções por evento ficam entre 1,16
+e 1,21 na v2.5 (2012 a 2021) e em 1,06 na v2.5.1 (2022 a 2025). Com os eventos triados, ficam entre 1,16 e 1,22
+e entre 1,06 e 1,07. A leitura literal do README (cada FIREID um fogo) daria 96.536 fogos em vez de 83.512
+eventos, 15,6% a mais. Fonte: `python/analysis/a23_est_v6_review.py`, `results/tables/units_by_version.csv` e
+`tests/test_est_v6.py`.
+
 ## 4. Anomalias térmicas persistentes
 
 O produto de fogo ativo MODIS C6/C6.1 classifica como fonte estática os locais detectados em 16 dias ou mais

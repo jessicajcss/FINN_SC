@@ -52,6 +52,18 @@ not emissions. Each event is assigned to the municipality that holds the largest
 alphabetical order), so municipal counts add up to the state total; 0.8 % of the 2012–2025 events had
 records in more than one municipality. The former *focos* of the draft counted records.
 
+Formal definition (ES&T Supporting Information, Section S28). For one product and year, a detection is a
+distinct (year, sensor, version, DAY, FIREID) and an event a distinct (year, sensor, version, DAY, POLYID)
+(`finn_sc.events.DET_KEY`, `EVENT_KEY`). In the MODIS+VIIRS records of 2012–2025 every detection has one
+coordinate and one POLYID, so record ⊂ detection ⊂ event and events never outnumber detections. DAY must be
+in both keys: 385 FIREIDs and 320 POLYIDs reappear on another day of the same year (364 and 318 in the NRT
+files of 2024–2025). The area and emissions of an event or a detection are sums over its records, and the
+annual totals are sums over all records, so only the counts depend on the unit. Detections per event, all
+events before screening: 1.16–1.21 in v2.5 (2012–2021) and 1.06 in v2.5.1 (2022–2025); screened events:
+1.16–1.22 and 1.06–1.07. Reading the README literally (each FIREID a fire) gives 96 536 fires instead of
+83 512 events (+15.6 %). Source: `python/analysis/a23_est_v6_review.py`, `results/tables/units_by_version.csv`,
+`tests/test_est_v6.py`.
+
 ## 4. Persistent thermal anomalies
 
 The MODIS C6/C6.1 active-fire product classifies as static sources the locations detected on 16 or more
