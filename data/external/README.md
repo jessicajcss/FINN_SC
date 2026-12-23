@@ -4,7 +4,8 @@
 |---|---|---|
 | `sc_municipios_2024_atributos.csv` | `CD_MUN, NM_MUN, AREA_KM2` (IBGE 2024) and `mesorregiao` (IBGE 1990) for the 295 municipalities | section 3 |
 | `mapbiomas_fogo_col4_SC_municipal_km2_2012_2024.csv` | MapBiomas Fogo Collection 4 burned area per municipality and year (km²) | section 4 |
-| `era5land_oni_SC_fire_season_2012_2025.csv` | ERA5-Land July–November precipitation (mm), 2 m temperature (°C), VPD (kPa), soil water (m³ m⁻³); mean ONI of JAS, ASO, SON | section 5 |
+| `era5land_oni_SC_fire_season_2012_2025.csv` | ERA5-Land July–November precipitation (mm), 2 m temperature (°C), VPD (kPa), soil water (m³ m⁻³); mean ONI of JAS, ASO, SON (the traditional Oceanic Niño Index of NOAA CPC, not the relative index, RONI) | section 5 |
+| `oni_roni_cpc_seasons_2012_2025.csv` | ONI and RONI of JAS, ASO and SON, 2012–2025, from the NOAA CPC files `oni.ascii.txt` and `RONI.ascii.txt` (ERSST v6; files of 3 Dec 2026, read on 23 Dec 2026); used by a31 | section 5 |
 | `mapbiomas_lulc2023_SC_municipal_fractions.csv` | MapBiomas 2023 fractions (0–1) of forest, grassland, pasture, agriculture, silviculture — **provisional, 277 municipalities** | section 6 |
 | `finn15_2020_SC_records.csv` | the 4609 FINN v1.5 records of 2020 inside SC (DAY, POLYID, FIREID, GENVEG, AREA, BMASS, CO2, CO, PM25, LONGI, LATI, NM_MUN); used by a11 (v2.4.0) | section 11 |
 | `mcd64a1_SC_municipal_km2_2012_2024.csv` | MCD64A1 C6.1 burned area (km²) by municipality and year, 2012-2024 (CD_MUN, NM_MUN, year, burned_km2); used by a12 (v2.5.0) | section 12 |
@@ -12,8 +13,8 @@
 | `mapbiomas_c10_lulc2023_SC_120m.npz` | MapBiomas Collection 10.1, 2023, State window at ~120 m (Figure 1 since v2.5.0) | section 12 |
 | `mapbiomas_c10_lulc2023_SC_class_areas.csv` | class areas inside the State, 2023, at ~60 m (Figure 1 legend; a12) | section 12 |
 | `legacy_bbox_record_counts.csv` | records per product-year in the legacy box file (pipeline diagnostic) | section 7 |
-| `ibge_sc_municipal_pop2022_gdp2021_2023.csv` | resident population (2022 Census, SIDRA table 4709), GDP 2021 and 2023 and gross value added 2021 by activity (SIDRA table 5938) of the 295 municipalities; read with a browser on 8 Nov 2026 (the header lines give the queries and the state and national totals); used by a17 (v2.6, manuscript v7.2) | section 12 |
-| `comexstat_SC_municipios_2025.xlsx` | exports of Santa Catarina in 2025 by municipality, month and HS4 heading (US$ FOB, net kg), exported by the authors from Comex Stat (MDIC/SECEX, https://comexstat.mdic.gov.br) on 8 Nov 2026; Comex Stat assigns each export to the municipality of the tax domicile of the exporting company; used by a18 (v2.6, manuscript v7.2) | section 12 |
+| `ibge_sc_municipal_pop2022_gdp2021_2023.csv` | resident population (2022 Census, SIDRA table 4709), GDP 2021 and 2023 and gross value added 2021 by activity (SIDRA table 5938) of the 295 municipalities; read with a browser on 8 Nov 2026 (the header lines give the queries and the state and national totals); used by a17 (v2.6) | section 12 |
+| `comexstat_SC_municipios_2025.xlsx` | exports of Santa Catarina in 2025 by municipality, month and HS4 heading (US$ FOB, net kg), exported by the authors from Comex Stat (MDIC/SECEX, https://comexstat.mdic.gov.br) on 8 Nov 2026; Comex Stat assigns each export to the municipality of the tax domicile of the exporting company; used by a18 (v2.6) | section 12 |
 | `raw/` | the files as received (Earth Engine export, NotebookB outputs), kept for traceability | sections 4–6 |
 
 ## teixeira2025_tableC1_SC_finn15.csv (added 2026-11-09)

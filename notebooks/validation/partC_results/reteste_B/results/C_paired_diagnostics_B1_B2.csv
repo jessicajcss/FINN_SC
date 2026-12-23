@@ -1,0 +1,13 @@
+session,estimate,phase2_cells,T_km2,finn_over_T
+B1,"final labels, 60 check cells (primary)",60,3927.8,1.7581
+B1,labels of B1,45,8079.1,0.8548
+B1,final labels on the check cells usable with B1,45,3848.4,1.7944
+B1,"final labels, points 0/1 for A and B1",44,3974.4,1.7375
+B1,"B1, points 0/1 for A and B1",44,8065.3,0.8562
+B1,"final labels, points B1 could not judge unlabeled",44,4150.7,1.6637
+B2,"final labels, 60 check cells (primary)",60,3927.8,1.7581
+B2,labels of B2,60,4054.3,1.7033
+B2,final labels on the check cells usable with B2,60,3927.8,1.7581
+B2,"final labels, points 0/1 for A and B2",60,3867.7,1.7855
+B2,"B2, points 0/1 for A and B2",60,3984.7,1.7331
+B2,"final labels, points B2 could not judge unlabeled",60,4048.6,1.7057

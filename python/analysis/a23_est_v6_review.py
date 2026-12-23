@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""a23 - values added to the ES&T manuscript v6 and Supporting Information v3 (review of 2026-12-07).
+"""a23 - values of the ES&T manuscript and of its Supporting Information (2026-12-07).
 
 Each block writes one table and prints the values quoted in the manuscript (log results/logs/a23_est_v6_review.txt).
   A  counting units by FINN version: detections = distinct (DAY, FIREID), events = distinct (DAY, POLYID), per year and

@@ -1,0 +1,28 @@
+cells 23806; R reproduced from events.csv.gz in all cells
+2012-2025 (main text): R >= 7 of 14: 7.8% of cells; grassland-dominated cells with high recurrence 53.6%; grassland share of high cells 41.5%; selection ratio 6.84 (95% 5.67-8.37)
+without 2024: R >= 7 of 13: 6.5% of cells; grassland-dominated cells with high recurrence 45.6%; grassland share of high cells 42.5%; selection ratio 7.00 (95% 5.86-8.73)
+2012-2023: R >= 6 of 12: 9.1% of cells; grassland-dominated cells with high recurrence 54.1%; grassland share of high cells 36.0%; selection ratio 5.93 (95% 5.00-7.18)
+  2012-2025 (main text): SR forest 0.51 (0.41-0.63); plantation 0.44 (0.32-0.60)
+  without 2024: SR forest 0.51 (0.40-0.64); plantation 0.38 (0.25-0.54)
+  2012-2023: SR forest 0.54 (0.44-0.66); plantation 0.48 (0.35-0.65)
+k (tropical / temperate per temperate-forest record): CO2 3.9340, CO 2.7561, PM25 2.3863
+tropical-class factors (CO2, MODIS+VIIRS) reproduce forest_class_scenario_annual.csv
+CO2 2012-2021 | detection x class x area (FINN, MapBiomas, MCD64A1): year 6.0%; detection 0.1%; forest class 9.1%; area term 82.9%; interactions 1.8%
+CO2 2012-2021 | detection x class x area (FINN, MapBiomas): year 5.8%; detection 0.4%; forest class 10.2%; area term 82.0%; interactions 1.6%
+CO2 2012-2021 | detection x class (FINN area): year 27.1%; detection 10.1%; forest class 62.6%; interactions 0.2%
+CO2 2012-2023 | detection x class x area (FINN, MapBiomas, MCD64A1): year 5.5%; detection 0.1%; forest class 9.0%; area term 83.5%; interactions 1.8%
+CO2 2012-2023 | detection x class x area (FINN, MapBiomas): year 5.1%; detection 0.4%; forest class 10.5%; area term 82.7%; interactions 1.4%
+CO2 2012-2023 | detection x class (FINN area): year 24.6%; detection 10.1%; forest class 65.1%; interactions 0.2%
+CO 2012-2021 | detection x class x area (FINN, MapBiomas, MCD64A1): year 6.1%; detection 0.1%; forest class 6.8%; area term 85.1%; interactions 1.9%
+CO 2012-2021 | detection x class x area (FINN, MapBiomas): year 6.0%; detection 0.3%; forest class 7.6%; area term 84.4%; interactions 1.6%
+CO 2012-2021 | detection x class (FINN area): year 33.3%; detection 11.7%; forest class 54.8%; interactions 0.1%
+CO 2012-2023 | detection x class x area (FINN, MapBiomas, MCD64A1): year 5.6%; detection 0.1%; forest class 6.7%; area term 85.7%; interactions 1.8%
+CO 2012-2023 | detection x class x area (FINN, MapBiomas): year 5.3%; detection 0.3%; forest class 7.7%; area term 85.2%; interactions 1.4%
+CO 2012-2023 | detection x class (FINN area): year 30.3%; detection 12.0%; forest class 57.6%; interactions 0.1%
+PM25 2012-2021 | detection x class x area (FINN, MapBiomas, MCD64A1): year 6.3%; detection 0.1%; forest class 5.2%; area term 86.6%; interactions 1.9%
+PM25 2012-2021 | detection x class x area (FINN, MapBiomas): year 6.2%; detection 0.3%; forest class 5.8%; area term 86.0%; interactions 1.7%
+PM25 2012-2021 | detection x class (FINN area): year 38.6%; detection 13.6%; forest class 47.7%; interactions 0.1%
+PM25 2012-2023 | detection x class x area (FINN, MapBiomas, MCD64A1): year 5.7%; detection 0.1%; forest class 5.1%; area term 87.2%; interactions 1.9%
+PM25 2012-2023 | detection x class x area (FINN, MapBiomas): year 5.4%; detection 0.3%; forest class 5.9%; area term 86.8%; interactions 1.5%
+PM25 2012-2023 | detection x class (FINN area): year 35.5%; detection 14.0%; forest class 50.5%; interactions 0.1%
+CO2 2012-2021: max/min across the 12 configurations within a year 41-185; without the mapped areas 3.55-4.10; interannual max/min of this inventory 2.88

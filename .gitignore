@@ -36,3 +36,6 @@ venv/
 # Test and tool caches
 .pytest_cache/
 .venv-lock/
+
+# MapBiomas Collection 11 GeoTIFFs (exported by the authors, 2026-12-07; checksums in SHA256SUMS.txt); not distributed
+data/external/raw/mapbiomas_lulc_c11/*.tif

@@ -29,9 +29,9 @@
     "ONLY_DATES": null
   },
   "inputs_md5": {
-    "/sessions/rcw-01rt4jqzwwpenn3acpyobve8/mnt/revisados_out2026/finals/wildfire/FINN_SC/data/derived/finn_sc_records_2003_2025.csv.gz": "e6c3835410870ed797fb3981f85b3ebc",
-    "/sessions/rcw-01rt4jqzwwpenn3acpyobve8/mnt/revisados_out2026/finals/wildfire/FINN_SC/data/inputs/SC_Municipios_2024.shp": "f338b049b19ea64c01f74c7f0e0e5be3",
-    "/sessions/rcw-01rt4jqzwwpenn3acpyobve8/mnt/revisados_out2026/finals/wildfire/FINN_SC/config/config.yml": "a35f928c520e6a8d0101cdcbb9c14021",
+    "data/derived/finn_sc_records_2003_2025.csv.gz": "e6c3835410870ed797fb3981f85b3ebc",
+    "data/inputs/SC_Municipios_2024.shp": "f338b049b19ea64c01f74c7f0e0e5be3",
+    "config/config.yml": "a35f928c520e6a8d0101cdcbb9c14021",
     "/tmp/b2020/BRAIN_output_urls.txt": "96efcd948523b9caf57fbb25e20f82ee"
   },
   "grid": {

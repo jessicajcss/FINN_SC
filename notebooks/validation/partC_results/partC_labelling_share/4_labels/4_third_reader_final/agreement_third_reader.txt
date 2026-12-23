@@ -1,0 +1,19 @@
+Part C, blind third reader (P.T.O.S.): agreement
+
+145 points; answers {0: 94, 1: 44, 9: 7}; confidence {'h': 113, 'l': 29, 'blank': 3}
+105 disputed points (A and B differ between 0 and 1): third reader {0: 73, 1: 25, 9: 7}
+third reader   0   1  9
+A B                    
+0 1           73  17  7
+1 0            0   8  0
+third reader vs A on the 98 disputed points answered 0 or 1: same answer at 81 (82.7%), Cohen's kappa 0.412
+third reader vs B on the 98 disputed points answered 0 or 1: same answer at 17 (17.3%), Cohen's kappa -0.173
+final answers changed against the adjudication by B: 28 of 105
+third reader        0   1  9
+adjudication by B           
+0                  68  16  7
+1                   1   9  0
+9                   4   0  0
+control agreed 0: 20 points; third reader {0: 20}; equal to the common answer at 20
+control agreed 1: 20 points; third reader {0: 1, 1: 19}; equal to the common answer at 19
+40 controls: agreement with the common answer 97.5%, Cohen's kappa 0.950

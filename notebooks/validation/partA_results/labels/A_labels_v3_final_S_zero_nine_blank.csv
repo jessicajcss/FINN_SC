@@ -1,0 +1,493 @@
+point_id,label,answer,origin
+F000,1,1,both
+F001,0,0,both
+F002,1,1,both
+F011,0,0,both
+F012,0,0,both
+F014,0,0,both
+F015,0,0,both
+F016,0,0,both
+F017,0,0,both
+F018,0,0,both
+F019,0,0,both
+F020,0,0,both
+F022,0,0,both
+F028,0,0,both
+F030,0,0,both
+F032,0,0,both
+F033,0,0,both
+F034,,9,both
+F040,0,0,both
+F041,1,1,both
+F043,0,0,both
+F044,1,1,both
+F045,0,0,both
+F046,0,0,both
+F052,0,0,both
+F053,0,0,both
+F054,,9,both
+F055,0,0,both
+F056,1,1,both
+F058,0,0,both
+F059,0,0,both
+F061,0,0,both
+F062,0,0,both
+F064,0,0,both
+F065,0,0,both
+F068,0,0,both
+F069,0,0,both
+F070,0,0,both
+F072,0,0,both
+F073,0,0,both
+F075,0,0,both
+F076,0,0,both
+F077,0,0,both
+F078,0,0,both
+F081,0,0,both
+F082,0,0,both
+F085,0,0,both
+F091,0,0,both
+F093,0,0,both
+F094,1,1,both
+F095,0,0,both
+F096,0,0,both
+F100,0,0,both
+F101,0,0,both
+F102,0,0,both
+F103,0,0,both
+F105,0,0,both
+F106,0,0,both
+F107,1,1,both
+F108,0,0,both
+F110,1,1,both
+F111,0,0,both
+F112,0,0,both
+F113,0,0,both
+F114,0,0,both
+F115,0,0,both
+F116,0,0,both
+F118,1,1,both
+F119,0,0,both
+F121,0,0,both
+F123,0,0,both
+F125,1,1,both
+F128,0,0,both
+F130,0,0,both
+F132,0,0,both
+F133,0,0,both
+F135,0,0,both
+F137,0,0,both
+F139,0,0,both
+F140,0,0,both
+F141,0,0,both
+F142,0,0,both
+F143,0,0,both
+F146,0,0,both
+F147,0,0,both
+F148,0,0,both
+F149,0,0,both
+F152,0,0,both
+F153,0,0,both
+F154,0,0,both
+F155,0,0,both
+F157,0,0,both
+F158,0,0,both
+F159,0,0,both
+F160,0,0,both
+F163,0,0,both
+F164,0,0,both
+F165,0,0,both
+F166,0,0,both
+F167,0,0,both
+F168,0,0,both
+F169,0,0,both
+F170,0,0,both
+F171,0,0,both
+F172,0,0,both
+F175,0,0,both
+F177,0,0,both
+F179,0,0,both
+F180,1,1,both
+F181,0,0,both
+F182,0,0,both
+F186,0,0,both
+F188,0,0,both
+F189,0,0,both
+F190,0,0,both
+F191,0,0,both
+F192,0,0,both
+F193,0,0,both
+F194,0,0,both
+F196,0,0,both
+F197,0,0,both
+F198,0,0,both
+F199,0,0,both
+F200,1,1,both
+F201,0,0,both
+F202,1,1,both
+F204,1,1,both
+F206,0,0,both
+F210,1,1,both
+F212,1,1,both
+F214,1,1,both
+F217,0,0,both
+F218,0,0,both
+F221,0,0,both
+F224,0,0,both
+F226,0,0,both
+F227,1,1,both
+F230,1,1,both
+F231,1,1,both
+F232,1,1,both
+F233,0,0,both
+F234,0,0,both
+F235,1,1,both
+F236,1,1,both
+F238,0,0,both
+F240,1,1,both
+F241,1,1,both
+F242,1,1,both
+F244,0,0,both
+F246,0,0,both
+F247,1,1,both
+F248,0,0,both
+F249,1,1,both
+F251,0,0,both
+F255,1,1,both
+F256,0,0,both
+F257,0,0,both
+F258,1,1,both
+F259,1,1,both
+F261,1,1,both
+F262,1,1,both
+F264,0,0,both
+F265,0,0,both
+F266,0,0,both
+F267,1,1,both
+F268,1,1,both
+F271,0,0,both
+F272,0,0,both
+F274,0,0,both
+F275,0,0,both
+F276,0,0,both
+F277,0,0,both
+F279,1,1,both
+F281,1,1,both
+F284,1,1,both
+F285,0,0,both
+F286,0,0,both
+F287,0,0,both
+F288,0,0,both
+F291,1,1,both
+F292,0,0,both
+F294,0,0,both
+F296,0,0,both
+F297,0,0,both
+M000,1,1,both
+M001,1,1,both
+M003,1,1,both
+M006,1,1,both
+M008,0,0,both
+M009,0,0,both
+M010,0,0,both
+M011,1,1,both
+M013,0,0,both
+M014,0,0,both
+M015,1,1,both
+M017,1,1,both
+M018,1,1,both
+M021,0,0,both
+M023,1,1,both
+M024,1,1,both
+M025,0,0,both
+M026,1,1,both
+M027,1,1,both
+M028,1,1,both
+M029,1,1,both
+M030,0,0,both
+M031,1,1,both
+M032,0,0,both
+M033,1,1,both
+M034,0,0,both
+M035,0,0,both
+M036,1,1,both
+M037,1,1,both
+M038,1,1,both
+M039,1,1,both
+M040,1,1,both
+M041,1,1,both
+M043,1,1,both
+M044,0,0,both
+M045,1,1,both
+M047,0,0,both
+M049,1,1,both
+M052,0,0,both
+M054,1,1,both
+M055,1,1,both
+M056,1,1,both
+M057,1,1,both
+M058,1,1,both
+M059,1,1,both
+M062,1,1,both
+M063,1,1,both
+M064,1,1,both
+M065,1,1,both
+M066,1,1,both
+M067,1,1,both
+M068,1,1,both
+M069,1,1,both
+M071,0,0,both
+M072,0,0,both
+M073,1,1,both
+M074,1,1,both
+M075,0,0,both
+M076,1,1,both
+M077,1,1,both
+M079,0,0,both
+M080,1,1,both
+M081,1,1,both
+M082,1,1,both
+M083,1,1,both
+M085,1,1,both
+M086,1,1,both
+M087,1,1,both
+M091,1,1,both
+M095,1,1,both
+M096,0,0,both
+M097,0,0,both
+M098,1,1,both
+M100,1,1,both
+M102,1,1,both
+M103,1,1,both
+M104,1,1,both
+M105,1,1,both
+M107,1,1,both
+M108,1,1,both
+M109,1,1,both
+M110,1,1,both
+M111,1,1,both
+M112,1,1,both
+M113,1,1,both
+M115,1,1,both
+M117,1,1,both
+M118,1,1,both
+M119,0,0,both
+M120,1,1,both
+M122,1,1,both
+M123,0,0,both
+M125,1,1,both
+M126,1,1,both
+M127,0,0,both
+M129,0,0,both
+M131,0,0,both
+M132,1,1,both
+M136,0,0,both
+M140,1,1,both
+M141,1,1,both
+M142,0,0,both
+M144,1,1,both
+M145,1,1,both
+M146,1,1,both
+M149,1,1,both
+M150,,9,both
+M151,1,1,both
+M152,1,1,both
+M153,1,1,both
+M155,1,1,both
+M156,1,1,both
+M157,1,1,both
+M158,1,1,both
+M159,0,0,both
+M160,0,0,both
+M161,1,1,both
+M162,0,0,both
+M163,1,1,both
+M165,0,0,both
+M166,0,0,both
+M167,1,1,both
+M168,1,1,both
+M170,1,1,both
+M172,1,1,both
+M174,1,1,both
+M175,,9,both
+M176,0,0,both
+M177,0,0,both
+M178,0,0,both
+M179,1,1,both
+M180,1,1,both
+M181,1,1,both
+M182,1,1,both
+M183,0,0,both
+M184,1,1,both
+M185,1,1,both
+M186,0,0,both
+M187,1,1,both
+M189,0,0,both
+M190,1,1,both
+M191,1,1,both
+F084,0,0,adjudicated
+M148,0,0,adjudicated
+F080,,9,adjudicated
+F131,1,1,adjudicated
+F176,,9,adjudicated
+F145,0,0,adjudicated
+F203,0,0,adjudicated
+M143,1,1,adjudicated
+F222,,9,adjudicated
+F150,,9,adjudicated
+F151,,9,adjudicated
+F260,0,0,adjudicated
+F057,0,0,adjudicated
+F029,1,1,adjudicated
+F023,0,0,adjudicated
+M088,,9,adjudicated
+F293,0,0,adjudicated
+M051,0,0,adjudicated
+F071,0,0,adjudicated
+M016,1,1,adjudicated
+M099,1,1,adjudicated
+F283,0,0,adjudicated
+F211,0,0,adjudicated
+F138,0,0,adjudicated
+M022,1,1,adjudicated
+F090,0,0,adjudicated
+F074,1,1,adjudicated
+F060,0,0,adjudicated
+F026,,9,adjudicated
+M130,1,1,adjudicated
+F010,0,0,adjudicated
+M128,,9,adjudicated
+M124,0,0,adjudicated
+F144,1,1,adjudicated
+F298,0,0,adjudicated
+F039,,9,adjudicated
+F269,0,0,adjudicated
+M089,1,1,adjudicated
+M002,1,1,adjudicated
+F282,0,0,adjudicated
+F253,,9,adjudicated
+M061,,9,adjudicated
+F220,1,1,adjudicated
+M121,0,0,adjudicated
+F124,0,0,adjudicated
+F051,1,1,adjudicated
+F088,0,0,adjudicated
+F079,,9,adjudicated
+F229,,9,adjudicated
+F127,,9,adjudicated
+F228,0,0,adjudicated
+F156,0,0,adjudicated
+F098,1,1,adjudicated
+M101,1,1,adjudicated
+F183,0,0,adjudicated
+F250,,9,adjudicated
+F050,0,0,adjudicated
+F237,0,0,adjudicated
+M137,1,1,adjudicated
+M046,,9,adjudicated
+F278,0,0,adjudicated
+M070,,9,adjudicated
+F038,0,0,adjudicated
+M048,1,1,adjudicated
+M169,,9,adjudicated
+M084,0,0,adjudicated
+M019,0,0,adjudicated
+F006,0,0,adjudicated
+M138,0,0,adjudicated
+F263,1,1,adjudicated
+F280,0,0,adjudicated
+F031,0,0,adjudicated
+M060,1,1,adjudicated
+M042,0,0,adjudicated
+F252,0,0,adjudicated
+M092,0,0,adjudicated
+F134,0,0,adjudicated
+M007,,9,adjudicated
+F007,0,0,adjudicated
+F049,0,0,adjudicated
+M164,,9,adjudicated
+F104,0,0,adjudicated
+F009,,9,adjudicated
+F295,,9,adjudicated
+F021,,9,adjudicated
+F109,0,0,adjudicated
+F205,0,0,adjudicated
+M147,,9,adjudicated
+M154,0,0,adjudicated
+F099,,9,adjudicated
+M139,0,0,adjudicated
+M116,0,0,adjudicated
+M053,0,0,adjudicated
+M094,0,0,adjudicated
+M188,0,0,adjudicated
+M134,,9,adjudicated
+F126,,9,adjudicated
+F187,,9,adjudicated
+F136,0,0,adjudicated
+F004,0,0,adjudicated
+F245,0,0,adjudicated
+M133,,9,adjudicated
+F184,,9,adjudicated
+F223,0,0,adjudicated
+M135,,9,adjudicated
+F254,0,0,adjudicated
+M050,1,1,adjudicated
+F048,,9,adjudicated
+F083,0,0,adjudicated
+F219,,9,adjudicated
+F027,,9,adjudicated
+M171,,9,adjudicated
+M114,0,0,adjudicated
+F289,0,0,adjudicated
+F025,,9,adjudicated
+F008,0,0,adjudicated
+F003,,9,0 vs 9
+F005,,9,0 vs 9
+F013,,9,0 vs 9
+F024,,9,0 vs 9
+F035,,9,0 vs 9
+F036,,9,0 vs 9
+F037,,9,0 vs 9
+F042,,9,0 vs 9
+F047,,9,0 vs 9
+F063,,9,0 vs 9
+F066,,9,0 vs 9
+F067,,9,0 vs 9
+F086,,9,0 vs 9
+F087,,9,0 vs 9
+F089,,9,0 vs 9
+F092,,9,0 vs 9
+F097,,9,0 vs 9
+F117,,9,0 vs 9
+F120,,9,0 vs 9
+F122,,9,0 vs 9
+F129,,9,0 vs 9
+F161,,9,0 vs 9
+F162,,9,0 vs 9
+F173,,9,0 vs 9
+F174,,9,0 vs 9
+F178,,9,0 vs 9
+F185,,9,0 vs 9
+F195,,9,0 vs 9
+F207,,9,0 vs 9
+F208,,9,0 vs 9
+F209,,9,0 vs 9
+F213,,9,0 vs 9
+F215,,9,0 vs 9
+F216,,9,0 vs 9
+F225,,9,0 vs 9
+F239,,9,0 vs 9
+F243,,9,0 vs 9
+F270,,9,0 vs 9
+F273,,9,0 vs 9
+F290,,9,0 vs 9
+F299,,9,0 vs 9
+M004,,9,0 vs 9
+M005,,9,0 vs 9
+M012,,9,0 vs 9
+M020,,9,0 vs 9
+M078,,9,0 vs 9
+M090,,9,0 vs 9
+M093,,9,0 vs 9
+M106,,9,0 vs 9
+M173,,9,0 vs 9

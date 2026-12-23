@@ -1,0 +1,14 @@
+Part C, main group 2020-2022: Monte Carlo error and coverage of the 95% bootstrap intervals
+numpy 2.5.3, pandas 3.0.5; seeds 20261213 (pre-registered), 20261218 (20,000), 20261219 (rescaled), 20261220-20261229 (populations and samples)
+estimate 3,928 km2; FINN 6,905.6 km2; FINN/burned 1.76
+1. pre-registered (valmath, 1,000): 2,935-5,092 km2, ratio 1.36-2.35
+2. vectorised = valmath for the same draws: max difference 1.8e-12 km2 (first 300 replicates)
+3. 20,000 replicates: 2,886-5,126 km2, ratio 1.35-2.39
+   20 sets of 1,000: lower end 2,771-2,955 (SD 45), upper end 4,981-5,212 (SD 59) km2
+   ratio bounds over the 20 sets: lower 1.32-1.39, upper 2.34-2.49
+4. analytic: SD 571 km2, 2,810-5,046 km2, ratio 1.37-2.46
+5. rescaled bootstrap (20,000): 2,832-5,126 km2, ratio 1.35-2.44
+6. 10 synthetic populations x 1000 samples: relative bias of the estimate -1.2% to 0.4%
+   coverage of 95% intervals (mean over populations, range): bootstrap 0.913 (0.888-0.922), rescaled 0.920 (0.896-0.932), analytic 0.913 (0.891-0.921)
+   binomial SE of the pooled bootstrap coverage over 10000 samples: 0.0028; of one population (1000 samples): 0.009
+runtime 50 s

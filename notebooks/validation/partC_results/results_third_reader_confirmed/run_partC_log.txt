@@ -1,0 +1,182 @@
+Part C estimates (protocol Sections 9-10). valmath valmath.py
+phase-1 cells with an A value (>= 13 points 0/1): 270 of 270; phase-2 cells with A and adjudicated values: 60 of 60
+cells without an A value: []
+check cells without an adjudicated value: []
+sensitivity 5: cells with gap <= 20 days: 54 of 270
+sensitivity 6: no review of A's labels outside the check sample was made
+MapBiomas at the points:                                                     quantity  estimate  lo95  hi95  cells  cells_contributing  points_numerator  points_denominator
+burned land not mapped by MapBiomas in the season (omission)     0.886 0.827 0.936    270                  84               373                 460
+             MapBiomas-mapped points not burned (commission)     0.146 0.066 0.267    270                  47                13                 100
+
+PRIMARY (km2, June-November):
+                                       group year  n1  n2      T_A       D        T     lo95     hi95  finn_km2  finn_over_T  finn_over_T_lo  finn_over_T_hi
+FINN cells and next cells (S1, S2, S3a, S4a) 2020  60  11 1462.165 435.880 1898.045 1131.791 2857.026  2765.954        1.457           0.968           2.444
+FINN cells and next cells (S1, S2, S3a, S4a) 2021  60  12 1006.999 428.722 1435.721  838.291 2107.324  2565.895        1.787           1.218           3.061
+FINN cells and next cells (S1, S2, S3a, S4a) 2022  60  10  551.765  42.316  594.081  325.405  920.672  1573.786        2.649           1.709           4.836
+FINN cells and next cells (S1, S2, S3a, S4a)  all 180  33 3020.929 906.918 3927.847 2934.741 5092.049  6905.635        1.758           1.356           2.353
+                         FINN cells (S1, S2) 2020  28   6  439.364 228.969  668.333  402.340 1015.746  2765.954        4.139           2.723           6.875
+                         FINN cells (S1, S2) 2021  28   6  313.543 120.243  433.786  209.037  712.081  2565.895        5.915           3.603          12.275
+                         FINN cells (S1, S2) 2022  28   7  273.310  42.316  315.626  134.045  583.173  1573.786        4.986           2.699          11.741
+                         FINN cells (S1, S2)  all  84  19 1026.217 391.528 1417.745  979.799 1913.781  6905.635        4.871           3.608           7.048
+           other cells near fires (S3b, S4b) 2020  14   4   14.780   0.000   14.780    0.000   44.340     0.000        0.000           0.000             inf
+           other cells near fires (S3b, S4b) 2021  14   1  151.521   0.000  151.521   55.098  255.814     0.000        0.000           0.000           0.000
+           other cells near fires (S3b, S4b) 2022  14   4    0.000  30.240   30.240    0.000   90.720     0.000        0.000           0.000             inf
+           other cells near fires (S3b, S4b)  all  42   9  166.301  30.240  196.541   75.767  325.910     0.000        0.000           0.000           0.000
+                        far cells (S5g, S5o) 2020  16   5   20.040   0.000   20.040    0.000   60.120     0.000        0.000           0.000             inf
+                        far cells (S5g, S5o) 2021  16   7    0.000   0.000    0.000    0.000    0.000     0.000          inf             inf             inf
+                        far cells (S5g, S5o) 2022  16   6   14.313   0.000   14.313    0.000   42.940     0.000        0.000           0.000             inf
+                        far cells (S5g, S5o)  all  48  18   34.353   0.000   34.353    0.000   83.020     0.000        0.000           0.000             inf
+                                   all cells 2020  90  20 1496.985 435.880 1932.865 1174.706 2891.635  2765.954        1.431           0.957           2.355
+                                   all cells 2021  90  20 1158.520 428.722 1587.242  973.205 2267.630  2565.895        1.617           1.132           2.637
+                                   all cells 2022  90  20  566.079  72.556  638.634  365.537  983.032  1573.786        2.464           1.601           4.305
+                                   all cells  all 270  60 3221.584 937.158 4158.741 3144.161 5311.327  6905.635        1.661           1.300           2.196
+
+SENSITIVITY (T and interval):
+                                                estimate                                        group year         T     lo95      hi95  finn_over_T
+                              1. A alone (phase-1 total) FINN cells and next cells (S1, S2, S3a, S4a) 2020  1462.165  763.999  2376.951        1.892
+                              1. A alone (phase-1 total) FINN cells and next cells (S1, S2, S3a, S4a) 2021  1006.999  617.992  1438.850        2.548
+                              1. A alone (phase-1 total) FINN cells and next cells (S1, S2, S3a, S4a) 2022   551.765  280.351   880.556        2.852
+                              1. A alone (phase-1 total) FINN cells and next cells (S1, S2, S3a, S4a)  all  3020.929 2163.809  4010.893        2.286
+                              1. A alone (phase-1 total)                          FINN cells (S1, S2) 2020   439.364  299.335   595.112        6.295
+                              1. A alone (phase-1 total)                          FINN cells (S1, S2) 2021   313.543  184.510   449.917        8.184
+                              1. A alone (phase-1 total)                          FINN cells (S1, S2) 2022   273.310   91.248   531.624        5.758
+                              1. A alone (phase-1 total)                          FINN cells (S1, S2)  all  1026.217  730.193  1352.689        6.729
+                              1. A alone (phase-1 total)            other cells near fires (S3b, S4b) 2020    14.780    0.000    44.340        0.000
+                              1. A alone (phase-1 total)            other cells near fires (S3b, S4b) 2021   151.521   55.098   255.814        0.000
+                              1. A alone (phase-1 total)            other cells near fires (S3b, S4b) 2022     0.000    0.000     0.000          inf
+                              1. A alone (phase-1 total)            other cells near fires (S3b, S4b)  all   166.301   62.970   288.329        0.000
+                              1. A alone (phase-1 total)                         far cells (S5g, S5o) 2020    20.040    0.000    60.120        0.000
+                              1. A alone (phase-1 total)                         far cells (S5g, S5o) 2021     0.000    0.000     0.000          inf
+                              1. A alone (phase-1 total)                         far cells (S5g, S5o) 2022    14.313    0.000    42.940        0.000
+                              1. A alone (phase-1 total)                         far cells (S5g, S5o)  all    34.353    0.000    83.020        0.000
+                              1. A alone (phase-1 total)                                    all cells 2020  1496.985  791.902  2407.960        1.848
+                              1. A alone (phase-1 total)                                    all cells 2021  1158.520  747.088  1591.209        2.215
+                              1. A alone (phase-1 total)                                    all cells 2022   566.079  297.451   896.752        2.780
+                              1. A alone (phase-1 total)                                    all cells  all  3221.584 2362.405  4206.500        2.144
+2. A with the check cells replaced by adjudicated labels FINN cells and next cells (S1, S2, S3a, S4a) 2020  1559.027  870.435  2493.607        1.774
+2. A with the check cells replaced by adjudicated labels FINN cells and next cells (S1, S2, S3a, S4a) 2021  1102.271  694.146  1548.294        2.328
+2. A with the check cells replaced by adjudicated labels FINN cells and next cells (S1, S2, S3a, S4a) 2022   561.169  293.163   891.005        2.804
+2. A with the check cells replaced by adjudicated labels FINN cells and next cells (S1, S2, S3a, S4a)  all  3222.467 2367.860  4250.881        2.143
+2. A with the check cells replaced by adjudicated labels                          FINN cells (S1, S2) 2020   490.246  343.804   666.292        5.642
+2. A with the check cells replaced by adjudicated labels                          FINN cells (S1, S2) 2021   340.263  191.561   502.130        7.541
+2. A with the check cells replaced by adjudicated labels                          FINN cells (S1, S2) 2022   282.714  102.060   541.199        5.567
+2. A with the check cells replaced by adjudicated labels                          FINN cells (S1, S2)  all  1113.223  816.474  1445.599        6.203
+2. A with the check cells replaced by adjudicated labels            other cells near fires (S3b, S4b) 2020    14.780    0.000    44.340        0.000
+2. A with the check cells replaced by adjudicated labels            other cells near fires (S3b, S4b) 2021   151.521   55.098   255.814        0.000
+2. A with the check cells replaced by adjudicated labels            other cells near fires (S3b, S4b) 2022     6.720    0.000    20.160        0.000
+2. A with the check cells replaced by adjudicated labels            other cells near fires (S3b, S4b)  all   173.021   69.666   295.992        0.000
+2. A with the check cells replaced by adjudicated labels                         far cells (S5g, S5o) 2020    20.040    0.000    60.120        0.000
+2. A with the check cells replaced by adjudicated labels                         far cells (S5g, S5o) 2021     0.000    0.000     0.000          inf
+2. A with the check cells replaced by adjudicated labels                         far cells (S5g, S5o) 2022    14.313    0.000    42.940        0.000
+2. A with the check cells replaced by adjudicated labels                         far cells (S5g, S5o)  all    34.353    0.000    83.020        0.000
+2. A with the check cells replaced by adjudicated labels                                    all cells 2020  1593.847  899.800  2506.478        1.735
+2. A with the check cells replaced by adjudicated labels                                    all cells 2021  1253.792  816.660  1708.446        2.047
+2. A with the check cells replaced by adjudicated labels                                    all cells 2022   582.202  316.872   918.569        2.703
+2. A with the check cells replaced by adjudicated labels                                    all cells  all  3429.841 2577.944  4447.477        2.013
+  3. two-phase with B in place of the adjudicated labels FINN cells and next cells (S1, S2, S3a, S4a) 2020  2768.684 1264.837  4653.385        0.999
+  3. two-phase with B in place of the adjudicated labels FINN cells and next cells (S1, S2, S3a, S4a) 2021  3708.607 1071.735  7903.997        0.692
+  3. two-phase with B in place of the adjudicated labels FINN cells and next cells (S1, S2, S3a, S4a) 2022  1601.789  519.582  3164.915        0.983
+  3. two-phase with B in place of the adjudicated labels FINN cells and next cells (S1, S2, S3a, S4a)  all  8079.081 4345.259 13186.636        0.855
+  3. two-phase with B in place of the adjudicated labels                          FINN cells (S1, S2) 2020  1745.884  488.732  3483.162        1.584
+  3. two-phase with B in place of the adjudicated labels                          FINN cells (S1, S2) 2021   572.910  101.038  1219.118        4.479
+  3. two-phase with B in place of the adjudicated labels                          FINN cells (S1, S2) 2022  1077.256  181.972  2651.972        1.461
+  3. two-phase with B in place of the adjudicated labels                          FINN cells (S1, S2)  all  3396.050 1429.791  5759.509        2.033
+  3. two-phase with B in place of the adjudicated labels            other cells near fires (S3b, S4b) 2020  4658.274    0.000 14873.960        0.000
+  3. two-phase with B in place of the adjudicated labels            other cells near fires (S3b, S4b) 2021   151.521   55.098   255.814        0.000
+  3. two-phase with B in place of the adjudicated labels            other cells near fires (S3b, S4b) 2022   210.000    0.000   630.000        0.000
+  3. two-phase with B in place of the adjudicated labels            other cells near fires (S3b, S4b)  all  5019.795  117.106 15905.023        0.000
+  3. two-phase with B in place of the adjudicated labels                         far cells (S5g, S5o) 2020  2219.334   40.080  5478.909        0.000
+  3. two-phase with B in place of the adjudicated labels                         far cells (S5g, S5o) 2021  2731.093    0.000  7212.442        0.000
+  3. two-phase with B in place of the adjudicated labels                         far cells (S5g, S5o) 2022    14.313    0.000    42.940        0.000
+  3. two-phase with B in place of the adjudicated labels                         far cells (S5g, S5o)  all  4964.740  794.555 10501.274        0.000
+  3. two-phase with B in place of the adjudicated labels                                    all cells 2020  9646.292 2972.737 19650.229        0.287
+  3. two-phase with B in place of the adjudicated labels                                    all cells 2021  6591.221 2140.454 12338.309        0.389
+  3. two-phase with B in place of the adjudicated labels                                    all cells 2022  1826.103  645.614  3389.055        0.862
+  3. two-phase with B in place of the adjudicated labels                                    all cells  all 18063.616 9033.712 30451.723        0.382
+                               4. answers 9 counted as 0 FINN cells and next cells (S1, S2, S3a, S4a) 2020  1861.599 1122.538  2810.543        1.486
+                               4. answers 9 counted as 0 FINN cells and next cells (S1, S2, S3a, S4a) 2021  1379.903  808.111  2043.798        1.859
+                               4. answers 9 counted as 0 FINN cells and next cells (S1, S2, S3a, S4a) 2022   543.235  297.614   843.426        2.897
+                               4. answers 9 counted as 0 FINN cells and next cells (S1, S2, S3a, S4a)  all  3784.738 2821.671  4905.135        1.825
+                               4. answers 9 counted as 0                          FINN cells (S1, S2) 2020   663.652  397.037  1015.166        4.168
+                               4. answers 9 counted as 0                          FINN cells (S1, S2) 2021   413.163  194.807   691.549        6.210
+                               4. answers 9 counted as 0                          FINN cells (S1, S2) 2022   294.117  124.242   541.056        5.351
+                               4. answers 9 counted as 0                          FINN cells (S1, S2)  all  1370.932  947.385  1854.695        5.037
+                               4. answers 9 counted as 0            other cells near fires (S3b, S4b) 2020    14.780    0.000    44.340        0.000
+                               4. answers 9 counted as 0            other cells near fires (S3b, S4b) 2021   138.533   48.487   235.507        0.000
+                               4. answers 9 counted as 0            other cells near fires (S3b, S4b) 2022    30.240    0.000    90.720        0.000
+                               4. answers 9 counted as 0            other cells near fires (S3b, S4b)  all   183.553   71.038   311.614        0.000
+                               4. answers 9 counted as 0                         far cells (S5g, S5o) 2020    20.040    0.000    60.120        0.000
+                               4. answers 9 counted as 0                         far cells (S5g, S5o) 2021     0.000    0.000     0.000          inf
+                               4. answers 9 counted as 0                         far cells (S5g, S5o) 2022    14.313    0.000    42.940        0.000
+                               4. answers 9 counted as 0                         far cells (S5g, S5o)  all    34.353    0.000    83.020        0.000
+                               4. answers 9 counted as 0                                    all cells 2020  1896.419 1152.187  2842.841        1.459
+                               4. answers 9 counted as 0                                    all cells 2021  1518.437  917.570  2203.548        1.690
+                               4. answers 9 counted as 0                                    all cells 2022   587.788  333.405   910.401        2.677
+                               4. answers 9 counted as 0                                    all cells  all  4002.644 3015.236  5109.462        1.725
+                               4. answers 9 counted as 1 FINN cells and next cells (S1, S2, S3a, S4a) 2020  2360.952 1543.792  3346.797        1.172
+                               4. answers 9 counted as 1 FINN cells and next cells (S1, S2, S3a, S4a) 2021  1659.409 1020.587  2391.527        1.546
+                               4. answers 9 counted as 1 FINN cells and next cells (S1, S2, S3a, S4a) 2022   869.288  509.439  1276.546        1.810
+                               4. answers 9 counted as 1 FINN cells and next cells (S1, S2, S3a, S4a)  all  4889.649 3698.267  6238.625        1.412
+                               4. answers 9 counted as 1                          FINN cells (S1, S2) 2020   758.049  483.610  1103.365        3.649
+                               4. answers 9 counted as 1                          FINN cells (S1, S2) 2021   530.553  313.584   804.427        4.836
+                               4. answers 9 counted as 1                          FINN cells (S1, S2) 2022   499.843  230.511   830.844        3.149
+                               4. answers 9 counted as 1                          FINN cells (S1, S2)  all  1788.446 1330.303  2307.816        3.861
+                               4. answers 9 counted as 1            other cells near fires (S3b, S4b) 2020   452.168   14.411  1292.705        0.000
+                               4. answers 9 counted as 1            other cells near fires (S3b, S4b) 2021   488.200  159.313   858.820        0.000
+                               4. answers 9 counted as 1            other cells near fires (S3b, S4b) 2022  2969.302    0.000  9281.250        0.000
+                               4. answers 9 counted as 1            other cells near fires (S3b, S4b)  all  3909.671  415.874 10359.344        0.000
+                               4. answers 9 counted as 1                         far cells (S5g, S5o) 2020    30.060    0.000    70.140        0.000
+                               4. answers 9 counted as 1                         far cells (S5g, S5o) 2021   184.412    0.000   503.478        0.000
+                               4. answers 9 counted as 1                         far cells (S5g, S5o) 2022   898.195   13.956  2819.837        0.000
+                               4. answers 9 counted as 1                         far cells (S5g, S5o)  all  1112.667   94.684  2923.651        0.000
+                               4. answers 9 counted as 1                                    all cells 2020  2843.180 1778.020  4142.572        0.973
+                               4. answers 9 counted as 1                                    all cells 2021  2332.021 1510.760  3158.855        1.100
+                               4. answers 9 counted as 1                                    all cells 2022  4736.786  851.350 10908.516        0.332
+                               4. answers 9 counted as 1                                    all cells  all  9911.987 5711.703 16375.619        0.697
+                    5. cells with longest gap <= 20 days FINN cells and next cells (S1, S2, S3a, S4a) 2020  2702.906  638.119  5188.340        1.023
+                    5. cells with longest gap <= 20 days FINN cells and next cells (S1, S2, S3a, S4a) 2021     0.000    0.000     0.000          inf
+                    5. cells with longest gap <= 20 days FINN cells and next cells (S1, S2, S3a, S4a) 2022   289.177    0.000   715.500        5.442
+                    5. cells with longest gap <= 20 days FINN cells and next cells (S1, S2, S3a, S4a)  all  2992.083  884.463  5513.462        2.308
+                    5. cells with longest gap <= 20 days                          FINN cells (S1, S2) 2020   534.944  111.400  1067.583        5.171
+                    5. cells with longest gap <= 20 days                          FINN cells (S1, S2) 2021     0.000    0.000     0.000          inf
+                    5. cells with longest gap <= 20 days                          FINN cells (S1, S2) 2022   289.177    0.000   715.500        5.442
+                    5. cells with longest gap <= 20 days                          FINN cells (S1, S2)  all   824.121  257.013  1385.713        8.379
+                    5. cells with longest gap <= 20 days            other cells near fires (S3b, S4b) 2020     0.000    0.000     0.000          inf
+                    5. cells with longest gap <= 20 days            other cells near fires (S3b, S4b) 2021     0.000    0.000     0.000          inf
+                    5. cells with longest gap <= 20 days            other cells near fires (S3b, S4b) 2022     0.000    0.000     0.000          inf
+                    5. cells with longest gap <= 20 days            other cells near fires (S3b, S4b)  all     0.000    0.000     0.000          inf
+                    5. cells with longest gap <= 20 days                         far cells (S5g, S5o) 2020     0.000    0.000     0.000          inf
+                    5. cells with longest gap <= 20 days                         far cells (S5g, S5o) 2021     0.000    0.000     0.000          inf
+                    5. cells with longest gap <= 20 days                         far cells (S5g, S5o) 2022     0.000    0.000     0.000          inf
+                    5. cells with longest gap <= 20 days                         far cells (S5g, S5o)  all     0.000    0.000     0.000          inf
+                    5. cells with longest gap <= 20 days                                    all cells 2020  2702.906  638.119  5188.340        1.023
+                    5. cells with longest gap <= 20 days                                    all cells 2021     0.000    0.000     0.000          inf
+                    5. cells with longest gap <= 20 days                                    all cells 2022   289.177    0.000   715.500        5.442
+                    5. cells with longest gap <= 20 days                                    all cells  all  2992.083  884.463  5513.462        2.308
+
+BY STRATUM (final label set):
+ year stratum     N  cells  cells_with_burned_point  share  share_lo95  share_hi95  mean_burned_fraction  km2_per_burned_point
+ 2020      S1  1114     12                       12  1.000       0.735       1.000                 0.350                 3.713
+ 2020      S2  4438     16                        5  0.312       0.110       0.587                 0.022                11.095
+ 2020     S3a  1445      8                        6  0.750       0.349       0.968                 0.151                 7.225
+ 2020     S3b   739      6                        1  0.167       0.004       0.641                 0.020                 4.927
+ 2020     S4a 22662     24                        7  0.292       0.126       0.511                 0.038                37.770
+ 2020     S4b 27517      8                        0  0.000       0.000       0.369                 0.000               137.585
+ 2020     S5g  1503      6                        1  0.167       0.004       0.641                 0.013                10.020
+ 2020     S5o 34526     10                        0  0.000       0.000       0.308                 0.000               138.104
+ 2021      S1   973     12                       11  0.917       0.615       0.998                 0.299                 3.243
+ 2021      S2  3934     16                        2  0.125       0.016       0.383                 0.012                 9.835
+ 2021     S3a  1533      8                        7  0.875       0.473       0.997                 0.295                 7.665
+ 2021     S3b  1039      6                        4  0.667       0.223       0.957                 0.146                 6.927
+ 2021     S4a 21500     24                        4  0.167       0.047       0.374                 0.014                35.833
+ 2021     S4b 28040      8                        0  0.000       0.000       0.369                 0.000               140.200
+ 2021     S5g  1412      6                        0  0.000       0.000       0.459                 0.000                 9.413
+ 2021     S5o 35513     10                        0  0.000       0.000       0.308                 0.000               142.052
+ 2022      S1   592     12                       10  0.833       0.516       0.979                 0.149                 1.973
+ 2022      S2  2623     16                        5  0.312       0.110       0.587                 0.074                 6.558
+ 2022     S3a   969      8                        6  0.750       0.349       0.968                 0.258                 4.845
+ 2022     S3b  1008      6                        1  0.167       0.004       0.641                 0.007                 6.720
+ 2022     S4a 15749     24                        1  0.042       0.001       0.211                 0.002                26.248
+ 2022     S4b 26125      8                        0  0.000       0.000       0.369                 0.000               130.625
+ 2022     S5g  2147      6                        1  0.167       0.004       0.641                 0.007                14.313
+ 2022     S5o 44731     10                        0  0.000       0.000       0.308                 0.000               178.924

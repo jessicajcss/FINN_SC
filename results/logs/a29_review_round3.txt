@@ -1,0 +1,8 @@
+1. FINN v2.5 2012-2021, 9 pairs of consecutive years
+   same direction within MODIS and within MODIS+VIIRS: {'CO2': 9, 'CO': 9, 'PM2.5': 9, 'NOx': 9}
+   direction reversed from a MODIS year to the next MODIS+VIIRS year: {'CO2': 5, 'CO': 4, 'PM2.5': 4, 'NOx': 6}
+   CO2: declines in both series 6; of them shown as increases across the switch 5 (2013, 2014, 2015, 2017, 2021); still a decline: 2018 (-1.38%)
+2. Table S17b: n 2268; FINN v2.5 CO2 of the matches 3771056 t = 82.63% of 4563853 t; area 2344.2 km2 = 83.73% of 2799.8 km2; distinct FINN v2.5 detections 2253, so 15 counted twice; shares of distinct detections (Table S17e) 82.2% and 83.2%
+3. MapBiomas Fire scenario, 2012-2023 (12 years): Spearman with this inventory 0.811; maximum 2016 (scenario) and 2020 (inventory)
+3. MCD64A1 scenario, 2012-2023 (12 years): Spearman with this inventory 0.671; maximum 2016 (scenario) and 2020 (inventory)
+4. 2020 municipal CO2 with and without the flagged events: Spearman 0.99984 over 286 municipalities

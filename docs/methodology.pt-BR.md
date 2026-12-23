@@ -69,9 +69,10 @@ mantenha a escolha de sensor consistente ao comparar anos.
 | v2.5.1 | MODIS / MODIS+VIIRS | 2022–2023 | mensal |
 | v2.5.1 (NRT) | MODIS+VIIRS | 2024–presente | diária (tempo quase real) |
 
-Os arquivos em tempo quase real (NRT) são provisórios; detecções de qualidade de
-arquivo são usadas para os anos finalizados (veja o README do FINNv2.5). Trate os
-anos NRT como preliminares.
+Os arquivos em tempo quase real (NRT) são calculados a cada dia com detecções de
+resposta rápida, e os anos finalizados usam detecções de qualidade de arquivo (veja o
+README do FINNv2.5). Faltam os arquivos NRT de 40 dias de 2024 e de 2 dias de 2025
+(`docs/finn_2024_2025_check.pt-BR.md`), e os totais desses anos ficam sem esses dias.
 
 > **Ressalvas dignas de menção em um relatório.** As emissões do FINN têm
 > incerteza substancial devido a lacunas de nuvem/passagem na detecção de fogo

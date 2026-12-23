@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """fig_v71 - Figures 8 and 9 of manuscript v7.1 (2026-11-07), in English and Portuguese (FIG_LANG=en or pt).
-Same figures as fig_v7_en.py (manuscript v7); the label of the FINN v1.5 row of Figure 9 no longer refers to the earlier
-state inventory, because v7.1 compares FINN v2.5 directly with FINN v1.5.
+The label of the FINN v1.5 row of Figure 9 does not refer to the earlier state inventory, because FINN v2.5 is
+compared directly with FINN v1.5.
 
   results/figures/Fig08_recurrence_landcover_en.png  English version of the a13 recurrence figure (Portuguese version in
       Fig_recurrence_landcover_pt.png, Supplementary Figure S4), with the selection ratio of each class and its 95% block

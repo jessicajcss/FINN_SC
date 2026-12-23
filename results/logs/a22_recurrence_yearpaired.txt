@@ -1,0 +1,61 @@
+cells of the a13 main grid: 23806; land cover: MapBiomas c11, 2012-2025
+2012: dominant groups forest 48.8%; grassland 7.9%; pasture 7.0%; agriculture 25.2%; plantation 7.9%; other 3.1%
+2013: dominant groups forest 49.0%; grassland 7.8%; pasture 6.9%; agriculture 24.8%; plantation 8.2%; other 3.3%
+2014: dominant groups forest 49.1%; grassland 7.7%; pasture 6.9%; agriculture 24.6%; plantation 8.3%; other 3.3%
+2015: dominant groups forest 49.5%; grassland 7.6%; pasture 6.9%; agriculture 24.3%; plantation 8.4%; other 3.3%
+2016: dominant groups forest 49.3%; grassland 7.5%; pasture 6.9%; agriculture 24.4%; plantation 8.5%; other 3.4%
+2017: dominant groups forest 48.9%; grassland 7.4%; pasture 6.9%; agriculture 24.8%; plantation 8.6%; other 3.4%
+2018: dominant groups forest 48.4%; grassland 7.3%; pasture 7.0%; agriculture 25.0%; plantation 8.7%; other 3.5%
+2019: dominant groups forest 48.1%; grassland 7.2%; pasture 6.9%; agriculture 25.2%; plantation 9.0%; other 3.5%
+2020: dominant groups forest 47.8%; grassland 7.2%; pasture 6.9%; agriculture 25.6%; plantation 9.1%; other 3.5%
+2021: dominant groups forest 47.3%; grassland 7.1%; pasture 6.9%; agriculture 25.9%; plantation 9.3%; other 3.5%
+2022: dominant groups forest 46.9%; grassland 7.1%; pasture 7.0%; agriculture 26.1%; plantation 9.4%; other 3.6%
+2023: dominant groups forest 46.6%; grassland 7.0%; pasture 7.0%; agriculture 26.6%; plantation 9.1%; other 3.7%
+2024: dominant groups forest 46.4%; grassland 6.9%; pasture 6.9%; agriculture 27.0%; plantation 9.1%; other 3.8%
+2025: dominant groups forest 46.6%; grassland 6.9%; pasture 6.9%; agriculture 26.7%; plantation 9.1%; other 3.8%
+
+A fixed map c11 2019 (cells; hit = R >= 7; 1868 of 23806):
+   dominant     n  pct_all  pct_hit  selection_ratio  lo95  hi95
+     forest 11460   48.139   26.981            0.560 0.443 0.704
+  grassland  1717    7.212   44.647            6.190 5.271 7.552
+    pasture  1653    6.944    6.049            0.871 0.479 1.334
+agriculture  6010   25.246   17.452            0.691 0.537 0.890
+ plantation  2138    8.981    4.015            0.447 0.337 0.588
+      other   828    3.478    0.857            0.246 0.135 0.367
+
+B fixed map c11 2025 (cells; hit = R >= 7; 1868 of 23806):
+   dominant     n  pct_all  pct_hit  selection_ratio  lo95  hi95
+     forest 11101   46.631   25.428            0.545 0.428 0.685
+  grassland  1635    6.868   43.522            6.337 5.374 7.764
+    pasture  1636    6.872    6.210            0.904 0.538 1.342
+agriculture  6358   26.708   19.486            0.730 0.573 0.939
+ plantation  2177    9.145    4.443            0.486 0.363 0.647
+      other   899    3.776    0.910            0.241 0.144 0.359
+
+C modal class c11 2012-2025 (cells; hit = R >= 7; 1868 of 23806):
+   dominant     n  pct_all  pct_hit  selection_ratio  lo95  hi95
+     forest 11432   48.022   26.874            0.560 0.441 0.702
+  grassland  1719    7.221   44.700            6.190 5.266 7.551
+    pasture  1646    6.914    5.942            0.859 0.480 1.320
+agriculture  6063   25.468   17.773            0.698 0.549 0.893
+ plantation  2107    8.851    3.854            0.435 0.327 0.578
+      other   839    3.524    0.857            0.243 0.133 0.362
+
+cells whose dominant group changed at least once in 2012-2025: 13.0%; by modal group: forest 9.0%; grassland 7.4%; pasture 31.0%; agriculture 16.0%; plantation 16.5%; other 13.8%
+
+D year-paired cell-years c11 (cell-years; hit = event in that year; 59086 of 333284):
+   dominant      n  pct_all  pct_hit  selection_ratio  lo95  hi95
+     forest 160142   48.050   39.260            0.817 0.761 0.874
+  grassland  24411    7.324   18.774            2.563 2.367 2.813
+    pasture  23071    6.922    6.892            0.996 0.882 1.131
+agriculture  84820   25.450   25.812            1.014 0.939 1.101
+ plantation  29230    8.770    7.437            0.848 0.764 0.940
+      other  11610    3.484    1.826            0.524 0.438 0.610
+2 km | events all | mean of the annual c11 maps 2012-2025: n = 23806; OLS R2 = 0.251; Moran I (OLS residuals) = 0.358 (p = 0.001); GM_Error_Het lambda = 0.692; Moran I (SEM filtered) = -0.038 (p = 0.001)
+   grassland    b = +3.013 (SE 0.067) p = 0 | +10 p.p. -> odds x1.352
+   pasture      b = +1.029 (SE 0.070) p = 8.67e-49 | +10 p.p. -> odds x1.108
+   agriculture  b = +1.099 (SE 0.049) p = 7.35e-110 | +10 p.p. -> odds x1.116
+   plantation   b = +0.558 (SE 0.058) p = 6.46e-22 | +10 p.p. -> odds x1.057
+   other        b = -0.051 (SE 0.070) p = 0.466 | +10 p.p. -> odds x0.995
+
+saved in results/tables

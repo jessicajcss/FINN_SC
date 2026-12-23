@@ -2,14 +2,16 @@
 
 > 🌐 [English](README.md) · **Português (pt-BR)**
 
-Código, dados e documentação que reproduzem as tabelas, as estatísticas e as figuras do artigo *Variabilidade
-espaço-temporal das emissões da queima de biomassa em Santa Catarina (Brasil) entre 2012 e 2025* e do relatório
+Código, dados e documentação que reproduzem as tabelas, as estatísticas e as figuras do manuscrito *Methodological
+choices rival interannual variability in satellite-based fire emission estimates for a subtropical region of southern
+Brazil* (em preparação para a Environmental Science & Technology), do artigo *Variabilidade espaço-temporal das emissões da queima de biomassa em Santa
+Catarina (Brasil) entre 2012 e 2025* e do relatório
 *Inventário das emissões pela queima de biomassa na qualidade do ar em Santa Catarina, ano-base 2025*. A base é o
 Fire INventory from NCAR (FINN; Wiedinmyer et al., 2011, 2023). O mesmo código monta um inventário do FINN para
 qualquer outra região.
 
-* **Endereço:** https://github.com/jessicajcss/FINN_SC (antes da publicação, o endereço será substituído por um DOI
-  do Zenodo).
+* **Endereço:** https://github.com/jessicajcss/FINN_SC; versão arquivada no Zenodo:
+  [10.5281/zenodo.24960339](https://doi.org/10.5281/zenodo.24960339).
 * **Contato:** J. C. dos Santos Silva, jessica.jcss@gmail.com.
 * **Licença:** código e documentação sob a licença [MIT](LICENSE). Os dados seguem os termos dos provedores (FINN/NSF
   NCAR, MapBiomas, IBGE, NASA LP DAAC, ERA5-Land/Copernicus, NOAA).
@@ -34,13 +36,17 @@ Rscript install_r_packages.R                                  # R, só para a de
 python python/run_analysis.py --no-r     # sem --no-r, roda também o R (a sensibilidade anual leva cerca de 40 min)
 
 # 3. Conferência
-python -m pytest -q tests                # esperado: 96 passed
-python tools/verify_manifest.py          # esperado: 107 files: OK 107
+python -m pytest -q tests                # esperado: 142 passed
+python tools/verify_manifest.py          # esperado: 148 files: OK 148
 ```
 
 Atalhos: `make reproduce`, `./run_all.sh analysis` (Linux, macOS) ou `run_all.bat analysis` (Windows). As saídas
 ficam em `results/tables/`, `results/figures/` e `results/logs/`. As cópias guardadas no repositório são as saídas
 publicadas, e `tools/verify_manifest.py` compara as suas com elas pela soma SHA-256 (`results/MANIFEST.sha256`).
+
+O `python/run_analysis.py` roda os scripts a01 a a20 e a22 a a25. Os scripts a21 e a26 a a31, os scripts das figuras do
+manuscrito da ES&T e os notebooks de validação rodam um a um, e o [`docs/results_map.pt-BR.md`](docs/results_map.pt-BR.md)
+os lista ao lado de cada tabela e figura.
 
 ## Duas rotas
 
@@ -98,17 +104,19 @@ FINN_SC/
 ├── data/external/                    MapBiomas, MCD64A1, ERA5-Land, ONI, IBGE, inventário de 2020
 ├── data/inputs/                      malha municipal de SC do IBGE de 2024
 ├── python/00_… 06_*.py               rota A em Python
-├── python/analysis/a01_… a23_*.py    rota B, um script por grupo de resultados
+├── python/analysis/a01_… a31_*.py    rota B, um script por grupo de resultados (fig*.py: figuras dos manuscritos)
 ├── python/finn_sc/                   funções comuns (unidades, datas, eventos, estatística, mapas)
 ├── python/run_analysis.py            rota B em um comando
 ├── R/                                rota A em R e a densidade kernel (R/analysis/kde_events.R)
 ├── gee/                              receitas do Google Earth Engine para os dados externos
 ├── notebooks/                        rota A em notebooks (FINN_SC_Python.ipynb, FINN_SC_R.ipynb) e a
-│                                     comparação com o BRAIN, 2019 e 2020 (BRAIN_FINN_comparison_SC.ipynb)
+│                                     comparação com o BRAIN, 2019 e 2020 (BRAIN_FINN_comparison_SC.ipynb);
+│                                     validation/ (verificações com Sentinel-2 e TROPOMI), gfas_check/, finn_check/,
+│                                     mapbiomas_c51/
 ├── tools/                            mapa da área de estudo, fluxograma, verificação BRAIN, verify_manifest.py
-├── tests/                            96 testes automáticos
+├── tests/                            142 testes automáticos
 ├── results/                          tabelas, figuras e registros de execução publicados (brain_2019/, brain_2020/: BRAIN)
-└── docs/                             métodos, procedência, dicionário de dados, mapa dos resultados, caderno de laboratório
+└── docs/                             métodos, procedência, dicionário de dados, mapa dos resultados, caderno de laboratório, handbook da validação
 ```
 
 ## Mapa da documentação
@@ -116,16 +124,17 @@ FINN_SC/
 | Quero… | Leia |
 |---|---|
 | aprender o método e rodar tudo, no computador ou no Google Colab | [`TUTORIAL_FINN_SC_pt.pdf`](TUTORIAL_FINN_SC_pt.pdf) |
-| achar o script e o arquivo de cada número ou figura publicada | [`docs/results_map.pt-BR.md`](docs/results_map.pt-BR.md) |
+| achar o script e o arquivo de cada número, tabela ou figura (primeiro o manuscrito da ES&T e a sua Supporting Information) | [`docs/results_map.pt-BR.md`](docs/results_map.pt-BR.md) |
 | ler os métodos da camada de análise | [`docs/analysis.pt-BR.md`](docs/analysis.pt-BR.md) |
 | entender o FINN e a rota A, com citações | [`docs/methodology.pt-BR.md`](docs/methodology.pt-BR.md) |
 | saber de onde vem cada insumo, com somas SHA-256 | [`docs/provenance.pt-BR.md`](docs/provenance.pt-BR.md) |
 | consultar um campo, uma unidade ou um código | [`docs/data_dictionary.pt-BR.md`](docs/data_dictionary.pt-BR.md) |
 | ver como a reprodução foi testada | [`docs/reproducibility.pt-BR.md`](docs/reproducibility.pt-BR.md) |
-| comparar os arquivos em tempo quase real de 2024 e 2025 com as emissões finais do FINNv2.9.1 | [`docs/finn_2024_2025_check.pt-BR.md`](docs/finn_2024_2025_check.pt-BR.md) |
+| verificar os arquivos em tempo quase real de 2024 e 2025 (dias sem arquivo; arquivos finais de janeiro a abril de 2024) | [`docs/finn_2024_2025_check.pt-BR.md`](docs/finn_2024_2025_check.pt-BR.md) |
 | acompanhar o trabalho como caderno de laboratório, com cada pergunta, o que foi rodado, como repetir e o que apareceu | [`docs/lab_notebook.pt-BR.md`](docs/lab_notebook.pt-BR.md) (PDF: [`docs/lab_notebook/LAB_NOTEBOOK_FINN_SC_pt.pdf`](docs/lab_notebook/LAB_NOTEBOOK_FINN_SC_pt.pdf)) |
+| entender, capítulo a capítulo, como o termo de área queimada foi conferido com imagens Sentinel-2, mapas de cicatrizes, CO do TROPOMI e GFAS, e o que cada verificação encontrou | [`docs/validation_handbook.html`](docs/validation_handbook.html) (página única, em inglês; baixe o arquivo e abra no navegador) |
 
-**FINNv2.9.1 (2024 e 2025): usar com cautela.** A rotina lê os arquivos NRT de 2024 e 2025. As emissões do FINNv2.9.1 desses anos (NCAR GDEX, conjunto d312009) só são lidas por `notebooks/finn_check/` e pelo pacote R open.burning.finnr (`finn_catalogue(version = "v2.9.1")`, com aviso). Elas diferem dos arquivos de 2012 a 2023 em três pontos: código do modelo mais novo (em Santa Catarina, 0,84 vez o CO2 dos arquivos finais do FINN v2.5.1 em janeiro a abril de 2024, com as mesmas detecções), ausência de arquivo com especiação GEOS-Chem e colunas e unidades sem verificação em relação ao README do FINN v2.5. Informe a mudança de versão sempre que esses valores forem comparados ou combinados com outros anos.
+**2024 e 2025: arquivos em tempo quase real.** A rotina lê os arquivos em tempo quase real (NRT) de 2024 e 2025, os únicos do FINN v2.5.1 que cobrem esses dois anos. Faltam os arquivos de 40 dias de 2024 e de 2 dias de 2025, e os totais desses anos ficam sem esses dias ([`docs/finn_2024_2025_check.pt-BR.md`](docs/finn_2024_2025_check.pt-BR.md)). As emissões finais de 2024 e 2025, rotuladas FINNv2.9.1, foram divulgadas depois no conjunto d312009 do NCAR GDEX. O acesso a esses arquivos estava intermitente quando este texto foi escrito, e eles não foram usados.
 
 ## Google Colab e Earth Engine
 

@@ -1,0 +1,43 @@
+interannual 2012-2025: CO2 2.300-6.631 Mt; ln(max/min) = 1.059; SD ln = 0.281
+interannual 2012-2021: CO2 2.300-6.631 Mt; ln(max/min) = 1.059; SD ln = 0.317
+MODIS only vs MODIS+VIIRS (2012-2023): |ln| 0.334-0.446, median 0.385 (factor 1.47; 1.2 SD of ln CO2 2012-2021)
+FINN v1.5 vs v2.5 MODIS (2020): |ln| 1.038-1.038, median 1.038 (factor 2.82; 3.3 SD of ln CO2 2012-2021)
+FINN v1.5 vs v2.5 MODIS+VIIRS (2020): |ln| 0.664-0.664, median 0.664 (factor 1.94; 2.1 SD of ln CO2 2012-2021)
+tropical forest class (2012-2025): |ln| 0.885-1.010, median 0.973 (factor 2.65; 3.1 SD of ln CO2 2012-2021)
+MapBiomas Fire area (2012-2024): |ln| 2.586-3.629, median 2.848 (factor 17.24; 9.0 SD of ln CO2 2012-2021)
+MCD64A1 area (2012-2024): |ln| 2.840-4.334, median 3.538 (factor 34.41; 11.2 SD of ln CO2 2012-2021)
+  mapbiomas_area: factor 0.0265-0.0753 (years 2012, 2016)
+  mcd64a1_area: factor 0.0131-0.0585 (years 2012, 2016)
+  modis_only: factor 0.6401-0.7161 (years 2014, 2021)
+MV area from records / mapbiomas_state finn: min 1.000000 max 1.000000
+finn_MV_over_mb: 13.28-37.69, median 17.76
+finn_MODIS_over_mb: 8.83-25.14, median 12.13
+dm_ratio_MV: 2.42-3.59, median 3.17
+dm_ratio_MODIS: 1.74-2.41, median 2.18
+area_gfas_MV_over_mb: 4.18-14.49, median 5.72
+area_gfas_MODIS_over_mb: 4.12-14.30, median 5.66
+area_gfas_MV_over_mcd: 5.39-29.31, median 12.96
+area_gfas_MODIS_over_mcd: 5.31-28.93, median 12.80
+finn_DM_per_km2_MV_kt: 0.88-1.02, median 0.95
+finn_DM_per_km2_MODIS_kt: 0.89-1.04, median 0.97
+gfas_DM_per_mb_km2_kt: 3.82-12.75, median 5.64
+rho(area_gfas_MV, mb) = 0.67; rho(area_gfas_MODIS, mb) = 0.67
+events 2012-2025: variance/mean (ddof 1) = 287.5; chi2 = (n-1) x VMR = 3738, n = 14
+climate all 2012-2025: events rho = -0.684, p = 0.0070, n = 14
+climate all 2012-2025: area_FINN rho = -0.710, p = 0.0045, n = 14
+climate all 2012-2025: CO2 rho = -0.710, p = 0.0045, n = 14
+climate without 2024: events rho = -0.714, p = 0.0061, n = 13
+climate without 2024: area_FINN rho = -0.742, p = 0.0037, n = 13
+climate without 2024: CO2 rho = -0.731, p = 0.0045, n = 13
+climate 2012-2023: events rho = -0.706, p = 0.0102, n = 12
+climate 2012-2023: area_FINN rho = -0.741, p = 0.0058, n = 12
+climate 2012-2023: CO2 rho = -0.720, p = 0.0082, n = 12
+climate 2024 filled (expected median): events rho = -0.675, p = 0.0081, n = 14
+climate 2024 filled (expected median): area_FINN rho = -0.741, p = 0.0024, n = 14
+climate 2024 filled (expected median): CO2 rho = -0.705, p = 0.0048, n = 14
+FINN v1.5 / v2.5 MODIS, CO2: 2.823
+FINN v1.5 / v2.5 MODIS+VIIRS, CO2: 1.943
+FINN v1.5 / v2.5 MODIS, CO: 2.367
+FINN v1.5 / v2.5 MODIS+VIIRS, CO: 1.647
+FINN v1.5 / v2.5 MODIS, PM25: 2.002
+FINN v1.5 / v2.5 MODIS+VIIRS, PM25: 1.395

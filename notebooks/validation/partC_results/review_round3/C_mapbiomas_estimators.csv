@@ -1,0 +1,5 @@
+group,estimator,burned_km2,mapped_points_km2,overlap_km2,omission,commission,mapped_over_burned,census_mapbiomas_km2
+all cells,"first phase (final labels in check cells, A elsewhere)",3429.8409,457.3522,390.4597,0.8862,0.1463,0.1138,465.7261
+main group,"first phase (final labels in check cells, A elsewhere)",3222.4667,404.6836,371.5978,0.8847,0.0818,0.1153,383.2678
+all cells,"two-phase (A in phase 1, final labels in phase 2)",4158.7412,458.294,428.7349,0.8969,0.0645,0.1031,465.7261
+main group,"two-phase (A in phase 1, final labels in phase 2)",3927.847,405.6254,386.3529,0.9016,0.0475,0.0984,383.2678

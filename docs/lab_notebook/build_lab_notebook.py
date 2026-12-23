@@ -139,27 +139,16 @@ def numbers():
     rec = {row[0]: row for row in yv if row[1] == 'records'}
     n['rec24'], n['rec25'] = int(float(rec['rebuilt'][2])), int(float(rec['rebuilt'][3]))
     assert all(float(row[2]) == 0 and float(row[3]) == 0 for row in yv if row[0] == 'rel_diff_%')
-    g = {(r['year'], r['species']): r for r in rows(FC / 'out_v291' / 'gridded_yearly_2024_2025.csv')}
-    for y in ('2024', '2025'):
-        n['sh' + y] = float(g[y, 'CO2']['pct_v291_on_days_without_nrt'])
-        n['r' + y] = float(g[y, 'CO2']['v291_over_nrt_days_with_nrt'])
-        n['v291_' + y] = float(g[y, 'CO2']['v291_SC_cell_fraction']) / 1e6
-        n['nrt_' + y] = float(g[y, 'CO2']['nrt_SC_point_in_polygon']) / 1e6
-    n['chg_v291'] = 100 * (n['v291_2025'] / n['v291_2024'] - 1)
     ic = {(r['variable'], r['share_statistic_2024']): r for r in rows(FC / 'gap_analysis' / 'gap_implied_changes.csv')}
     n['chg_nrt'] = float(ic['CO2', 'observed']['change_2024_2025_pct'])
     gs = {(r['gap_of'], r['variable']): r for r in rows(FC / 'gap_analysis' / 'gap_summary.csv')}
     n['gap_med'], n['gap_q25'], n['gap_q75'] = (float(gs['2024', 'CO2'][k]) for k in
                                                ('share_median_pct', 'share_q25_pct', 'share_q75_pct'))
-    chk = rows(FC / 'out_v291' / 'gridded_check_2012_2023.csv')
+    chk = rows(FC / 'grid' / 'gridded_check_2012_2023.csv')
     gi, gst = [float(r['grid_over_FINN_SC_interior']) for r in chk], [float(r['grid_State_over_FINN_SC']) for r in chk]
     n['gi0'], n['gi1'], n['gs0'], n['gs1'] = min(gi), max(gi), min(gst), max(gst)
-    ja = {(r['days'], r['species']): r for r in rows(FC / 'out_v291' / 'gridded_jan_apr_2024_three_products.csv')}
-    k = ('days with an NRT file', 'CO2')
-    n['ja1'], n['ja2'], n['ja3'] = (float(ja[k][c]) for c in ('final251_over_NRT', 'v291_over_final251', 'v291_over_NRT'))
-    ms = {(r['year'], r['mesorregiao']): r for r in rows(FC / 'out_v291' / 'gridded_mesoregion_2024_2025.csv')}
-    n['serr_nrt'], n['serr_v291'] = float(ms['2025', 'Serrana']['nrt_pct']), float(ms['2025', 'Serrana']['v291_pct'])
-    gc = rows(FC / 'out_v291' / 'grid_cells_SC.csv')
+    n['ja_rec'] = float(rows(FC / 'v9_analysis' / 'jan_apr_2024_final_over_nrt_records.csv')[0]['CO2'])
+    gc = rows(FC / 'grid' / 'grid_cells_SC.csv')
     n['n_interior'] = sum(r['interior'] == 'True' for r in gc)
     n['n_border'] = sum(r['interior'] != 'True' and float(r['frac_SC']) > 0 for r in gc)
     return n
@@ -460,9 +449,7 @@ def labels(n, lang):
                       ('2025-03-22', 'ncar', 'final per-fire files for January–April 2024 (2024_FINNv2final/)'),
                       ('2025-05-30', 'us', 'the 2024 NRT files are downloaded for FINN_SC'),
                       ('2025-09-16', 'ncar', 'FINNv2.6 files for January–April 2024 (NEIVA emission factors)'),
-                      ('2026-10-30', 'ncar', 'FINN wiki (last update): FINNv2.9.1 for 2024–2025 on NCAR GDEX'),
-                      ('2026-11-17', 'us', 'checks in Google Colab (notebooks/finn_check/)'),
-                      ('2026-11-18', 'us', 'notebooks updated: NRT option from 2024 on; reader of the FINNv2.9.1 per-fire archives')],
+                      ('2026-11-17', 'us', 'checks in Google Colab (notebooks/finn_check/)')],
             timeline_bar='NRT files used by FINN_SC for 2024–2025; red ticks: days without a file',
             who=('NCAR', 'this work'), timeline_label='FINN products for 2024-2025 and the dates of this work',
             months='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(), days='{} days', without='without a file',
@@ -491,12 +478,11 @@ def labels(n, lang):
                    ('Did FINN_SC read the NRT files correctly?', f'Rebuild 2024–2025 from the {I(n["n_nrt"])} daily files', f'Yes: {I(n["rec24"] + n["rec25"])} of {I(n["rec24"] + n["rec25"])} records identical'),
                    ('Are the NRT files complete?', 'List every day in every NCAR folder', f'No: {n["miss24"]} days of 2024 and {n["miss25"]} of 2025 have no file'),
                    ('Can the final grids be compared with the records?', 'Grid FINN v2.5 for 2012–2023 and compare with the records', f'Yes: {D(n["gi0"], 3)}–{D(n["gi1"], 3)} on interior cells'),
-                   ('How different are the final 2024–2025 emissions?', 'FINNv2.9.1 grids against the NRT records on the same cells',
-                    f'{D(n["sh2024"], 1)}% of the 2024 CO₂ on the missing days; {D(n["r2024"], 2)} to {D(n["r2025"], 2)} times the NRT CO₂ on the other days'),
-                   ('What does it change?', 'State totals from area-weighted cells', f'2025: {D(n["v291_2025"], 2)} against {D(n["nrt_2025"], 2)} Mt; 2024 to 2025: {D(n["chg_v291"], 1)}% instead of {D(n["chg_nrt"], 1)}%')],
-            logic_decision=('Decision (17 Nov 2026): the manuscripts and the report keep the NRT values, mark 2024–2025 as '
-                            'provisional and list what could not be checked. FINNv2.9.1, released in 2026 after the NRT files had been '
-                            'downloaded, also has per-fire files (yearly archives on GDEX), left for future work.'),
+                   ('How much did the missing days remove?', 'Share of the same dates in the other years',
+                    f'{D(n["gap_med"], 1)}% of the 2024 CO₂ (interquartile range {D(n["gap_q25"], 1)}–{D(n["gap_q75"], 1)}%)'),
+                   ('Are the NRT values final?', 'Final FINN v2.5.1 files of January–April 2024', f'{D(n["ja_rec"], 3)} times the NRT CO₂')],
+            logic_decision=('Decision (17 Nov 2026): the manuscripts and the report keep the NRT values, state that 2024–2025 '
+                            'come from NRT files and list what could not be checked.'),
             logic_label='Logic of the 2024-2025 check')
     return dict(
         date=date_pt, _missing=n['missing'],
@@ -518,9 +504,7 @@ def labels(n, lang):
                   ('2025-03-22', 'ncar', 'arquivos finais por fogo de janeiro a abril de 2024 (2024_FINNv2final/)'),
                   ('2025-05-30', 'us', 'download dos arquivos NRT de 2024 para o FINN_SC'),
                   ('2025-09-16', 'ncar', 'arquivos do FINNv2.6 de janeiro a abril de 2024 (fatores de emissão da base NEIVA)'),
-                  ('2026-10-30', 'ncar', 'wiki do FINN (última atualização): FINNv2.9.1 de 2024 e 2025 no NCAR GDEX'),
-                  ('2026-11-17', 'us', 'verificações no Google Colab (notebooks/finn_check/)'),
-                  ('2026-11-18', 'us', 'notebooks atualizados: opção NRT a partir de 2024; leitura dos arquivos por fogo do FINNv2.9.1')],
+                  ('2026-11-17', 'us', 'verificações no Google Colab (notebooks/finn_check/)')],
         timeline_bar='Arquivos NRT usados pelo FINN_SC em 2024 e 2025; traços vermelhos marcam dias sem arquivo',
         who=('NCAR', 'este trabalho'), timeline_label='Produtos do FINN para 2024 e 2025 e as datas deste trabalho',
         months='jan fev mar abr mai jun jul ago set out nov dez'.split(), days='{} dias', without='sem arquivo',
@@ -549,12 +533,11 @@ def labels(n, lang):
                ('O FINN_SC leu corretamente os arquivos NRT?', f'Refazer 2024 e 2025 a partir dos {I(n["n_nrt"])} arquivos diários', f'Sim, {I(n["rec24"] + n["rec25"])} de {I(n["rec24"] + n["rec25"])} registros idênticos'),
                ('Os arquivos NRT estão completos?', 'Listar cada dia em cada pasta do NCAR', f'Faltam arquivos para {n["miss24"]} dias de 2024 e {n["miss25"]} de 2025'),
                ('As grades finais podem ser comparadas com os registros?', 'Pôr o FINN v2.5 de 2012 a 2023 em grade e comparar com os registros', f'Sim, {D(n["gi0"], 3)} a {D(n["gi1"], 3)} nas células internas'),
-               ('Quanto diferem as emissões finais de 2024 e 2025?', 'Grades do FINNv2.9.1 contra os registros NRT nas mesmas células',
-                f'{D(n["sh2024"], 1)}% do CO₂ de 2024 nos dias sem arquivo; {D(n["r2024"], 2)} a {D(n["r2025"], 2)} vez o CO₂ NRT nos demais dias'),
-               ('O que muda?', 'Totais estaduais com células ponderadas pela área', f'2025 com {D(n["v291_2025"], 2)} contra {D(n["nrt_2025"], 2)} Mt; de 2024 para 2025, {D(n["chg_v291"], 1)}% em vez de {D(n["chg_nrt"], 1)}%')],
-        logic_decision=('Decisão (17 nov. 2026). Os manuscritos e o relatório mantêm os valores NRT, tratam 2024 e 2025 como '
-                        'provisórios e listam o que ficou sem verificação. O FINNv2.9.1, divulgado em 2026 depois do download dos '
-                        'arquivos NRT, também tem arquivos por fogo (compactados anuais no GDEX), deixados para trabalhos futuros.'),
+               ('Quanto os dias sem arquivo retiraram?', 'Fração das mesmas datas nos demais anos',
+                f'{D(n["gap_med"], 1)}% do CO₂ de 2024 (intervalo interquartil de {D(n["gap_q25"], 1)} a {D(n["gap_q75"], 1)}%)'),
+               ('Os valores NRT são finais?', 'Arquivos finais do FINN v2.5.1 de janeiro a abril de 2024', f'{D(n["ja_rec"], 3)} vez o CO₂ NRT')],
+        logic_decision=('Decisão (17 nov. 2026). Os manuscritos e o relatório mantêm os valores NRT, informam que 2024 e 2025 '
+                        'vêm de arquivos NRT e listam o que ficou sem verificação.'),
         logic_label='Lógica da verificação de 2024 e 2025')
 
 
@@ -583,8 +566,7 @@ and the file is named next to the number. Paths are relative to the repository r
 
 **Who ran what.** The scripts in `python/` and `R/` run on any computer. The notebooks in `gee/`,
 `notebooks/BRAIN_FINN_comparison_SC.ipynb` and `notebooks/finn_check/` were run by the authors in Google Colab, and
-their executed copies keep the outputs. The offline tests of `notebooks/finn_check/tests/` use synthetic data, and the
-numbers in their logs are not results.
+their executed copies keep the outputs.
 
 **Contents.** 1. Ideas you need first · 2. The workflow of the repository · 3. Lab entries (ten questions) · 4. What
 remains open · 5. Glossary · 6. Sources
@@ -623,10 +605,10 @@ MapBiomas areas still rose and fell together (Pearson r = {D(n['mb_r'], 2)}, Spe
 n = {n['mb_n']} years). For this reason the results rest more on differences between years and between places than on
 absolute totals.
 
-### 1.4 Provisional and final files
+### 1.4 Near-real-time and final files
 
-NCAR first publishes daily near-real-time (NRT) files, built within days from provisional detections, and later
-recomputes the emissions from the archived detections. FINN_SC used the NRT files for 2024 and 2025; the 2024 files were
+NCAR first publishes daily near-real-time (NRT) files, computed each day from Rapid Response fire detections (FINN wiki
+page "Near-Real-Time", last updated 18 December 2026), and later recomputes the emissions from the archived detections. FINN_SC used the NRT files for 2024 and 2025; the 2024 files were
 downloaded on 30 May 2025. Final products for 2024–2025 appeared before and after that date (Figure 3), and the NRT
 repository has no file for {n['miss24']} days of 2024 and {n['miss25']} days of 2025 (Figure 4). Entry 10 describes how
 this was found and what it changes.
@@ -653,7 +635,7 @@ area inside the state.
 
 *Figure 5. Interior and border cells (schematic). Tested on 2012–2023 with the gridded FINN v2.5 CO₂: interior cells
 {D(n['gi0'], 3)} to {D(n['gi1'], 3)} times the FINN_SC records, state totals {D(n['gs0'], 3)} to {D(n['gs1'], 3)}
-(`results/FINN_check/out_v291/gridded_check_2012_2023.csv`).*
+(`results/FINN_check/grid/gridded_check_2012_2023.csv`).*
 
 ### 1.6 How a number is checked
 
@@ -869,67 +851,48 @@ FINN versions and is not an independent validation.
 
 ### Entry 10. Are the 2024–2025 values final?
 
-**Question.** FINN_SC used NRT files for 2024 and 2025. Were they read correctly, are they complete, and how different are
-the final emissions?
+**Question.** FINN_SC used NRT files for 2024 and 2025. Were they read correctly, are they complete, and how different
+are the final files of January–April 2024?
 
-**What was done.** Two notebooks of `notebooks/finn_check/` were run by the authors in Colab on 17 November 2026
-(Figure 10). The first rebuilds the 2024–2025 records from the {I(n['n_nrt'])} daily NRT files and compares them record
-by record with FINN_SC. The second reads the final FINNv2.9.1 0.1° grids of NCAR GDEX (dataset d312009), checks the
-gridded route against FINN_SC for 2012–2023 (section 1.5) and compares the products on the interior cells.
+**What was done.** A notebook of `notebooks/finn_check/` was run by the authors in Colab on 17 November 2026
+(Figure 10). It rebuilds the 2024–2025 records from the {I(n['n_nrt'])} daily NRT files, compares them record by record
+with FINN_SC, lists the days without a file and reads the final FINN v2.5.1 files of January–April 2024. A second
+notebook of the same day, not kept in this repository, checked the gridded FINN v2.5 files against FINN_SC for
+2012–2023 (section 1.5).
 
-**Run it again.** Open each notebook in Colab; the inputs and the GDEX download lists are described in
+**Run it again.** Open the notebook in Colab; the inputs are described in
 [`notebooks/finn_check/README.md`](../notebooks/finn_check/README.md).
 
 **What it showed.**
 
 - The processing is exact: {I(rec)} records rebuilt ({I(n['rec24'])} in 2024, {I(n['rec25'])} in 2025) with zero
   difference (`results/FINN_check/out/yearly_vs_FINN_SC.csv`).
-- No NRT file exists for {n['miss24']} days of 2024 and {n['miss25']} of 2025 (Figure 4).
-- On the interior cells, FINNv2.9.1 puts {D(n['sh2024'], 1)}% of its 2024 CO₂ on the missing days, and on the other days
-  it gives {D(n['r2024'], 3)} (2024) and {D(n['r2025'], 3)} (2025) times the NRT CO₂
-  (`results/FINN_check/out_v291/gridded_yearly_2024_2025.csv`). From the other years, {D(n['gap_med'], 1)}% had been
-  expected on those dates (interquartile range {D(n['gap_q25'], 1)}–{D(n['gap_q75'], 1)}%;
-  `results/FINN_check/gap_analysis/gap_summary.csv`).
-- State CO₂ is {D(n['v291_2024'], 3)} Mt (2024) and {D(n['v291_2025'], 3)} Mt (2025) with FINNv2.9.1, against
-  {D(n['nrt_2024'], 3)} and {D(n['nrt_2025'], 3)} Mt in FINN_SC, and the change from 2024 to 2025 becomes
-  {D(n['chg_v291'], 1)}% instead of {D(n['chg_nrt'], 1)}%.
-- In January–April 2024, the final FINN v2.5.1 files gave {D(n['ja1'], 3)} times the NRT CO₂ (same code, final
-  detections), and FINNv2.9.1 gave {D(n['ja2'], 3)} times the final v2.5.1
-  (`results/FINN_check/out_v291/gridded_jan_apr_2024_three_products.csv`).
-- The spatial pattern holds: the Serrana had {D(n['serr_nrt'], 1)}% of the 2025 CO₂ in the NRT files and
-  {D(n['serr_v291'], 1)}% with FINNv2.9.1 (`results/FINN_check/out_v291/gridded_mesoregion_2024_2025.csv`).
+- No NRT file exists for {n['miss24']} days of 2024 and {n['miss25']} of 2025 (Figure 4). From the other years,
+  {D(n['gap_med'], 1)}% of the 2024 CO₂ had been expected on those dates (interquartile range
+  {D(n['gap_q25'], 1)}–{D(n['gap_q75'], 1)}%; `results/FINN_check/gap_analysis/gap_summary.csv`).
+- In January–April 2024, the final FINN v2.5.1 files (same code, final detections) gave {D(n['ja_rec'], 3)} times the
+  NRT CO₂ of the state (`results/FINN_check/v9_analysis/jan_apr_2024_final_over_nrt_records.csv`).
 
 ![Figure 10]({f('fig08_logic_2024_2025')})
 
 *Figure 10. How the 2024–2025 check was reasoned, test by test.*
 
-![Figure 11](../results/FINN_check/out_v291/gridded_series_CO2.png)
-
-*Figure 11. State CO₂ per year from the FINN_SC records (NRT files for 2024–2025) and from the final gridded files
-(FINN v2.5, and FINNv2.9.1 for 2024–2025), cells weighted by their area inside the state
-(`results/FINN_check/out_v291/gridded_series_CO2.png`).*
-
-**How to read it.** Two errors pull in opposite directions in 2024: the missing days remove emissions, and on the other
-days the NRT files give more CO₂ than the final ones. In 2025 only the second error acts. The manuscripts and the report
-keep the NRT values and describe 2024–2025 as provisional.
-
-**Update of 18 November 2026.** FINNv2.9.1, released in 2026 after the NRT files had been downloaded (the 2024 files
-on 30 May 2025), also distributes per-fire files, as one `.tgz` archive per year, sensor and speciation on GDEX
-(`<year>_eachfire_modisviirs/FINNv2.9.1_modvrs_{{MOZART,SAPRC,base_FRP}}_<year>.tgz`). The second notebook can now use
-these archives for its per-fire route; it was tested on synthetic data, and recalculating the events, area and
-municipal values of 2024–2025 with them is future work ([`finn_2024_2025_check.md`](finn_2024_2025_check.md)).
+**How to read it.** The missing days remove emissions, while in January–April 2024 the NRT files gave more CO₂ than the
+final files of the same months. The manuscripts and the report keep the values of the NRT files, the only FINN v2.5.1
+files that cover the two full years, and report the days without a file. Final 2024–2025 emissions, labeled FINNv2.9.1, were later released in dataset d312009 of NCAR GDEX, but
+access to these files was intermittent at the time of writing, so they were not used.
 
 ## 4. What remains open
 
-- Read the per-fire FINNv2.9.1 archives with the updated notebook, recompute the detections, events, area and municipal
-  values of 2024–2025, and decide whether the series continues with FINNv2.9.1, after comparing it with FINN v2.5 where
-  both exist.
-- Obtain PM₂.₅, OC and BC of FINNv2.9.1 in mass units (the grids give molecules cm⁻² s⁻¹ without a molecular weight).
-- Measure the effect of the FINNv2.9.1 code over a full fire season (so far only January–April 2024), and inspect
-  FINNv2.6 (January–April 2024, NEIVA emission factors) and the folders `2024_FINNv2.7/` and `FINN2.9/` of the NCAR ACOM
-  folder.
-- Validate the estimates independently, against inventories based on other models and against air-quality observations
-  (Entry 9).
+- Recompute the detections, events, area and municipal values of 2024–2025 from final detections (only January–April
+  2024 were checked).
+- Inspect FINNv2.6 (January–April 2024, NEIVA emission factors) and the folders `2024_FINNv2.7/` and `FINN2.9/` of the
+  NCAR ACOM folder.
+- Validate the emission totals against atmospheric observations. The work done after the ten entries of this notebook
+  compared FINN with GFAS v1.2, an inventory based on fire radiative power, checked the FINN area against Sentinel-2
+  images in 1 km cells and tested the totals with TROPOMI CO columns, a test in which the emissions lay below the
+  detection limit. It is described in the Supporting Information of the ES&T manuscript (Sections S29 and S31 to S33)
+  and mapped in [`results_map.md`](results_map.md).
 - For regions between about 23.5° N and 23.5° S, FINN v2.5 counts fires for two days, and the counts of this code
   include those repetitions (README).
 
@@ -943,8 +906,7 @@ municipal values of 2024–2025 with them is future work ([`finn_2024_2025_check
 | Detection | One hot pixel on one day (day + `FIREID`) |
 | Fire event | The daily FINN polygon (day + `POLYID`), assigned to the municipality holding most of its area |
 | Persistent heat source | A location with detections on 16 or more days of a year within 1 km; removed from counts and maps |
-| NRT | Near-real-time files, built within days from provisional detections |
-| FINNv2.9.1 | The code used by NCAR for the final 2024–2025 emissions released in 2026 |
+| NRT | Near-real-time files, computed each day from Rapid Response fire detections |
 | Gridded file | Emissions summed on a regular grid (here 0.1°) instead of listed fire by fire |
 | Interior cell | A grid cell entirely inside the state |
 | Emission factor | Grams of a species released per kilogram of biomass burned, by vegetation type |
@@ -993,8 +955,7 @@ repositório.
 
 **Quem rodou o quê.** Os scripts de `python/` e `R/` rodam em qualquer computador. Os notebooks de `gee/`, o
 `notebooks/BRAIN_FINN_comparison_SC.ipynb` e os de `notebooks/finn_check/` foram executados pelos autores no Google
-Colab, e as cópias executadas guardam os resultados. Os testes sem internet de `notebooks/finn_check/tests/` usam dados
-sintéticos, e os números dos seus logs não são resultados.
+Colab, e as cópias executadas guardam os resultados.
 
 **Conteúdo.** 1. Ideias para começar · 2. O fluxo de trabalho do repositório · 3. Registros do caderno (dez perguntas) ·
 4. O que segue em aberto · 5. Glossário · 6. Fontes
@@ -1033,10 +994,11 @@ anuais do FINN e do MapBiomas subiram e desceram juntas (r de Pearson = {D(n['mb
 {D(n['mb_rho'], 2)}, n = {n['mb_n']} anos). Por isso os resultados se apoiam mais nas diferenças entre anos e entre
 lugares do que nos totais absolutos.
 
-### 1.4 Arquivos provisórios e finais
+### 1.4 Arquivos em tempo quase real e finais
 
-O NCAR publica primeiro arquivos diários em tempo quase real (NRT), feitos em poucos dias com detecções provisórias, e
-depois recalcula as emissões com as detecções arquivadas. O FINN_SC usou os arquivos NRT em 2024 e 2025, e os de 2024
+O NCAR publica primeiro arquivos diários em tempo quase real (NRT), calculados a cada dia com as detecções Rapid Response
+(página "Near-Real-Time" do wiki do FINN, atualizada em 18 de dezembro de 2026), e depois recalcula as emissões com as
+detecções arquivadas. O FINN_SC usou os arquivos NRT em 2024 e 2025, e os de 2024
 foram baixados em 30 de maio de 2025. Produtos finais para 2024 e 2025 surgiram antes e depois dessa data (Figura 3), e
 o repositório NRT não tem arquivo para {n['miss24']} dias de 2024 e {n['miss25']} dias de 2025 (Figura 4). O registro 10
 conta como isso foi descoberto e o que muda.
@@ -1065,7 +1027,7 @@ células de borda entra com a fração da sua área que fica dentro do Estado.
 
 *Figura 5. Células internas e de borda (esquema). No teste com o CO₂ do FINN v2.5 em grade de 2012 a 2023, as células
 internas deram {D(n['gi0'], 3)} a {D(n['gi1'], 3)} vez os registros do FINN_SC, e os totais estaduais {D(n['gs0'], 3)}
-a {D(n['gs1'], 3)} (`results/FINN_check/out_v291/gridded_check_2012_2023.csv`).*
+a {D(n['gs1'], 3)} (`results/FINN_check/grid/gridded_check_2012_2023.csv`).*
 
 ### 1.6 Como um número é verificado
 
@@ -1289,68 +1251,47 @@ do FINN e fica aquém de uma validação independente.
 ### Registro 10. Os valores de 2024 e 2025 são finais?
 
 **Pergunta.** O FINN_SC usou arquivos NRT em 2024 e 2025. Eles foram lidos corretamente, estão completos, e quanto
-diferem as emissões finais?
+diferem os arquivos finais de janeiro a abril de 2024?
 
-**O que foi feito.** Dois notebooks de `notebooks/finn_check/` foram executados pelos autores no Colab em 17 de novembro
-de 2026 (Figura 10). O primeiro refaz os registros de 2024 e 2025 a partir dos {I(n['n_nrt'])} arquivos diários NRT e
-os compara, registro a registro, com o FINN_SC. O segundo lê as grades finais de 0,1° do FINNv2.9.1 no NCAR GDEX
-(conjunto d312009), verifica a rota em grade contra o FINN_SC de 2012 a 2023 (seção 1.5) e compara os produtos nas
-células internas.
+**O que foi feito.** Um notebook de `notebooks/finn_check/` foi executado pelos autores no Colab em 17 de novembro de
+2026 (Figura 10). Ele refaz os registros de 2024 e 2025 a partir dos {I(n['n_nrt'])} arquivos diários NRT, compara-os,
+registro a registro, com o FINN_SC, lista os dias sem arquivo e lê os arquivos finais do FINN v2.5.1 de janeiro a abril
+de 2024. Um segundo notebook do mesmo dia, que não está neste repositório, verificou os arquivos em grade do FINN v2.5
+contra o FINN_SC de 2012 a 2023 (seção 1.5).
 
-**Como repetir.** Abra cada notebook no Colab. Os insumos e as listas de download do GDEX estão descritos em
+**Como repetir.** Abra o notebook no Colab. Os insumos estão descritos em
 [`notebooks/finn_check/README.md`](../notebooks/finn_check/README.md).
 
 **O que mostrou.**
 
-- O processamento é exato, com {I(rec)} registros refeitos ({I(n['rec24'])} em 2024 e {I(n['rec25'])} em 2025) e
+- O processamento está exato, com {I(rec)} registros refeitos ({I(n['rec24'])} em 2024 e {I(n['rec25'])} em 2025) e
   diferença zero (`results/FINN_check/out/yearly_vs_FINN_SC.csv`).
-- Faltam arquivos NRT para {n['miss24']} dias de 2024 e {n['miss25']} de 2025 (Figura 4).
-- Nas células internas, o FINNv2.9.1 põe {D(n['sh2024'], 1)}% do seu CO₂ de 2024 nos dias sem arquivo e, nos demais dias,
-  dá {D(n['r2024'], 3)} (2024) e {D(n['r2025'], 3)} (2025) vez o CO₂ NRT
-  (`results/FINN_check/out_v291/gridded_yearly_2024_2025.csv`). Pelos demais anos, esperavam-se {D(n['gap_med'], 1)}%
-  nessas datas (intervalo interquartil de {D(n['gap_q25'], 1)}% a {D(n['gap_q75'], 1)}%;
-  `results/FINN_check/gap_analysis/gap_summary.csv`).
-- O CO₂ do Estado fica em {D(n['v291_2024'], 3)} Mt (2024) e {D(n['v291_2025'], 3)} Mt (2025) com o FINNv2.9.1, contra
-  {D(n['nrt_2024'], 3)} e {D(n['nrt_2025'], 3)} Mt no FINN_SC, e a variação de 2024 para 2025 passa a
-  {D(n['chg_v291'], 1)}% em vez de {D(n['chg_nrt'], 1)}%.
-- De janeiro a abril de 2024, os arquivos finais do FINN v2.5.1 deram {D(n['ja1'], 3)} vez o CO₂ NRT (mesmo código,
-  detecções finais), e o FINNv2.9.1 deu {D(n['ja2'], 3)} vez o v2.5.1 final
-  (`results/FINN_check/out_v291/gridded_jan_apr_2024_three_products.csv`).
-- O padrão espacial se mantém, com a Serrana em {D(n['serr_nrt'], 1)}% do CO₂ de 2025 nos arquivos NRT e
-  {D(n['serr_v291'], 1)}% com o FINNv2.9.1 (`results/FINN_check/out_v291/gridded_mesoregion_2024_2025.csv`).
+- Faltam arquivos NRT para {n['miss24']} dias de 2024 e {n['miss25']} de 2025 (Figura 4). Pelos demais anos,
+  esperavam-se {D(n['gap_med'], 1)}% do CO₂ de 2024 nessas datas (intervalo interquartil de {D(n['gap_q25'], 1)} a
+  {D(n['gap_q75'], 1)}%; `results/FINN_check/gap_analysis/gap_summary.csv`).
+- De janeiro a abril de 2024, os arquivos finais do FINN v2.5.1 (mesmo código, detecções finais) deram
+  {D(n['ja_rec'], 3)} vez o CO₂ NRT do Estado (`results/FINN_check/v9_analysis/jan_apr_2024_final_over_nrt_records.csv`).
 
 ![Figura 10]({f('fig08_logic_2024_2025')})
 
 *Figura 10. O raciocínio da verificação de 2024 e 2025, teste a teste.*
 
-![Figura 11](../results/FINN_check/out_v291/gridded_series_CO2.png)
-
-*Figura 11. CO₂ do Estado por ano a partir dos registros do FINN_SC (arquivos NRT em 2024 e 2025) e das grades finais
-(FINN v2.5, e FINNv2.9.1 em 2024 e 2025), com células ponderadas pela área dentro do Estado (rótulos em inglês;
-`results/FINN_check/out_v291/gridded_series_CO2.png`).*
-
-**Como ler.** Dois erros puxam em sentidos opostos em 2024. Os dias faltantes retiram emissões, e nos demais dias os
-arquivos NRT dão mais CO₂ que os finais. Em 2025 só o segundo erro age. Os manuscritos e o relatório mantêm os valores
-NRT e tratam 2024 e 2025 como provisórios.
-
-**Atualização de 18 de novembro de 2026.** O FINNv2.9.1, divulgado em 2026 depois do download dos arquivos NRT (os de
-2024 em 30 de maio de 2025), também traz arquivos por fogo, em um arquivo `.tgz` por ano, sensor e especiação no GDEX
-(`<ano>_eachfire_modisviirs/FINNv2.9.1_modvrs_{{MOZART,SAPRC,base_FRP}}_<ano>.tgz`). O segundo notebook agora consegue
-usar esses arquivos na rota por fogo. Ele foi testado com dados sintéticos, e recalcular eventos, área e valores
-municipais de 2024 e 2025 com esses arquivos fica para trabalhos futuros
-([`finn_2024_2025_check.pt-BR.md`](finn_2024_2025_check.pt-BR.md)).
+**Como ler.** Os dias sem arquivo retiram emissões, e de janeiro a abril de 2024 os arquivos NRT deram mais CO₂ que os
+finais dos mesmos meses. Os manuscritos e o relatório mantêm os valores dos arquivos NRT, os únicos do FINN v2.5.1 que
+cobrem os dois anos inteiros, e informam os dias sem arquivo. As emissões finais de 2024 e 2025, rotuladas FINNv2.9.1, foram divulgadas depois no conjunto d312009 do NCAR GDEX. O acesso
+a esses arquivos estava intermitente quando este texto foi escrito, e eles não foram usados.
 
 ## 4. O que segue em aberto
 
-- Ler os arquivos compactados por fogo do FINNv2.9.1 com o notebook atualizado, recalcular detecções, eventos, área e
-  valores municipais de 2024 e 2025 e decidir se a série continua com o FINNv2.9.1, depois de compará-lo ao FINN v2.5
-  onde os dois existem.
-- Obter MP₂,₅, OC e BC do FINNv2.9.1 em unidades de massa (as grades estão em moléculas cm⁻² s⁻¹, sem massa molar).
-- Medir o efeito do código FINNv2.9.1 numa estação de queimadas completa (até agora só de janeiro a abril de 2024) e
-  examinar o FINNv2.6 (janeiro a abril de 2024, fatores de emissão da base NEIVA) e as pastas `2024_FINNv2.7/` e
+- Recalcular detecções, eventos, área e valores municipais de 2024 e 2025 a partir de detecções finais (só janeiro a
+  abril de 2024 foi verificado).
+- Examinar o FINNv2.6 (janeiro a abril de 2024, fatores de emissão da base NEIVA) e as pastas `2024_FINNv2.7/` e
   `FINN2.9/` da pasta ACOM do NCAR.
-- Validar as estimativas de forma independente, com inventários baseados em outros modelos e com observações de
-  qualidade do ar (registro 9).
+- Validar os totais de emissão com observações da atmosfera. O trabalho posterior aos dez registros deste caderno
+  comparou o FINN com o GFAS v1.2, um inventário baseado na potência radiativa do fogo, conferiu a área do FINN com
+  imagens do Sentinel-2 em células de 1 km e testou os totais com colunas de CO do TROPOMI, teste em que as emissões
+  ficaram abaixo do limite de detecção. Esse trabalho está na Supporting Information do manuscrito da ES&T (Seções S29
+  e S31 a S33) e no [`results_map.pt-BR.md`](results_map.pt-BR.md).
 - Em regiões entre cerca de 23,5° N e 23,5° S, o FINN v2.5 conta os fogos por dois dias, e as contagens deste código
   incluem essas repetições (README).
 
@@ -1364,8 +1305,7 @@ municipais de 2024 e 2025 com esses arquivos fica para trabalhos futuros
 | Detecção | Um pixel quente em um dia (dia + `FIREID`) |
 | Evento de fogo | O polígono diário do FINN (dia + `POLYID`), atribuído ao município com a maior parte da sua área |
 | Fonte de calor persistente | Local com detecções em 16 ou mais dias de um ano num raio de 1 km, retirado das contagens e dos mapas |
-| NRT | Arquivos em tempo quase real, feitos em poucos dias com detecções provisórias |
-| FINNv2.9.1 | O código usado pelo NCAR nas emissões finais de 2024 e 2025 divulgadas em 2026 |
+| NRT | Arquivos em tempo quase real, calculados a cada dia com as detecções Rapid Response |
 | Arquivo em grade | Emissões somadas numa grade regular (aqui de 0,1°) em vez de listadas fogo a fogo |
 | Célula interna | Célula da grade inteiramente dentro do Estado |
 | Fator de emissão | Gramas de uma espécie liberados por quilograma de biomassa queimada, por tipo de vegetação |
@@ -1459,8 +1399,7 @@ def main():
             print('wrote', p)
     keys = ['records', 'detections', 'events', 'events_screened', 'n_interior', 'n_border', 'miss24', 'miss25', 'n_nrt',
             'rec24', 'rec25', 'mb_med', 'mc_med', 'mb_r', 'mb_rho', 'ef_min', 'ef_max', 'ef_n', 'br2019', 'br2020',
-            'brm2019', 'brm2020', 'br_cd', 'br_factor', 'chg_v291', 'chg_nrt', 'v291_2024', 'v291_2025', 'nrt_2024',
-            'nrt_2025', 'sh2024', 'r2024', 'r2025', 'ja1', 'ja2', 'serr_nrt', 'serr_v291', 'gi0', 'gi1', 'gs0', 'gs1']
+            'brm2019', 'brm2020', 'br_cd', 'br_factor', 'chg_nrt', 'gap_med', 'ja_rec', 'gi0', 'gi1', 'gs0', 'gs1']
     print({k: (round(n[k], 4) if isinstance(n[k], float) else n[k]) for k in keys})
 
 

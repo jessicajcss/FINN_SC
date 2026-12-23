@@ -1,0 +1,21 @@
+Part C, main group (FINN area 6905.6 km2)
+   final labels, 60 check cells (primary)                         phase-2 cells 60  T  3927.8 km2  FINN/T 1.76
+   labels of B                                                    phase-2 cells 45  T  8079.1 km2  FINN/T 0.85
+   final labels on the check cells usable with the labels of B    phase-2 cells 45  T  3848.4 km2  FINN/T 1.79
+   final labels, points labeled 0 or 1 by both A and B            phase-2 cells 44  T  3974.4 km2  FINN/T 1.74
+   labels of B, points labeled 0 or 1 by both A and B             phase-2 cells 44  T  8065.3 km2  FINN/T 0.86
+   final labels, points that B could not judge left unlabeled     phase-2 cells 44  T  4150.7 km2  FINN/T 1.66
+   check cells usable with the labels of B, per year: {2020: 16, 2021: 17, 2022: 12}
+   final label equal to the label of A at 97.3% of the 1,500 check points
+   A and B at 1036 points labeled 0 or 1 by both: a=60 b=8 c=97 d=871; overall 89.9%, positive specific 53.3%, negative specific 94.3%
+MapBiomas Fire at the points (June-November)
+   all cells  first phase (final labels in check cells, A elsewhere)  burned  3429.8 mapped  457.4 overlap  390.5 km2 | omission 0.886 commission 0.146 mapped/burned 0.114 | census mapped 465.7 km2
+   main group first phase (final labels in check cells, A elsewhere)  burned  3222.5 mapped  404.7 overlap  371.6 km2 | omission 0.885 commission 0.082 mapped/burned 0.115 | census mapped 383.3 km2
+   all cells  two-phase (A in phase 1, final labels in phase 2)       burned  4158.7 mapped  458.3 overlap  428.7 km2 | omission 0.897 commission 0.064 mapped/burned 0.103 | census mapped 465.7 km2
+   main group two-phase (A in phase 1, final labels in phase 2)       burned  3927.8 mapped  405.6 overlap  386.4 km2 | omission 0.902 commission 0.048 mapped/burned 0.098 | census mapped 383.3 km2
+Part B: June-November days without a near-real-time FINN file 40 (2024: 39, 2025: 1); among the 646 valid days 20, of which null days 12
+   as published: 646 days, 313 null, threshold 3.288e-03 mol m-2, informative days [1, 0, 0, 0]
+   without those days: 626 days, 301 null, threshold 3.238e-03 mol m-2, informative days [1, 0, 0, 0]
+   minimum detectable CO rate at the overpass, kg/s (p10, p50, p90): [ 50.   92.4 168.5] = kt/day [ 4.32  7.99 14.56]
+   FINN implied rate, flat profile, kg/s (p50, p90, max): [ 0.38 16.68 77.  ]; July-September median 1.01
+   FINN / minimum detectable (p50, p90, max): [0.004 0.195 1.21 ]

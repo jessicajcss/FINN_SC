@@ -1,0 +1,146 @@
+item,year,k,point,type,answer_a,answer_b
+1,2020,16,1,disputed 0-1,0,1
+1,2020,16,2,disputed 0-1,0,1
+1,2020,16,3,disputed 0-1,0,1
+1,2020,16,6,disputed 0-1,0,1
+1,2020,16,7,disputed 0-1,0,1
+1,2020,16,8,disputed 0-1,0,1
+1,2020,16,23,control agreed 0,0,0
+2,2020,77,2,disputed 0-1,0,1
+2,2020,77,9,control agreed 1,1,1
+2,2020,77,21,disputed 0-1,0,1
+2,2020,77,22,disputed 0-1,0,1
+3,2022,38,8,disputed 0-1,0,1
+3,2022,38,14,disputed 0-1,0,1
+3,2022,38,15,disputed 0-1,0,1
+3,2022,38,16,control agreed 1,1,1
+3,2022,38,17,control agreed 1,1,1
+3,2022,38,19,disputed 0-1,0,1
+3,2022,38,20,disputed 0-1,0,1
+3,2022,38,23,disputed 0-1,0,1
+3,2022,38,24,disputed 0-1,0,1
+3,2022,38,25,disputed 0-1,0,1
+4,2021,63,3,disputed 0-1,0,1
+5,2021,77,3,control agreed 0,0,0
+5,2021,77,15,disputed 0-1,0,1
+5,2021,77,17,disputed 0-1,0,1
+5,2021,77,18,disputed 0-1,0,1
+5,2021,77,21,disputed 0-1,0,1
+5,2021,77,22,disputed 0-1,0,1
+5,2021,77,23,disputed 0-1,0,1
+5,2021,77,25,disputed 0-1,0,1
+6,2020,36,3,disputed 0-1,0,1
+6,2020,36,4,disputed 0-1,0,1
+6,2020,36,5,disputed 0-1,0,1
+6,2020,36,6,control agreed 0,0,0
+6,2020,36,8,disputed 0-1,0,1
+6,2020,36,9,disputed 0-1,0,1
+6,2020,36,10,disputed 0-1,0,1
+6,2020,36,13,disputed 0-1,0,1
+6,2020,36,14,disputed 0-1,0,1
+6,2020,36,15,disputed 0-1,0,1
+6,2020,36,19,disputed 0-1,0,1
+6,2020,36,20,disputed 0-1,0,1
+6,2020,36,22,disputed 0-1,0,1
+6,2020,36,25,disputed 0-1,0,1
+7,2022,20,19,disputed 0-1,0,1
+7,2022,20,20,disputed 0-1,0,1
+7,2022,20,24,disputed 0-1,0,1
+8,2020,1,19,disputed 0-1,0,1
+8,2020,1,24,disputed 0-1,0,1
+9,2021,11,2,disputed 0-1,0,1
+9,2021,11,4,disputed 0-1,1,0
+9,2021,11,9,disputed 0-1,0,1
+9,2021,11,10,control agreed 1,1,1
+9,2021,11,12,control agreed 1,1,1
+9,2021,11,14,disputed 0-1,0,1
+9,2021,11,18,disputed 0-1,0,1
+9,2021,11,20,disputed 0-1,1,0
+10,2021,85,15,disputed 0-1,0,1
+10,2021,85,19,disputed 0-1,0,1
+10,2021,85,20,disputed 0-1,0,1
+10,2021,85,24,disputed 0-1,0,1
+11,2021,60,15,control agreed 1,1,1
+11,2021,60,25,disputed 0-1,1,0
+12,2022,88,17,control agreed 0,0,0
+12,2022,88,18,disputed 0-1,0,1
+13,2022,43,5,disputed 0-1,0,1
+13,2022,43,8,disputed 0-1,0,1
+13,2022,43,9,disputed 0-1,0,1
+13,2022,43,10,disputed 0-1,0,1
+13,2022,43,13,disputed 0-1,0,1
+13,2022,43,14,disputed 0-1,0,1
+13,2022,43,15,disputed 0-1,0,1
+13,2022,43,25,disputed 0-1,0,1
+14,2020,90,6,disputed 0-1,0,1
+15,2021,1,2,disputed 0-1,0,1
+15,2021,1,10,control agreed 0,0,0
+15,2021,1,20,control agreed 1,1,1
+15,2021,1,25,disputed 0-1,0,1
+16,2020,31,19,disputed 0-1,0,1
+16,2020,31,20,disputed 0-1,0,1
+17,2022,50,19,disputed 0-1,0,1
+18,2020,82,2,control agreed 0,0,0
+18,2020,82,17,disputed 0-1,0,1
+18,2020,82,22,disputed 0-1,0,1
+18,2020,82,24,control agreed 0,0,0
+19,2020,70,5,disputed 0-1,1,0
+19,2020,70,18,control agreed 1,1,1
+19,2020,70,19,control agreed 1,1,1
+20,2021,64,2,control agreed 0,0,0
+20,2021,64,23,disputed 0-1,0,1
+21,2020,55,2,control agreed 1,1,1
+21,2020,55,6,control agreed 1,1,1
+21,2020,55,7,control agreed 1,1,1
+21,2020,55,8,control agreed 1,1,1
+21,2020,55,11,control agreed 1,1,1
+21,2020,55,15,control agreed 1,1,1
+21,2020,55,16,control agreed 1,1,1
+21,2020,55,18,control agreed 1,1,1
+21,2020,55,22,control agreed 1,1,1
+21,2020,55,23,control agreed 1,1,1
+21,2020,55,25,disputed 0-1,0,1
+22,2021,81,4,disputed 0-1,0,1
+22,2021,81,5,disputed 0-1,0,1
+23,2022,21,13,control agreed 0,0,0
+23,2022,21,14,disputed 0-1,0,1
+23,2022,21,17,disputed 0-1,0,1
+23,2022,21,20,control agreed 0,0,0
+23,2022,21,22,disputed 0-1,0,1
+24,2022,56,4,control agreed 0,0,0
+24,2022,56,8,control agreed 1,1,1
+24,2022,56,12,control agreed 0,0,0
+24,2022,56,15,control agreed 0,0,0
+24,2022,56,16,control agreed 0,0,0
+24,2022,56,21,control agreed 0,0,0
+24,2022,56,22,disputed 0-1,0,1
+25,2020,3,2,disputed 0-1,0,1
+25,2020,3,5,disputed 0-1,0,1
+25,2020,3,7,disputed 0-1,0,1
+25,2020,3,8,disputed 0-1,0,1
+25,2020,3,10,disputed 0-1,0,1
+25,2020,3,11,disputed 0-1,0,1
+25,2020,3,12,disputed 0-1,0,1
+25,2020,3,19,control agreed 0,0,0
+26,2022,37,2,disputed 0-1,0,1
+26,2022,37,6,disputed 0-1,0,1
+26,2022,37,7,disputed 0-1,0,1
+26,2022,37,22,control agreed 0,0,0
+26,2022,37,23,disputed 0-1,0,1
+27,2020,39,17,disputed 0-1,0,1
+27,2020,39,18,disputed 0-1,0,1
+27,2020,39,20,control agreed 0,0,0
+28,2021,48,15,disputed 0-1,0,1
+28,2021,48,18,control agreed 0,0,0
+29,2020,49,13,disputed 0-1,0,1
+29,2020,49,14,disputed 0-1,0,1
+29,2020,49,18,disputed 0-1,0,1
+29,2020,49,19,disputed 0-1,0,1
+29,2020,49,23,disputed 0-1,0,1
+30,2022,34,8,control agreed 0,0,0
+30,2022,34,14,disputed 0-1,0,1
+31,2021,31,1,disputed 0-1,1,0
+31,2021,31,7,disputed 0-1,1,0
+31,2021,31,12,disputed 0-1,0,1
+31,2021,31,13,disputed 0-1,1,0
+31,2021,31,21,disputed 0-1,1,0

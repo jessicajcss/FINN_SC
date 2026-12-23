@@ -1,0 +1,20 @@
+FINN v1.5: 4609 records, 2716 original detections, 2440.4 km2 | FINN v2.5 MODIS: 5643 records, 2689 detections, 2799.8 km2
+CO2   v1.5/v2.5 MODIS 2.823 (MODIS+VIIRS 1.943) | continuations x0.7295 | detections x0.9901 | area per detection x1.1588 | emission per km2 x0.4232 (3851.50 -> 1630.08 t km-2)
+CO    v1.5/v2.5 MODIS 2.367 (MODIS+VIIRS 1.647) | continuations x0.7296 | detections x0.9901 | area per detection x1.1588 | emission per km2 x0.5048 (208.75 -> 105.37 t km-2)
+PM25  v1.5/v2.5 MODIS 2.002 (MODIS+VIIRS 1.395) | continuations x0.7296 | detections x0.9901 | area per detection x1.1588 | emission per km2 x0.5968 (21.10 -> 12.59 t km-2)
+the first three factors are the same for the three species (to three decimals for the continuations)
+FINN v1.5, original detections   savanna and grassland        area   8.2% | CO2   1.6% | CO2     762 t km-2 | CO  34.9 and PM2.5  3.19 kg per t CO2
+FINN v1.5, original detections   woody savanna and shrubland  area  37.7% | CO2  10.0% | CO2    1024 t km-2 | CO  39.6 and PM2.5  5.42 kg per t CO2
+FINN v1.5, original detections   tropical forest              area  50.4% | CO2  87.3% | CO2    6667 t km-2 | CO  56.0 and PM2.5  5.54 kg per t CO2
+FINN v1.5, original detections   temperate forest             area   0.3% | CO2   0.1% | CO2     950 t km-2 | CO  80.8 and PM2.5  9.93 kg per t CO2
+FINN v1.5, original detections   cropland                     area   3.3% | CO2   0.9% | CO2    1092 t km-2 | CO  72.2 and PM2.5  3.77 kg per t CO2
+FINN v2.5, MODIS                 savanna and grassland        area  39.8% | CO2  22.2% | CO2     909 t km-2 | CO  37.4 and PM2.5  4.25 kg per t CO2
+FINN v2.5, MODIS                 woody savanna and shrubland  area  20.2% | CO2  15.4% | CO2    1245 t km-2 | CO  39.9 and PM2.5  4.22 kg per t CO2
+FINN v2.5, MODIS                 tropical forest              area   0.0% | CO2   0.1% | CO2    9329 t km-2 | CO  56.6 and PM2.5  6.02 kg per t CO2
+FINN v2.5, MODIS                 temperate forest             area  37.6% | CO2  61.2% | CO2    2652 t km-2 | CO  80.8 and PM2.5  9.93 kg per t CO2
+FINN v2.5, MODIS                 cropland                     area   2.5% | CO2   1.2% | CO2     775 t km-2 | CO  63.0 and PM2.5  4.45 kg per t CO2
+CO: 54.20 (v1.5) -> 64.64 (v2.5 MODIS) kg per t CO2, x1.193; with the v2.5 types and the v1.5 ratios 64.15; vegetation type 95.3% of the change, ratios within types 4.7%
+PM25: 5.48 (v1.5) -> 7.73 (v2.5 MODIS) kg per t CO2, x1.410; with the v2.5 types and the v1.5 ratios 7.67; vegetation type 97.4% of the change, ratios within types 2.6%
+check: 2.823 / 1.193 x 0.99997 = 2.367 (CO)
+check: 2.823 / 1.410 x 0.99988 = 2.002 (PM25)
+CO2 share of tropical forest in v1.5: 87.3% | of temperate forest in v2.5 MODIS: 61.2%

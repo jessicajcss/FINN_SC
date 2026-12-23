@@ -1,0 +1,8 @@
+points,n,A_0_1_9,B_step2_0_1_9,B_step3_0_1_9,final_0_1_9,final_eq_A,final_eq_B_step2,B_step3_eq_A,B_step3_eq_B_step2,B_step3_eq_final
+all check points,1500,1415/71/14,882/165/453,1341/121/38,1379/90/31,1459,968,1398,939,1390
+step 2: A and B gave the same answer,934,871/60/3,871/60/3,839/75/20,871/60/3,934,934,894,894,894
+step 2: A and B differed,566,544/11/11,11/105/450,502/46/18,508/30/28,525,34,504,45,496
+step 2: differed between 0 and 1,105,97/8/0,8/97/0,71/29/5,72/26/7,80,18,75,25,76
+step 2: one of the two answered 9,461,447/3/11,3/8/450,431/17/13,436/4/21,445,16,429,20,420
+step 2: B answered 9 and A 0 or 1,450,447/3/0,0/0/450,426/11/13,434/3/13,437,13,429,13,418
+step 2: A answered 9 and B 0 or 1,11,0/0/11,3/8/0,5/6/0,2/1/8,8,3,0,7,2

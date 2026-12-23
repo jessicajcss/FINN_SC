@@ -7,6 +7,10 @@ Catarina em cada tabela, estatística e figura do artigo (v5) e do relatório do
 cada entrada está em [`provenance.pt-BR.md`](provenance.pt-BR.md), e o local onde cada número é publicado,
 com o teste que o confere, em [`results_map.pt-BR.md`](results_map.pt-BR.md).
 
+As seções 1 a 14 descrevem as etapas a01 a a10. A seção 15 lista os scripts incluídos depois (a11 a a31) e os notebooks
+de validação que sustentam o manuscrito preparado para a Environmental Science & Technology, cujos métodos estão na
+Supporting Information.
+
 ## 1. Duas rotas
 
 ```
@@ -184,7 +188,7 @@ bruto → registros arquivados). Execução: `python -m pytest -q tests` depois 
 ## 14. Limitações que permanecem
 
 * correspondência das mesorregiões ainda não
-  conferida com a API do IBGE; data de acesso ao ONI não registrada (`provenance.pt-BR.md`).
+  conferida com a API do IBGE.
 * A rota A foi executada novamente apenas para janeiro a maio de 2025; os registros arquivados dos demais
   produtos e anos vêm do download feito pelos autores em fevereiro de 2026.
 * A área e as emissões do FINN têm incerteza elevada em termos absolutos (mediana de 17 vezes a área mapeada);
@@ -192,3 +196,35 @@ bruto → registros arquivados). Execução: `python -m pytest -q tests` depois 
 * A classe de vegetação usada pelo FINN (IGBP do MODIS; Wiedinmyer et al., 2023, Tabela 1) não separa a floresta
   plantada da nativa, de modo que as associações com a cobertura da terra descrevem como o inventário distribui as
   emissões e não o comportamento do fogo.
+
+## 15. Scripts incluídos depois da primeira versão (a11 a a31) e notebooks de validação
+
+Cada script declara a pergunta, as entradas e as saídas no comentário de abertura, e os métodos estão na Supporting
+Information (SI) do manuscrito preparado para a Environmental Science & Technology. As tabelas, as figuras e os testes
+de cada um estão em [`results_map.pt-BR.md`](results_map.pt-BR.md). O `python/run_analysis.py` roda a11 a a20 e a22 a
+a25, e os scripts a21 e a26 a a31 rodam um a um.
+
+| Script ou notebook | O que calcula | Seção da SI |
+|---|---|---|
+| `a11_coauthor_review.py` | sazonalidade por mesorregião, densidade de eventos entre mesorregiões, densidade kernel anual, inventários de 2020 lado a lado, clima sem os anos de El Niño, locais recorrentes e floresta plantada, incremento do VIIRS | S2, S11 a S16 |
+| `a12_gee_review_outputs.py` | área queimada do MCD64A1 e clima da Serrana, a partir dos notebooks do Earth Engine | S18, S19 |
+| `a13_recurrence_landcover.py` | recorrência dos eventos de queimada em células de 2 km e cobertura dominante | S22 |
+| `a14_validity_checks.py` | cobertura da terra no local dos eventos, tipo de vegetação do FINN frente ao MapBiomas, cenário de emissões com a área mapeada, intervalos da recorrência | S20 a S23 |
+| `a15_v7_review.py` | teste exato de Mann–Kendall e intervalo da inclinação de Sen, clima por versão do FINN, incremento do VIIRS frente a medidas independentes, cenário municipal com a área mapeada | S2, S5, S7, S23 |
+| `a16_v71_review.py` | clima e emissões por evento, área do FINN sem as anomalias térmicas persistentes, maiores emissores municipais de 2020 por versão | S7, S13, S18 |
+| `a17_v72_review.py` | FINN v1.5 frente ao FINN v2.5 em 2020, registro a registro; cobertura da terra dos eventos por mesorregião; perfis das mesorregiões e dos municípios | S13, S17, S20, S26 |
+| `a18_exports.py` | exportações de 2025 por mesorregião e município (Comex Stat) | S25 |
+| `a19_v72_followup.py` | regra dos dois dias do FINNv1 nos registros de 2020; cenário com a classe de floresta tropical | S17 |
+| `a20_finn15_correction.py` | inventários do FINN v1.5 com e sem as continuações do dia seguinte | S17; Tabela 1 do texto principal |
+| `a21_v9_nrt_gaps.py` | dias sem arquivo em tempo quase real em 2024 e 2025 e totais esperados | S27 |
+| `a22_recurrence_yearpaired.py` | recorrência com os mapas anuais do MapBiomas de 2012 a 2025 | S22 |
+| `a23_est_v6_review.py` | unidades de contagem por versão do FINN, anomalias térmicas persistentes por município, precipitação de cada mesorregião | S6, S19, S28 |
+| `a24_mapbiomas_fire_masks.py` | área do FINN nas classes de cobertura que o MapBiomas Fogo mascara | S3 |
+| `a25_gfas_vs_finn.py` | FINN frente ao GFAS v1.2 nas mesmas células e dias | S29 |
+| `a26_review_checks.py` | escolhas em escala logarítmica, área implícita no GFAS, clima sem 2024 | S29, S30 |
+| `a27_review_extensions.py` | recorrência sem 2024; conjunto fatorial de fonte de detecção, classe de floresta e termo de área | S30 |
+| `a28_review_round2.py` | pareamento no mesmo dia das detecções de 2020 das duas versões, postos municipais sem os eventos sinalizados, postos dos anos nos cenários de área mapeada, conjunto fatorial com o nível de área do Sentinel-2 | S6, S13, S17, S23, S30 |
+| `a29_review_round3.py` | sentido da variação na troca da fonte de detecção, somas das detecções pareadas, cenários restritos a 2012–2023 | S6, S17, S23, S30 |
+| `a30_species_ratio_2020.py` | por que a razão FINN v1.5 / FINN v2.5 difere entre CO2, CO e PM2,5 | S17 |
+| `a31_roni_check.py` | a associação com o ENOS com o índice relativo (RONI) no lugar do ONI | S7 |
+| `notebooks/validation/` | verificações com o Sentinel-2 em pontos amostrados (Parte A) e em células de 1 km (Parte C); colunas de CO do TROPOMI (Parte B) | S31, S32, S33 |

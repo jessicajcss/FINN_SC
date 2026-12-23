@@ -1,0 +1,8 @@
+check points 1,500; both 0/1: 1036; agreement 0.8986; kappa 0.4863
+A x B (rows A, columns B; 0, 1, 9): 871 97 447; 8 60 3; 3 8 3
+disagreements 566: 0-1 105, with a 9 461
+correction of the main group by type: none (labels of A in the check cells): D = 0.0 km2; 0-1 disagreements (third reader): D = 765.9 km2; disagreements with B = 9 (adjudicated by B): D = 0.0 km2; disagreements with A = 9 (adjudicated by B): D = 143.1 km2; all (final labels): D = 906.9 km2
+phase 1: 270 of 270 cells with >= 13 points; phase 2 final 60 of 60; with the labels of B 45 of 60
+main-group total 3927.8 km2 (labels of B 8079.1); one check cell dropped: 3771.9 to 3950.8 km2, FINN/burned 1.75 to 1.83
+largest contribution (final): 2020 k1 S4a, 170.0 km2, weight 4249.1
+largest contribution (B): 2021 k77 S4a, 1952.9 of 5058.2 km2

@@ -1,0 +1,493 @@
+point_id,source,year,lc,mb_burned,mb_month,AREA,stratum
+F281,FINN,2023,grassland,0,0,127800.0,grassland | 2023
+F157,FINN,2021,forest and plantation,0,0,110600.0,forest and plantation | 2021
+M005,MapBiomas,2019,crops and pasture,1,7,,
+F084,FINN,2023,crops and pasture,0,0,32290.0,crops and pasture | 2023
+M148,MapBiomas,2022,forest and plantation,1,4,,
+F081,FINN,2023,crops and pasture,0,0,33690.0,crops and pasture | 2023
+F003,FINN,2019,crops and pasture,0,0,446300.0,crops and pasture | 2019
+M160,MapBiomas,2023,forest and plantation,1,8,,
+M074,MapBiomas,2020,grassland,1,8,,
+F070,FINN,2022,crops and pasture,0,0,133400.0,crops and pasture | 2022
+F173,FINN,2022,forest and plantation,0,0,242700.0,forest and plantation | 2022
+F094,FINN,2023,crops and pasture,0,0,127500.0,crops and pasture | 2023
+F080,FINN,2023,crops and pasture,0,0,91580.0,crops and pasture | 2023
+M174,MapBiomas,2023,grassland,1,8,,
+F195,FINN,2023,forest and plantation,0,0,135100.0,forest and plantation | 2023
+F225,FINN,2020,grassland,0,0,33420.0,grassland | 2020
+F000,FINN,2019,crops and pasture,0,0,128800.0,crops and pasture | 2019
+F087,FINN,2023,crops and pasture,0,0,32120.0,crops and pasture | 2023
+F131,FINN,2020,forest and plantation,0,0,398700.0,forest and plantation | 2020
+F176,FINN,2022,forest and plantation,0,0,379300.0,forest and plantation | 2022
+F100,FINN,2019,forest and plantation,0,0,130400.0,forest and plantation | 2019
+F239,FINN,2020,grassland,0,0,126200.0,grassland | 2020
+F162,FINN,2022,forest and plantation,0,0,394400.0,forest and plantation | 2022
+M071,MapBiomas,2020,forest and plantation,1,8,,
+F149,FINN,2021,forest and plantation,0,0,718900.0,forest and plantation | 2021
+F110,FINN,2019,forest and plantation,0,0,316600.0,forest and plantation | 2019
+F178,FINN,2022,forest and plantation,0,0,68960.0,forest and plantation | 2022
+F145,FINN,2021,forest and plantation,0,0,184000.0,forest and plantation | 2021
+F273,FINN,2022,grassland,0,0,32560.0,grassland | 2022
+M107,MapBiomas,2021,grassland,1,8,,
+F264,FINN,2022,grassland,0,0,133400.0,grassland | 2022
+F203,FINN,2019,grassland,0,0,153900.0,grassland | 2019
+M131,MapBiomas,2022,grassland,1,4,,
+M143,MapBiomas,2022,crops and pasture,1,1,,
+M038,MapBiomas,2019,forest and plantation,1,8,,
+F036,FINN,2020,crops and pasture,0,0,112400.0,crops and pasture | 2020
+F258,FINN,2021,grassland,1,10,76980.0,grassland | 2021
+F129,FINN,2020,forest and plantation,0,0,132000.0,forest and plantation | 2020
+F143,FINN,2021,forest and plantation,0,0,51670.0,forest and plantation | 2021
+F202,FINN,2019,grassland,0,0,128400.0,grassland | 2019
+M144,MapBiomas,2022,forest and plantation,1,8,,
+F155,FINN,2021,forest and plantation,0,0,32110.0,forest and plantation | 2021
+F185,FINN,2023,forest and plantation,0,0,1030000.0,forest and plantation | 2023
+F047,FINN,2021,crops and pasture,0,0,38780.0,crops and pasture | 2021
+F222,FINN,2020,grassland,0,0,216000.0,grassland | 2020
+F192,FINN,2023,forest and plantation,0,0,134800.0,forest and plantation | 2023
+M073,MapBiomas,2020,grassland,1,9,,
+F058,FINN,2021,crops and pasture,0,0,132600.0,crops and pasture | 2021
+F159,FINN,2021,forest and plantation,0,0,207300.0,forest and plantation | 2021
+M175,MapBiomas,2023,grassland,1,8,,
+F001,FINN,2019,crops and pasture,0,0,135800.0,crops and pasture | 2019
+F037,FINN,2020,crops and pasture,0,0,546300.0,crops and pasture | 2020
+M106,MapBiomas,2021,forest and plantation,1,7,,
+F171,FINN,2022,forest and plantation,0,0,784000.0,forest and plantation | 2022
+F150,FINN,2021,forest and plantation,0,0,137200.0,forest and plantation | 2021
+M066,MapBiomas,2020,grassland,1,8,,
+M157,MapBiomas,2023,crops and pasture,1,8,,
+F251,FINN,2021,grassland,0,0,77390.0,grassland | 2021
+F151,FINN,2021,forest and plantation,0,0,200800.0,forest and plantation | 2021
+F260,FINN,2022,grassland,0,0,133400.0,grassland | 2022
+F057,FINN,2021,crops and pasture,0,0,127800.0,crops and pasture | 2021
+F120,FINN,2020,forest and plantation,0,0,427800.0,forest and plantation | 2020
+M078,MapBiomas,2021,grassland,1,8,,
+F013,FINN,2019,crops and pasture,0,0,66150.0,crops and pasture | 2019
+F029,FINN,2020,crops and pasture,0,0,285000.0,crops and pasture | 2020
+F137,FINN,2020,forest and plantation,0,0,770300.0,forest and plantation | 2020
+F102,FINN,2019,forest and plantation,0,0,1100000.0,forest and plantation | 2019
+M123,MapBiomas,2022,crops and pasture,1,11,,
+M152,MapBiomas,2022,grassland,1,8,,
+F023,FINN,2020,crops and pasture,0,0,26620.0,crops and pasture | 2020
+F242,FINN,2021,grassland,0,0,98510.0,grassland | 2021
+F180,FINN,2023,forest and plantation,0,0,133100.0,forest and plantation | 2023
+M129,MapBiomas,2022,crops and pasture,1,5,,
+F121,FINN,2020,forest and plantation,0,0,163600.0,forest and plantation | 2020
+F164,FINN,2022,forest and plantation,0,0,319000.0,forest and plantation | 2022
+M088,MapBiomas,2021,crops and pasture,1,9,,
+F270,FINN,2022,grassland,0,0,133400.0,grassland | 2022
+F293,FINN,2023,grassland,0,0,1026000.0,grassland | 2023
+M051,MapBiomas,2020,crops and pasture,1,8,,
+F123,FINN,2020,forest and plantation,0,0,468200.0,forest and plantation | 2020
+F071,FINN,2022,crops and pasture,0,0,97660.0,crops and pasture | 2022
+F287,FINN,2023,grassland,0,0,44080.0,grassland | 2023
+F233,FINN,2020,grassland,0,0,73680.0,grassland | 2020
+M155,MapBiomas,2023,grassland,1,8,,
+M075,MapBiomas,2020,forest and plantation,1,9,,
+M020,MapBiomas,2019,crops and pasture,1,10,,
+F059,FINN,2021,crops and pasture,0,0,703600.0,crops and pasture | 2021
+F207,FINN,2019,grassland,0,0,130200.0,grassland | 2019
+F259,FINN,2021,grassland,0,0,63700.0,grassland | 2021
+M146,MapBiomas,2022,grassland,1,9,,
+F033,FINN,2020,crops and pasture,0,0,125300.0,crops and pasture | 2020
+F032,FINN,2020,crops and pasture,0,0,123400.0,crops and pasture | 2020
+F114,FINN,2019,forest and plantation,0,0,77730.0,forest and plantation | 2019
+M016,MapBiomas,2019,crops and pasture,1,9,,
+F230,FINN,2020,grassland,1,8,82640.0,grassland | 2020
+F190,FINN,2023,forest and plantation,0,0,67220.0,forest and plantation | 2023
+M099,MapBiomas,2021,grassland,1,9,,
+M069,MapBiomas,2020,grassland,1,9,,
+F140,FINN,2021,forest and plantation,0,0,134400.0,forest and plantation | 2021
+F276,FINN,2022,grassland,0,0,138700.0,grassland | 2022
+M049,MapBiomas,2020,grassland,1,10,,
+F283,FINN,2023,grassland,0,0,92680.0,grassland | 2023
+F211,FINN,2019,grassland,0,0,130600.0,grassland | 2019
+M028,MapBiomas,2019,crops and pasture,1,8,,
+F138,FINN,2020,forest and plantation,0,0,31510.0,forest and plantation | 2020
+F141,FINN,2021,forest and plantation,0,0,62820.0,forest and plantation | 2021
+M022,MapBiomas,2019,crops and pasture,1,8,,
+M033,MapBiomas,2019,grassland,1,8,,
+F069,FINN,2022,crops and pasture,0,0,227000.0,crops and pasture | 2022
+M036,MapBiomas,2019,grassland,1,8,,
+M030,MapBiomas,2019,grassland,1,9,,
+M012,MapBiomas,2019,crops and pasture,1,11,,
+F090,FINN,2023,crops and pasture,0,0,424500.0,crops and pasture | 2023
+F074,FINN,2022,crops and pasture,0,0,66510.0,crops and pasture | 2022
+M008,MapBiomas,2019,grassland,1,8,,
+M145,MapBiomas,2022,grassland,1,8,,
+F078,FINN,2022,crops and pasture,0,0,121000.0,crops and pasture | 2022
+F204,FINN,2019,grassland,0,0,99750.0,grassland | 2019
+M186,MapBiomas,2023,grassland,1,8,,
+F014,FINN,2019,crops and pasture,0,0,30740.0,crops and pasture | 2019
+M067,MapBiomas,2020,grassland,1,9,,
+F060,FINN,2022,crops and pasture,0,0,386900.0,crops and pasture | 2022
+F085,FINN,2023,crops and pasture,0,0,281900.0,crops and pasture | 2023
+M105,MapBiomas,2021,grassland,1,8,,
+M163,MapBiomas,2023,grassland,1,8,,
+F022,FINN,2020,crops and pasture,0,0,921000.0,crops and pasture | 2020
+M044,MapBiomas,2020,grassland,1,8,,
+F234,FINN,2020,grassland,0,0,176300.0,grassland | 2020
+M181,MapBiomas,2023,grassland,1,8,,
+M100,MapBiomas,2021,forest and plantation,1,8,,
+F026,FINN,2020,crops and pasture,0,0,460600.0,crops and pasture | 2020
+M130,MapBiomas,2022,crops and pasture,1,8,,
+F010,FINN,2019,crops and pasture,0,0,126700.0,crops and pasture | 2019
+M079,MapBiomas,2021,forest and plantation,1,10,,
+M072,MapBiomas,2020,forest and plantation,1,3,,
+M128,MapBiomas,2022,grassland,1,9,,
+M031,MapBiomas,2019,forest and plantation,1,7,,
+F096,FINN,2023,crops and pasture,0,0,151500.0,crops and pasture | 2023
+F135,FINN,2020,forest and plantation,0,0,66380.0,forest and plantation | 2020
+M043,MapBiomas,2020,grassland,1,8,,
+M124,MapBiomas,2022,crops and pasture,1,7,,
+M117,MapBiomas,2022,grassland,1,9,,
+M187,MapBiomas,2023,grassland,1,8,,
+F144,FINN,2021,forest and plantation,0,0,66150.0,forest and plantation | 2021
+M118,MapBiomas,2022,grassland,1,8,,
+M109,MapBiomas,2021,grassland,1,8,,
+F119,FINN,2019,forest and plantation,0,0,1777000.0,forest and plantation | 2019
+M035,MapBiomas,2019,crops and pasture,1,10,,
+F148,FINN,2021,forest and plantation,0,0,90270.0,forest and plantation | 2021
+F240,FINN,2021,grassland,0,0,451000.0,grassland | 2021
+F298,FINN,2023,grassland,0,0,226100.0,grassland | 2023
+F262,FINN,2022,grassland,0,0,205200.0,grassland | 2022
+F103,FINN,2019,forest and plantation,0,0,132500.0,forest and plantation | 2019
+F292,FINN,2023,grassland,0,0,270100.0,grassland | 2023
+M001,MapBiomas,2019,forest and plantation,1,8,,
+F153,FINN,2021,forest and plantation,0,0,66150.0,forest and plantation | 2021
+M122,MapBiomas,2022,grassland,1,8,,
+M015,MapBiomas,2019,grassland,1,8,,
+F039,FINN,2020,crops and pasture,0,0,84820.0,crops and pasture | 2020
+F082,FINN,2023,crops and pasture,0,0,43120.0,crops and pasture | 2023
+M085,MapBiomas,2021,grassland,1,8,,
+M178,MapBiomas,2023,crops and pasture,1,5,,
+M045,MapBiomas,2020,forest and plantation,1,8,,
+F269,FINN,2022,grassland,0,0,32820.0,grassland | 2022
+M089,MapBiomas,2021,forest and plantation,1,6,,
+M091,MapBiomas,2021,forest and plantation,1,8,,
+M096,MapBiomas,2021,crops and pasture,1,2,,
+M002,MapBiomas,2019,crops and pasture,1,8,,
+M027,MapBiomas,2019,forest and plantation,1,8,,
+F282,FINN,2023,grassland,0,0,193200.0,grassland | 2023
+F253,FINN,2021,grassland,0,0,124200.0,grassland | 2021
+F196,FINN,2023,forest and plantation,0,0,64410.0,forest and plantation | 2023
+F092,FINN,2023,crops and pasture,1,3,166100.0,crops and pasture | 2023
+M061,MapBiomas,2020,crops and pasture,1,5,,
+F076,FINN,2022,crops and pasture,0,0,161700.0,crops and pasture | 2022
+M054,MapBiomas,2020,grassland,1,8,,
+F028,FINN,2020,crops and pasture,0,0,202500.0,crops and pasture | 2020
+F161,FINN,2022,forest and plantation,0,0,136200.0,forest and plantation | 2022
+F220,FINN,2020,grassland,0,0,53440.0,grassland | 2020
+F243,FINN,2021,grassland,0,0,29080.0,grassland | 2021
+M121,MapBiomas,2022,grassland,1,8,,
+F142,FINN,2021,forest and plantation,0,0,256500.0,forest and plantation | 2021
+F197,FINN,2023,forest and plantation,0,0,33080.0,forest and plantation | 2023
+F200,FINN,2019,grassland,0,0,32190.0,grassland | 2019
+M014,MapBiomas,2019,grassland,1,8,,
+M004,MapBiomas,2019,crops and pasture,1,4,,
+F266,FINN,2022,grassland,0,0,933600.0,grassland | 2022
+F170,FINN,2022,forest and plantation,0,0,221600.0,forest and plantation | 2022
+F117,FINN,2019,forest and plantation,0,0,968700.0,forest and plantation | 2019
+F271,FINN,2022,grassland,0,0,494600.0,grassland | 2022
+F169,FINN,2022,forest and plantation,0,0,32990.0,forest and plantation | 2022
+F075,FINN,2022,crops and pasture,0,0,418200.0,crops and pasture | 2022
+F124,FINN,2020,forest and plantation,0,0,62760.0,forest and plantation | 2020
+F091,FINN,2023,crops and pasture,0,0,267900.0,crops and pasture | 2023
+F226,FINN,2020,grassland,0,0,65460.0,grassland | 2020
+M189,MapBiomas,2023,crops and pasture,1,8,,
+F249,FINN,2021,grassland,0,0,122800.0,grassland | 2021
+F265,FINN,2022,grassland,0,0,98920.0,grassland | 2022
+F235,FINN,2020,grassland,0,0,96500.0,grassland | 2020
+M115,MapBiomas,2021,grassland,1,7,,
+F051,FINN,2021,crops and pasture,0,0,104800.0,crops and pasture | 2021
+M000,MapBiomas,2019,crops and pasture,1,10,,
+F193,FINN,2023,forest and plantation,0,0,100300.0,forest and plantation | 2023
+F154,FINN,2021,forest and plantation,0,0,135400.0,forest and plantation | 2021
+F040,FINN,2021,crops and pasture,0,0,127400.0,crops and pasture | 2021
+F088,FINN,2023,crops and pasture,0,0,90310.0,crops and pasture | 2023
+F079,FINN,2022,crops and pasture,0,0,91650.0,crops and pasture | 2022
+F229,FINN,2020,grassland,0,0,130900.0,grassland | 2020
+M063,MapBiomas,2020,grassland,1,9,,
+F005,FINN,2019,crops and pasture,0,0,947100.0,crops and pasture | 2019
+F122,FINN,2020,forest and plantation,0,0,66270.0,forest and plantation | 2020
+F174,FINN,2022,forest and plantation,0,0,33870.0,forest and plantation | 2022
+M065,MapBiomas,2020,grassland,1,8,,
+M182,MapBiomas,2023,crops and pasture,1,8,,
+F175,FINN,2022,forest and plantation,0,0,1083000.0,forest and plantation | 2022
+F127,FINN,2020,forest and plantation,0,0,132300.0,forest and plantation | 2020
+M119,MapBiomas,2022,grassland,1,10,,
+M009,MapBiomas,2019,crops and pasture,1,10,,
+F217,FINN,2019,grassland,0,0,261000.0,grassland | 2019
+F228,FINN,2020,grassland,0,0,132500.0,grassland | 2020
+F156,FINN,2021,forest and plantation,0,0,130900.0,forest and plantation | 2021
+F043,FINN,2021,crops and pasture,0,0,467700.0,crops and pasture | 2021
+F274,FINN,2022,grassland,0,0,133400.0,grassland | 2022
+F098,FINN,2023,crops and pasture,0,0,248500.0,crops and pasture | 2023
+M059,MapBiomas,2020,crops and pasture,1,5,,
+M101,MapBiomas,2021,grassland,1,8,,
+M010,MapBiomas,2019,grassland,1,9,,
+M150,MapBiomas,2022,grassland,1,11,,
+F053,FINN,2021,crops and pasture,0,0,125300.0,crops and pasture | 2021
+M090,MapBiomas,2021,forest and plantation,1,7,,
+F198,FINN,2023,forest and plantation,0,0,616600.0,forest and plantation | 2023
+M052,MapBiomas,2020,grassland,1,9,,
+F183,FINN,2023,forest and plantation,0,0,59340.0,forest and plantation | 2023
+F210,FINN,2019,grassland,1,8,32720.0,grassland | 2019
+F146,FINN,2021,forest and plantation,0,0,133000.0,forest and plantation | 2021
+M170,MapBiomas,2023,grassland,1,8,,
+M156,MapBiomas,2023,grassland,1,8,,
+F166,FINN,2022,forest and plantation,0,0,1172000.0,forest and plantation | 2022
+M111,MapBiomas,2021,grassland,1,8,,
+F250,FINN,2021,grassland,0,0,123400.0,grassland | 2021
+F073,FINN,2022,crops and pasture,0,0,113300.0,crops and pasture | 2022
+M125,MapBiomas,2022,forest and plantation,1,8,,
+F165,FINN,2022,forest and plantation,0,0,359400.0,forest and plantation | 2022
+F189,FINN,2023,forest and plantation,0,0,136500.0,forest and plantation | 2023
+F050,FINN,2021,crops and pasture,0,0,134000.0,crops and pasture | 2021
+F055,FINN,2021,crops and pasture,0,0,62300.0,crops and pasture | 2021
+F224,FINN,2020,grassland,0,0,129300.0,grassland | 2020
+F181,FINN,2023,forest and plantation,0,0,52200.0,forest and plantation | 2023
+F115,FINN,2019,forest and plantation,0,0,862000.0,forest and plantation | 2019
+M040,MapBiomas,2020,grassland,1,9,,
+M165,MapBiomas,2023,crops and pasture,1,4,,
+F158,FINN,2021,forest and plantation,0,0,226300.0,forest and plantation | 2021
+F113,FINN,2019,forest and plantation,0,0,117300.0,forest and plantation | 2019
+F188,FINN,2023,forest and plantation,0,0,135700.0,forest and plantation | 2023
+M103,MapBiomas,2021,grassland,1,8,,
+F072,FINN,2022,crops and pasture,0,0,980400.0,crops and pasture | 2022
+F237,FINN,2020,grassland,0,0,109400.0,grassland | 2020
+F248,FINN,2021,grassland,0,0,950100.0,grassland | 2021
+M034,MapBiomas,2019,crops and pasture,1,10,,
+M184,MapBiomas,2023,grassland,1,8,,
+F294,FINN,2023,grassland,0,0,95840.0,grassland | 2023
+M172,MapBiomas,2023,grassland,1,3,,
+F296,FINN,2023,grassland,0,0,129200.0,grassland | 2023
+M137,MapBiomas,2022,grassland,1,9,,
+M167,MapBiomas,2023,grassland,1,8,,
+M046,MapBiomas,2020,grassland,1,8,,
+F208,FINN,2019,grassland,0,0,130400.0,grassland | 2019
+M166,MapBiomas,2023,forest and plantation,1,8,,
+M168,MapBiomas,2023,grassland,1,8,,
+F278,FINN,2022,grassland,0,0,26010.0,grassland | 2022
+F108,FINN,2019,forest and plantation,0,0,67200.0,forest and plantation | 2019
+M070,MapBiomas,2020,grassland,1,8,,
+F038,FINN,2020,crops and pasture,0,0,467500.0,crops and pasture | 2020
+F194,FINN,2023,forest and plantation,0,0,135200.0,forest and plantation | 2023
+F128,FINN,2020,forest and plantation,0,0,61760.0,forest and plantation | 2020
+M183,MapBiomas,2023,grassland,1,8,,
+M151,MapBiomas,2022,grassland,1,9,,
+M102,MapBiomas,2021,grassland,1,8,,
+M048,MapBiomas,2020,crops and pasture,1,9,,
+M191,MapBiomas,2023,grassland,1,8,,
+M169,MapBiomas,2023,forest and plantation,1,6,,
+F077,FINN,2022,crops and pasture,0,0,136100.0,crops and pasture | 2022
+M084,MapBiomas,2021,crops and pasture,1,12,,
+F231,FINN,2020,grassland,0,0,22060.0,grassland | 2020
+F019,FINN,2019,crops and pasture,0,0,557400.0,crops and pasture | 2019
+M019,MapBiomas,2019,crops and pasture,1,8,,
+F275,FINN,2022,grassland,0,0,134800.0,grassland | 2022
+M086,MapBiomas,2021,crops and pasture,1,8,,
+F006,FINN,2019,crops and pasture,0,0,158500.0,crops and pasture | 2019
+M138,MapBiomas,2022,grassland,1,9,,
+F147,FINN,2021,forest and plantation,0,0,96080.0,forest and plantation | 2021
+F046,FINN,2021,crops and pasture,0,0,33780.0,crops and pasture | 2021
+F279,FINN,2022,grassland,1,9,295500.0,grassland | 2022
+F263,FINN,2022,grassland,0,0,33960.0,grassland | 2022
+F280,FINN,2023,grassland,0,0,32650.0,grassland | 2023
+M095,MapBiomas,2021,forest and plantation,1,8,,
+F236,FINN,2020,grassland,0,0,887800.0,grassland | 2020
+F097,FINN,2023,crops and pasture,0,0,506700.0,crops and pasture | 2023
+F286,FINN,2023,grassland,0,0,887900.0,grassland | 2023
+M039,MapBiomas,2019,grassland,1,8,,
+M179,MapBiomas,2023,grassland,1,8,,
+F056,FINN,2021,crops and pasture,0,0,565400.0,crops and pasture | 2021
+F031,FINN,2020,crops and pasture,0,0,130400.0,crops and pasture | 2020
+M060,MapBiomas,2020,crops and pasture,1,8,,
+F206,FINN,2019,grassland,0,0,63350.0,grassland | 2019
+M120,MapBiomas,2022,grassland,1,8,,
+F139,FINN,2020,forest and plantation,0,0,960100.0,forest and plantation | 2020
+F218,FINN,2019,grassland,0,0,29890.0,grassland | 2019
+M011,MapBiomas,2019,grassland,1,8,,
+F112,FINN,2019,forest and plantation,0,0,960400.0,forest and plantation | 2019
+M180,MapBiomas,2023,crops and pasture,1,8,,
+M042,MapBiomas,2020,grassland,1,8,,
+F018,FINN,2019,crops and pasture,0,0,951500.0,crops and pasture | 2019
+M093,MapBiomas,2021,grassland,1,8,,
+F167,FINN,2022,forest and plantation,0,0,136200.0,forest and plantation | 2022
+F291,FINN,2023,grassland,0,0,900000.0,grassland | 2023
+F267,FINN,2022,grassland,1,7,882200.0,grassland | 2022
+M018,MapBiomas,2019,crops and pasture,1,8,,
+F290,FINN,2023,grassland,0,0,127800.0,grassland | 2023
+F297,FINN,2023,grassland,0,0,892600.0,grassland | 2023
+F252,FINN,2021,grassland,0,0,342900.0,grassland | 2021
+M087,MapBiomas,2021,grassland,1,7,,
+M142,MapBiomas,2022,forest and plantation,1,10,,
+F045,FINN,2021,crops and pasture,0,0,576800.0,crops and pasture | 2021
+M092,MapBiomas,2021,grassland,1,8,,
+M127,MapBiomas,2022,forest and plantation,1,8,,
+M037,MapBiomas,2019,grassland,1,10,,
+F107,FINN,2019,forest and plantation,0,0,27430.0,forest and plantation | 2019
+F272,FINN,2022,grassland,0,0,85340.0,grassland | 2022
+F093,FINN,2023,crops and pasture,0,0,130500.0,crops and pasture | 2023
+M017,MapBiomas,2019,crops and pasture,1,8,,
+F024,FINN,2020,crops and pasture,0,0,124600.0,crops and pasture | 2020
+F134,FINN,2020,forest and plantation,0,0,133700.0,forest and plantation | 2020
+F182,FINN,2023,forest and plantation,0,0,44850.0,forest and plantation | 2023
+M007,MapBiomas,2019,grassland,1,9,,
+F017,FINN,2019,crops and pasture,0,0,65980.0,crops and pasture | 2019
+F030,FINN,2020,crops and pasture,0,0,22130.0,crops and pasture | 2020
+F261,FINN,2022,grassland,0,0,89710.0,grassland | 2022
+F116,FINN,2019,forest and plantation,0,0,33950.0,forest and plantation | 2019
+F007,FINN,2019,crops and pasture,0,0,326700.0,crops and pasture | 2019
+F011,FINN,2019,crops and pasture,0,0,164300.0,crops and pasture | 2019
+F241,FINN,2021,grassland,1,8,53350.0,grassland | 2021
+F054,FINN,2021,crops and pasture,0,0,184300.0,crops and pasture | 2021
+M190,MapBiomas,2023,grassland,1,8,,
+M055,MapBiomas,2020,crops and pasture,1,8,,
+F213,FINN,2019,grassland,0,0,147500.0,grassland | 2019
+M003,MapBiomas,2019,grassland,1,8,,
+F049,FINN,2021,crops and pasture,0,0,109000.0,crops and pasture | 2021
+M080,MapBiomas,2021,grassland,1,8,,
+F201,FINN,2019,grassland,0,0,123800.0,grassland | 2019
+F044,FINN,2021,crops and pasture,0,0,131600.0,crops and pasture | 2021
+F257,FINN,2021,grassland,0,0,65620.0,grassland | 2021
+F177,FINN,2022,forest and plantation,0,0,133000.0,forest and plantation | 2022
+F214,FINN,2019,grassland,0,0,126000.0,grassland | 2019
+M112,MapBiomas,2021,grassland,1,8,,
+M097,MapBiomas,2021,grassland,1,10,,
+F221,FINN,2020,grassland,0,0,32640.0,grassland | 2020
+M164,MapBiomas,2023,grassland,1,8,,
+F104,FINN,2019,forest and plantation,0,0,684700.0,forest and plantation | 2019
+M013,MapBiomas,2019,grassland,1,8,,
+F061,FINN,2022,crops and pasture,0,0,349500.0,crops and pasture | 2022
+F227,FINN,2020,grassland,0,0,906300.0,grassland | 2020
+M126,MapBiomas,2022,forest and plantation,1,8,,
+F041,FINN,2021,crops and pasture,0,0,93750.0,crops and pasture | 2021
+F009,FINN,2019,crops and pasture,0,0,132300.0,crops and pasture | 2019
+M104,MapBiomas,2021,grassland,1,8,,
+F212,FINN,2019,grassland,0,0,86490.0,grassland | 2019
+M077,MapBiomas,2021,grassland,1,8,,
+F295,FINN,2023,grassland,0,0,64240.0,grassland | 2023
+M024,MapBiomas,2019,grassland,1,10,,
+F160,FINN,2022,forest and plantation,0,0,911600.0,forest and plantation | 2022
+F020,FINN,2020,crops and pasture,0,0,187800.0,crops and pasture | 2020
+M026,MapBiomas,2019,grassland,1,8,,
+F106,FINN,2019,forest and plantation,0,0,434200.0,forest and plantation | 2019
+F021,FINN,2020,crops and pasture,0,0,779600.0,crops and pasture | 2020
+F244,FINN,2021,grassland,0,0,119800.0,grassland | 2021
+F015,FINN,2019,crops and pasture,0,0,341400.0,crops and pasture | 2019
+M149,MapBiomas,2022,grassland,1,9,,
+M068,MapBiomas,2020,grassland,1,8,,
+F035,FINN,2020,crops and pasture,0,0,128400.0,crops and pasture | 2020
+F066,FINN,2022,crops and pasture,0,0,879300.0,crops and pasture | 2022
+F109,FINN,2019,forest and plantation,0,0,32990.0,forest and plantation | 2019
+F205,FINN,2019,grassland,0,0,126000.0,grassland | 2019
+F034,FINN,2020,crops and pasture,0,0,121400.0,crops and pasture | 2020
+F086,FINN,2023,crops and pasture,0,0,27800.0,crops and pasture | 2023
+F277,FINN,2022,grassland,0,0,127800.0,grassland | 2022
+M023,MapBiomas,2019,crops and pasture,1,9,,
+M076,MapBiomas,2021,forest and plantation,1,8,,
+F285,FINN,2023,grassland,0,0,196900.0,grassland | 2023
+M147,MapBiomas,2022,forest and plantation,1,7,,
+F012,FINN,2019,crops and pasture,0,0,319300.0,crops and pasture | 2019
+M057,MapBiomas,2020,grassland,1,8,,
+M154,MapBiomas,2022,grassland,1,9,,
+F016,FINN,2019,crops and pasture,0,0,890200.0,crops and pasture | 2019
+M140,MapBiomas,2022,grassland,1,7,,
+M021,MapBiomas,2019,crops and pasture,1,7,,
+F099,FINN,2023,crops and pasture,0,0,130600.0,crops and pasture | 2023
+M139,MapBiomas,2022,crops and pasture,1,9,,
+M116,MapBiomas,2022,crops and pasture,1,11,,
+F068,FINN,2022,crops and pasture,0,0,33170.0,crops and pasture | 2022
+F089,FINN,2023,crops and pasture,0,0,638900.0,crops and pasture | 2023
+M058,MapBiomas,2020,grassland,1,8,,
+M053,MapBiomas,2020,crops and pasture,1,5,,
+F186,FINN,2023,forest and plantation,0,0,139000.0,forest and plantation | 2023
+F255,FINN,2021,grassland,0,0,125800.0,grassland | 2021
+F216,FINN,2019,grassland,0,0,622900.0,grassland | 2019
+M098,MapBiomas,2021,grassland,1,9,,
+M159,MapBiomas,2023,grassland,1,8,,
+F172,FINN,2022,forest and plantation,0,0,356000.0,forest and plantation | 2022
+F209,FINN,2019,grassland,0,0,132300.0,grassland | 2019
+M094,MapBiomas,2021,crops and pasture,1,7,,
+M136,MapBiomas,2022,crops and pasture,1,6,,
+M108,MapBiomas,2021,grassland,1,6,,
+F125,FINN,2020,forest and plantation,0,0,33080.0,forest and plantation | 2020
+M188,MapBiomas,2023,grassland,1,8,,
+F168,FINN,2022,forest and plantation,0,0,280000.0,forest and plantation | 2022
+M176,MapBiomas,2023,grassland,1,8,,
+M177,MapBiomas,2023,grassland,1,8,,
+M158,MapBiomas,2023,grassland,1,9,,
+M113,MapBiomas,2021,crops and pasture,1,9,,
+M134,MapBiomas,2022,forest and plantation,1,1,,
+F064,FINN,2022,crops and pasture,0,0,414700.0,crops and pasture | 2022
+M153,MapBiomas,2022,grassland,1,9,,
+F062,FINN,2022,crops and pasture,0,0,864400.0,crops and pasture | 2022
+F126,FINN,2020,forest and plantation,0,0,189700.0,forest and plantation | 2020
+F118,FINN,2019,forest and plantation,0,0,154900.0,forest and plantation | 2019
+F187,FINN,2023,forest and plantation,0,0,498800.0,forest and plantation | 2023
+F136,FINN,2020,forest and plantation,0,0,64220.0,forest and plantation | 2020
+F042,FINN,2021,crops and pasture,0,0,94500.0,crops and pasture | 2021
+M029,MapBiomas,2019,grassland,1,8,,
+F268,FINN,2022,grassland,1,9,124400.0,grassland | 2022
+F004,FINN,2019,crops and pasture,0,0,30620.0,crops and pasture | 2019
+F132,FINN,2020,forest and plantation,0,0,416700.0,forest and plantation | 2020
+F130,FINN,2020,forest and plantation,0,0,110600.0,forest and plantation | 2020
+M132,MapBiomas,2022,grassland,1,9,,
+M025,MapBiomas,2019,forest and plantation,1,9,,
+F245,FINN,2021,grassland,0,0,82800.0,grassland | 2021
+M133,MapBiomas,2022,forest and plantation,1,6,,
+F199,FINN,2023,forest and plantation,0,0,65800.0,forest and plantation | 2023
+F065,FINN,2022,crops and pasture,0,0,43920.0,crops and pasture | 2022
+F184,FINN,2023,forest and plantation,0,0,127800.0,forest and plantation | 2023
+F163,FINN,2022,forest and plantation,0,0,929900.0,forest and plantation | 2022
+F238,FINN,2020,grassland,0,0,67020.0,grassland | 2020
+F223,FINN,2020,grassland,0,0,31940.0,grassland | 2020
+F256,FINN,2021,grassland,0,0,126700.0,grassland | 2021
+M047,MapBiomas,2020,forest and plantation,1,5,,
+F232,FINN,2020,grassland,0,0,22020.0,grassland | 2020
+M110,MapBiomas,2021,forest and plantation,1,8,,
+M135,MapBiomas,2022,crops and pasture,1,9,,
+M161,MapBiomas,2023,grassland,1,8,,
+F254,FINN,2021,grassland,0,0,193200.0,grassland | 2021
+M081,MapBiomas,2021,crops and pasture,1,8,,
+M050,MapBiomas,2020,grassland,1,9,,
+F063,FINN,2022,crops and pasture,0,0,758600.0,crops and pasture | 2022
+M173,MapBiomas,2023,crops and pasture,1,11,,
+M141,MapBiomas,2022,crops and pasture,1,8,,
+F048,FINN,2021,crops and pasture,0,0,43120.0,crops and pasture | 2021
+F247,FINN,2021,grassland,0,0,32550.0,grassland | 2021
+F083,FINN,2023,crops and pasture,0,0,433300.0,crops and pasture | 2023
+M185,MapBiomas,2023,grassland,1,8,,
+M006,MapBiomas,2019,crops and pasture,1,10,,
+F288,FINN,2023,grassland,0,0,211200.0,grassland | 2023
+F219,FINN,2019,grassland,0,0,130200.0,grassland | 2019
+F111,FINN,2019,forest and plantation,0,0,133400.0,forest and plantation | 2019
+M041,MapBiomas,2020,grassland,1,8,,
+F027,FINN,2020,crops and pasture,0,0,110000.0,crops and pasture | 2020
+M171,MapBiomas,2023,forest and plantation,1,5,,
+F179,FINN,2022,forest and plantation,0,0,155800.0,forest and plantation | 2022
+M083,MapBiomas,2021,grassland,1,8,,
+M062,MapBiomas,2020,grassland,1,8,,
+M114,MapBiomas,2021,grassland,1,8,,
+F133,FINN,2020,forest and plantation,0,0,227900.0,forest and plantation | 2020
+F052,FINN,2021,crops and pasture,0,0,213900.0,crops and pasture | 2021
+F105,FINN,2019,forest and plantation,0,0,446500.0,forest and plantation | 2019
+F246,FINN,2021,grassland,0,0,456700.0,grassland | 2021
+F191,FINN,2023,forest and plantation,0,0,1538000.0,forest and plantation | 2023
+F289,FINN,2023,grassland,0,0,222300.0,grassland | 2023
+F067,FINN,2022,crops and pasture,0,0,129500.0,crops and pasture | 2022
+F299,FINN,2023,grassland,0,0,22230.0,grassland | 2023
+F025,FINN,2020,crops and pasture,0,0,94240.0,crops and pasture | 2020
+F095,FINN,2023,crops and pasture,0,0,306600.0,crops and pasture | 2023
+F008,FINN,2019,crops and pasture,0,0,42660.0,crops and pasture | 2019
+M056,MapBiomas,2020,grassland,1,9,,
+F002,FINN,2019,crops and pasture,1,8,111200.0,crops and pasture | 2019
+M032,MapBiomas,2019,grassland,1,9,,
+M082,MapBiomas,2021,grassland,1,7,,
+F215,FINN,2019,grassland,0,0,126000.0,grassland | 2019
+F152,FINN,2021,forest and plantation,0,0,612200.0,forest and plantation | 2021
+F284,FINN,2023,grassland,0,0,90120.0,grassland | 2023
+F101,FINN,2019,forest and plantation,0,0,79570.0,forest and plantation | 2019
+M162,MapBiomas,2023,crops and pasture,1,12,,
+M064,MapBiomas,2020,grassland,1,10,,

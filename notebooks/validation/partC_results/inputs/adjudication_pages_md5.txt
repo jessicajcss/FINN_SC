@@ -1,0 +1,7 @@
+# v1 pages, 13 Dec 2026 22:45 (generator md5 be9156f9c61e20913565b3b709bd5503)
+8b20f2bd9192af8e190c3e5234c82324  C_adjudication_2020.html
+ab47c741edf96b850ac1a8a36e2d90c5  C_adjudication_2021.html
+86a4cf0bec9b7154498160c32e0455b0  C_adjudication_2022.html
+# v2 generator 96bf4e209f4624ae503aa22b2f60b51e (14 Dec 2026 12:48): review pages sent to the first author
+b67ae5c1a7bcc5fdc4e30ce4f25b76d6  C_adjudication_review_2020.html
+2ec636cb0eb754955115cbe7e80d442f  C_adjudication_review_2022.html

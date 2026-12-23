@@ -1,0 +1,3 @@
+quantity,estimate,lo95,hi95,cells,cells_contributing,points_numerator,points_denominator
+burned land not mapped by MapBiomas in the season (omission),0.8861580611058462,0.826529480904291,0.9355045944199453,270,84,373,460
+MapBiomas-mapped points not burned (commission),0.14626022440335398,0.06559845148668576,0.26688933580880586,270,47,13,100

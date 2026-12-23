@@ -66,9 +66,10 @@ when comparing years.
 | v2.5.1 | MODIS / MODIS+VIIRS | 2022–2023 | monthly |
 | v2.5.1 (NRT) | MODIS+VIIRS | 2024–present | daily (near-real-time) |
 
-Near-real-time (NRT) files are provisional; archive-quality detections are used
-for the finalized years (see the FINNv2.5 README). Treat NRT years as
-preliminary.
+Near-real-time (NRT) files are computed each day from rapid-response detections;
+archive-quality detections are used for the finalized years (see the FINNv2.5
+README). The NRT files of 2024–2025 lack 40 and 2 days
+(`docs/finn_2024_2025_check.md`), so the totals of these years miss those days.
 
 > **Caveats worth stating in a report.** FINN emissions carry substantial
 > uncertainty from cloud/overpass gaps in active-fire detection, the

@@ -1,0 +1,5 @@
+,points,both_1,first_1_second_0,first_0_second_1,both_0,overall_pct,kappa,positive_specific_pct,negative_specific_pct
+A vs B second session,1448.0,67.0,4.0,46.0,1331.0,96.547,0.7108,72.8261,98.1563
+A vs B first session,1036.0,60.0,8.0,97.0,871.0,89.8649,0.4863,53.3333,94.3151
+B first vs second session,1022.0,86.0,74.0,22.0,840.0,90.6067,0.5901,64.1791,94.5946
+final vs B second session,1432.0,78.0,12.0,31.0,1311.0,96.9972,0.7679,78.392,98.3865

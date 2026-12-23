@@ -1,0 +1,146 @@
+item,point,answer,conf,comment
+1,1,0,l,"O centro do ponto não muda, porém no seu lado direito inferior aparece um retângulo que vai ficando mais claro a partir de 09/04. Ele diminui de tamnho em 10/14 e depois colta a se misturar ao cinza do fundo aos poucos."
+1,2,0,l,"A imagem é praticamente a mesma em todas as datas, exceto em 11/23. Portanto deve ser uma sombra de nuvem"
+1,3,0,h,"O ponto começa verde e se mantém asim até 11/08, ele então fica cinza ou bege."
+1,6,0,h,"O ponto continua igual, cinza e bege."
+1,7,0,h,Continua igual
+1,8,0,h,Continua igual
+1,23,0,h,Continua igual
+2,2,1,l,"Parece que houve uma queima a partir do 08/27, e que se recuperou aos poucos a partir dai."
+2,9,1,h,"Parece que houve uma queima a partir do 08/27, e que se recuperou aos poucos a partir dai."
+2,21,1,h,"Parece que houve uma queima a partir do 09/01, e que se recuperou aos poucos a partir dai."
+2,22,0,l,"A mancha de queima não ta no centro.Parece que houve uma queima a partir do 08/27, e que se recuperou aos poucos a partir dai."
+3,8,9,h,"Parece que houve queima perto, mas começa a ter nuvens e sombras a partir de 08/22"
+3,14,0,h,Parece continuar igual.
+3,15,0,h,Parece continuar igual.
+3,16,1,h,"Começa numa mancha mais escura, mas 08/27 apresenta queima"
+3,17,1,h,"Começa numa mancha mais escura, mas 08/27 apresenta queima"
+3,19,0,h,"Muitas manchas, mas sem queimas"
+3,20,0,h,"Muitas manchas, mas sem queimas"
+3,23,0,h,"Muitas manchas, mas sem queimas"
+3,24,0,h,"Sem queimas, mas ta numa área mais bege do que verde."
+3,25,0,,Sem queimas.
+4,3,0,h,"Mancha que toca o anel, mas não o centro"
+5,3,0,h,Nada mudou
+5,15,1,l,Parece ter queima em 08/17.
+5,17,0,h,Nada mudou
+5,18,0,h,Ponto escuro ao lado
+5,21,0,h,Nada mudou
+5,22,0,h,Nada mudou
+5,23,0,h,Nada mudou
+5,25,0,l,Mancha bege 08/17
+6,3,0,l,"Existe mancha avermelhada a partir de 08/10, mas não toca o centro"
+6,4,0,h,Mancha bege apenas
+6,5,0,h,Nada muda
+6,6,0,h,Nada muda
+6,8,1,l,"Parece que antes era queimado, e em 07/21 voltou vegetação, e depois voltou a ser mais bege"
+6,9,1,l,Parece ser requeima
+6,10,0,h,Nada muda
+6,13,0,h,Nada muda
+6,14,0,h,Nada muda
+6,15,0,h,Nada muda
+6,19,0,h,Nada muda
+6,20,0,h,Nada muda
+6,22,1,h,Requeima
+6,25,0,h,Nada muda
+7,19,0,h,"Tem falta de dados, mas nas outras ta igual esse ponto"
+7,20,0,h,"Tem falta de dados, mas nas outras ta igual esse ponto"
+7,24,0,,"Tem falta de dados, mas nas outras ta igual esse ponto"
+8,19,1,h,Queima
+8,24,0,l,"Tem queima, ao redor do anel, mas nao no centro"
+9,2,1,h,Queima em 09/11
+9,4,1,h,Queima em 08/17
+9,9,1,h,Queima em 09/11
+9,10,1,h,Queima em 07/23
+9,12,1,h,Queima em 08/22
+9,14,0,l,"Tem queima só ao redor, mas o anel passa numa rua ou rio"
+9,18,0,l,Queima só ao redor
+9,20,1,h,Queima em 08/17
+10,15,0,h,Nada muda
+10,19,9,l,"Tinha mancha cinza até 10/26, depois tudo ficou verde. Então antes podia estar queimado"
+10,20,9,l,"Tinha mancha cinza até 10/26, depois tudo ficou verde. Então antes podia estar queimado"
+10,24,9,l,"Tinha mancha cinza até 10/26, depois tudo ficou verde. Então antes podia estar queimado"
+11,15,1,h,Queima no anel 09/06
+11,25,1,h,Queima 08/22
+12,17,0,h,Nada mudou
+12,18,0,h,Nada mudou
+13,5,0,l,Nada mudou
+13,8,1,l,Queima 09/16
+13,9,0,h,Nada muda
+13,10,9,h,Pode ter tido queima ou não em 09/16 na mancha preta
+13,13,0,h,Queima 09/16
+13,14,9,h,Pode ter tido queima ou não em 09/16 na mancha preta
+13,15,9,h,Pode ter tido queima ou não em 09/16 na mancha preta
+13,25,0,l,"Mancha marrom claro, pode ser queima"
+14,6,1,l,Parece ter tido queima
+15,2,1,h,queima em 09/01
+15,10,0,,Nada muda
+15,20,0,h,Nada muda
+15,25,1,h,Queima 08/22
+16,19,0,h,Nada muda
+16,20,0,h,Nada muda
+17,19,0,h,nada muda
+18,2,0,h,Nada muda
+18,17,0,h,Nada muda
+18,22,1,h,Queima 08/27
+18,24,0,h,Nada muda
+19,5,1,h,Queima 08/05
+19,18,1,h,Queima 09/24
+19,19,1,h,Queima 09/24
+20,2,0,h,Nada mudou
+20,23,0,h,Nada mudou
+21,2,1,h,Queima 08/27
+21,6,1,h,Queima 08/27
+21,7,1,h,Queima 08/27
+21,8,1,h,Queima 08/27
+21,11,1,h,Queima 08/27
+21,15,1,h,Queima 08/07
+21,16,1,h,Queima 08/27
+21,18,1,h,Queima 08/27
+21,22,1,h,Queima 08/27
+21,23,1,h,Queima 08/27
+21,25,0,l,"Teve queima ao redor, mas o anel em si não parece ter mudado"
+22,4,0,h,Mancha bege
+22,5,0,h,Nada mudou
+23,13,0,l,"06/14, mancha bege. Talvez preparo do solo"
+23,14,0,h,"06/14, mancha bege. Talvez preparo do solo"
+23,17,1,l,10/02 parece ser queima
+23,20,0,h,Nada mudou no anel
+23,22,0,l,10/02 parece ser queima
+24,4,0,l,Queima só ao redor.
+24,8,1,h,Queima 08/27
+24,12,0,h,Nada mudou
+24,15,0,h,Nada mudou
+24,16,0,h,Nada mudou
+24,21,0,h,Mancha cinza que some e volta
+24,22,0,h,Mancha cinza que some e volta
+25,2,0,h,Água
+25,5,0,h,Nada mudou
+25,7,0,h,nada mudou
+25,8,0,h,Nada mudou
+25,10,0,h,Nada mudou
+25,11,0,h,Nada mudou
+25,12,0,h,Nada mudou
+25,19,0,h,NAda mudou
+26,2,0,l,"Mancha surgindo em 09/24, mas é cinza"
+26,6,1,l,Queima em 08/30
+26,7,0,l,Mancha cinza 09/24
+26,22,0,h,Nada muda
+26,23,0,h,Nada muda
+27,17,0,h,NAda muda
+27,18,0,h,Nada muda
+27,20,0,h,Nada muda
+28,15,0,h,NAda muda
+28,18,0,h,Nada muda
+29,13,0,h,Mancha cinza que não muda
+29,14,0,h,Mancha cinza que não muda
+29,18,0,h,Mancha cinza que não muda
+29,19,0,h,Mancha cinza que não muda
+29,23,0,h,Mancha cinza que não muda
+30,8,0,h,Mancha bege que não muda
+30,14,1,l,"Queima 11/15, pega bem de leve o anel então não sei se conta aqui"
+31,1,1,h,Queima 09/01
+31,7,1,h,Queima 09/01
+31,12,0,h,No anel em si nada mudou
+31,13,1,h,Queima 09/01
+31,21,1,l,Queima 09/09

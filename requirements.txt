@@ -31,3 +31,6 @@ pytest>=7.0          # tests/ (unit tests, golden values, route-A replication)
 mapclassify>=2.5     # Fisher-Jenks classes of Figure 6 (tested with 2.11.0)
 rasterio>=1.3        # study-area figure: MapBiomas window and mesoregion table (tools/; tested with 1.5.2)
 pymannkendall>=1.4    # Hamed-Rao modified Mann-Kendall test (a02); tested with 1.4.3
+# optional, only for python/analysis/a25_gfas_vs_finn.py (CAMS GFAS netCDF files); not in requirements-lock.txt
+xarray
+netCDF4

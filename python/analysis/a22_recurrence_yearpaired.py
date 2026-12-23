@@ -179,7 +179,11 @@ def main():
     pd.DataFrame(sem).to_csv(OUT / "recurrence_yearpaired_sem.csv", index=False)
     cells.assign(modal=mode, changed=changed, **{f"dom_{y}": D[y].values for y in YEARS}).drop(columns="blk").to_csv(
         OUT / "recurrence_yearpaired_cells.csv.gz", index=False)
-    L(f"\nsaved in {OUT}")
+    try:
+        shown = OUT.resolve().relative_to(TAB.resolve().parents[1]).as_posix()     # relative to the repository
+    except ValueError:
+        shown = str(OUT)
+    L(f"\nsaved in {shown}")
     L.save()
 
 

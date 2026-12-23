@@ -1,0 +1,7 @@
+estimate,phase2_cells,T_km2,finn_km2,finn_over_T
+"final labels, 60 check cells (primary)",60,3927.847,6905.6353,1.7581
+labels of B,45,8079.0814,6905.6353,0.8548
+final labels on the check cells usable with the labels of B,45,3848.4092,6905.6353,1.7944
+"final labels, points labeled 0 or 1 by both A and B",44,3974.439,6905.6353,1.7375
+"labels of B, points labeled 0 or 1 by both A and B",44,8065.3322,6905.6353,0.8562
+"final labels, points that B could not judge left unlabeled",44,4150.6732,6905.6353,1.6637

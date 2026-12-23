@@ -1,0 +1,32 @@
+ONI of the climate file of a06 against the mean of JAS, ASO and SON of oni.ascii.txt: largest difference 0.0000
+fire-season means (ONI_fs: climate file; ONI and RONI: NOAA files):
+      ONI_fs    ONI   RONI
+year                      
+2012   0.347  0.347  0.337
+2013  -0.267 -0.267 -0.327
+2014   0.273  0.273  0.107
+2015   2.010  2.010  1.790
+2016  -0.423 -0.423 -0.883
+2017  -0.247 -0.247 -0.633
+2018   0.547  0.547  0.377
+2019   0.340  0.340  0.007
+2020  -0.733 -0.733 -1.127
+2021  -0.623 -0.623 -0.930
+2022  -0.847 -0.847 -1.037
+2023   1.497  1.497  1.043
+2024  -0.117 -0.117 -0.663
+2025  -0.420 -0.420 -0.767
+RONI minus ONI: mean -0.29, from -0.01 (2012) to -0.55 (2024)
+seasons at or above +0.5: ONI [2015, 2018, 2023] | RONI [2015, 2023]
+seasons at or below -0.5: ONI [2020, 2021, 2022] | RONI [2016, 2017, 2020, 2021, 2022, 2024, 2025]
+      resposta preditor  n     rho      p  rho_dif  p_dif  n_sem_2015_2023  rho_sem_2015_2023  p_sem_2015_2023  rho_loo_min  rho_loo_max  p_holm_5
+       eventos   ONI_fs 14 -0.5165 0.0586  -0.5824 0.0367               12            -0.2587           0.4168      -0.6923      -0.3956    0.1759
+       eventos  RONI_fs 14 -0.5692 0.0336  -0.6044 0.0287               12            -0.3357           0.2861      -0.7088      -0.4615    0.1009
+     area_FINN   ONI_fs 14 -0.5253 0.0537  -0.5879 0.0346               12            -0.2727           0.3911      -0.7033      -0.4066    0.1612
+     area_FINN  RONI_fs 14 -0.5824 0.0289  -0.6099 0.0269               12            -0.3566           0.2551      -0.7198      -0.4780    0.0866
+           CO2   ONI_fs 14 -0.5077 0.0638  -0.6484 0.0165               12            -0.2448           0.4433      -0.7033      -0.3846    0.1277
+           CO2  RONI_fs 14 -0.5780 0.0304  -0.6813 0.0103               12            -0.3497           0.2652      -0.7308      -0.4725    0.0911
+area_MapBiomas   ONI_fs 13 -0.5000 0.0819  -0.5315 0.0754               11            -0.3000           0.3701      -0.6154      -0.4196    0.4093
+area_MapBiomas  RONI_fs 13 -0.6154 0.0252  -0.5874 0.0446               11            -0.4727           0.1420      -0.6993      -0.5594    0.1258
+ONI rows against a06: largest difference of rho 0.00e+00, of the Holm-adjusted p 5.55e-17
+Spearman rho between the ONI and the RONI of the fire season: 0.974

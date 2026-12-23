@@ -13,7 +13,7 @@ Methods: Spearman correlations; OLS of log(y) with White SE; spatial error model
 (UTM 22S centroids) and queen-contiguity weights; Moran's I of the OLS residuals (analytical) and of the SEM filtered
 residuals (999 permutations, fixed seed); AIC of both models. Reference category = forest + other classes. Effect of
 +10 percentage points = exp(0.1 b) - 1. Municipalities with zero density (log undefined: Governador Celso Ramos, no event
-in 2012-2025) are excluded from the log-linear models and listed in the log. History of the specification: CHANGELOG.md.
+in 2012-2025) are excluded from the log-linear models and listed in the log.
 Outputs: results/tables/landcover_municipal.csv, landcover_spearman.csv, landcover_sem.csv; results/logs/a07_landcover.txt
 Manuscript (v3.2): sections 2.8 and 3, Table S8. Inventory report: section 4 (CO2 per event).
 """

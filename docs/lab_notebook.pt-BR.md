@@ -15,8 +15,7 @@ repositório.
 
 **Quem rodou o quê.** Os scripts de `python/` e `R/` rodam em qualquer computador. Os notebooks de `gee/`, o
 `notebooks/BRAIN_FINN_comparison_SC.ipynb` e os de `notebooks/finn_check/` foram executados pelos autores no Google
-Colab, e as cópias executadas guardam os resultados. Os testes sem internet de `notebooks/finn_check/tests/` usam dados
-sintéticos, e os números dos seus logs não são resultados.
+Colab, e as cópias executadas guardam os resultados.
 
 **Conteúdo.** 1. Ideias para começar · 2. O fluxo de trabalho do repositório · 3. Registros do caderno (dez perguntas) ·
 4. O que segue em aberto · 5. Glossário · 6. Fontes
@@ -55,10 +54,11 @@ anuais do FINN e do MapBiomas subiram e desceram juntas (r de Pearson = 0,77, ρ
 0,75, n = 13 anos). Por isso os resultados se apoiam mais nas diferenças entre anos e entre
 lugares do que nos totais absolutos.
 
-### 1.4 Arquivos provisórios e finais
+### 1.4 Arquivos em tempo quase real e finais
 
-O NCAR publica primeiro arquivos diários em tempo quase real (NRT), feitos em poucos dias com detecções provisórias, e
-depois recalcula as emissões com as detecções arquivadas. O FINN_SC usou os arquivos NRT em 2024 e 2025, e os de 2024
+O NCAR publica primeiro arquivos diários em tempo quase real (NRT), calculados a cada dia com as detecções Rapid Response
+(página "Near-Real-Time" do wiki do FINN, atualizada em 18 de dezembro de 2026), e depois recalcula as emissões com as
+detecções arquivadas. O FINN_SC usou os arquivos NRT em 2024 e 2025, e os de 2024
 foram baixados em 30 de maio de 2025. Produtos finais para 2024 e 2025 surgiram antes e depois dessa data (Figura 3), e
 o repositório NRT não tem arquivo para 40 dias de 2024 e 2 dias de 2025 (Figura 4). O registro 10
 conta como isso foi descoberto e o que muda.
@@ -87,7 +87,7 @@ células de borda entra com a fração da sua área que fica dentro do Estado.
 
 *Figura 5. Células internas e de borda (esquema). No teste com o CO₂ do FINN v2.5 em grade de 2012 a 2023, as células
 internas deram 1,000 a 1,003 vez os registros do FINN_SC, e os totais estaduais 0,995
-a 1,014 (`results/FINN_check/out_v291/gridded_check_2012_2023.csv`).*
+a 1,014 (`results/FINN_check/grid/gridded_check_2012_2023.csv`).*
 
 ### 1.6 Como um número é verificado
 
@@ -311,68 +311,47 @@ do FINN e fica aquém de uma validação independente.
 ### Registro 10. Os valores de 2024 e 2025 são finais?
 
 **Pergunta.** O FINN_SC usou arquivos NRT em 2024 e 2025. Eles foram lidos corretamente, estão completos, e quanto
-diferem as emissões finais?
+diferem os arquivos finais de janeiro a abril de 2024?
 
-**O que foi feito.** Dois notebooks de `notebooks/finn_check/` foram executados pelos autores no Colab em 17 de novembro
-de 2026 (Figura 10). O primeiro refaz os registros de 2024 e 2025 a partir dos 689 arquivos diários NRT e
-os compara, registro a registro, com o FINN_SC. O segundo lê as grades finais de 0,1° do FINNv2.9.1 no NCAR GDEX
-(conjunto d312009), verifica a rota em grade contra o FINN_SC de 2012 a 2023 (seção 1.5) e compara os produtos nas
-células internas.
+**O que foi feito.** Um notebook de `notebooks/finn_check/` foi executado pelos autores no Colab em 17 de novembro de
+2026 (Figura 10). Ele refaz os registros de 2024 e 2025 a partir dos 689 arquivos diários NRT, compara-os,
+registro a registro, com o FINN_SC, lista os dias sem arquivo e lê os arquivos finais do FINN v2.5.1 de janeiro a abril
+de 2024. Um segundo notebook do mesmo dia, que não está neste repositório, verificou os arquivos em grade do FINN v2.5
+contra o FINN_SC de 2012 a 2023 (seção 1.5).
 
-**Como repetir.** Abra cada notebook no Colab. Os insumos e as listas de download do GDEX estão descritos em
+**Como repetir.** Abra o notebook no Colab. Os insumos estão descritos em
 [`notebooks/finn_check/README.md`](../notebooks/finn_check/README.md).
 
 **O que mostrou.**
 
-- O processamento é exato, com 17.567 registros refeitos (8.986 em 2024 e 8.581 em 2025) e
+- O processamento está exato, com 17.567 registros refeitos (8.986 em 2024 e 8.581 em 2025) e
   diferença zero (`results/FINN_check/out/yearly_vs_FINN_SC.csv`).
-- Faltam arquivos NRT para 40 dias de 2024 e 2 de 2025 (Figura 4).
-- Nas células internas, o FINNv2.9.1 põe 15,0% do seu CO₂ de 2024 nos dias sem arquivo e, nos demais dias,
-  dá 0,813 (2024) e 0,834 (2025) vez o CO₂ NRT
-  (`results/FINN_check/out_v291/gridded_yearly_2024_2025.csv`). Pelos demais anos, esperavam-se 20,9%
-  nessas datas (intervalo interquartil de 12,1% a 23,8%;
-  `results/FINN_check/gap_analysis/gap_summary.csv`).
-- O CO₂ do Estado fica em 3,542 Mt (2024) e 2,992 Mt (2025) com o FINNv2.9.1, contra
-  3,677 e 3,555 Mt no FINN_SC, e a variação de 2024 para 2025 passa a
-  −15,5% em vez de −3,3%.
-- De janeiro a abril de 2024, os arquivos finais do FINN v2.5.1 deram 0,864 vez o CO₂ NRT (mesmo código,
-  detecções finais), e o FINNv2.9.1 deu 0,844 vez o v2.5.1 final
-  (`results/FINN_check/out_v291/gridded_jan_apr_2024_three_products.csv`).
-- O padrão espacial se mantém, com a Serrana em 46,5% do CO₂ de 2025 nos arquivos NRT e
-  47,4% com o FINNv2.9.1 (`results/FINN_check/out_v291/gridded_mesoregion_2024_2025.csv`).
+- Faltam arquivos NRT para 40 dias de 2024 e 2 de 2025 (Figura 4). Pelos demais anos,
+  esperavam-se 20,9% do CO₂ de 2024 nessas datas (intervalo interquartil de 12,1 a
+  23,8%; `results/FINN_check/gap_analysis/gap_summary.csv`).
+- De janeiro a abril de 2024, os arquivos finais do FINN v2.5.1 (mesmo código, detecções finais) deram
+  0,874 vez o CO₂ NRT do Estado (`results/FINN_check/v9_analysis/jan_apr_2024_final_over_nrt_records.csv`).
 
 ![Figura 10](lab_notebook/fig/fig08_logic_2024_2025_pt.svg)
 
 *Figura 10. O raciocínio da verificação de 2024 e 2025, teste a teste.*
 
-![Figura 11](../results/FINN_check/out_v291/gridded_series_CO2.png)
-
-*Figura 11. CO₂ do Estado por ano a partir dos registros do FINN_SC (arquivos NRT em 2024 e 2025) e das grades finais
-(FINN v2.5, e FINNv2.9.1 em 2024 e 2025), com células ponderadas pela área dentro do Estado (rótulos em inglês;
-`results/FINN_check/out_v291/gridded_series_CO2.png`).*
-
-**Como ler.** Dois erros puxam em sentidos opostos em 2024. Os dias faltantes retiram emissões, e nos demais dias os
-arquivos NRT dão mais CO₂ que os finais. Em 2025 só o segundo erro age. Os manuscritos e o relatório mantêm os valores
-NRT e tratam 2024 e 2025 como provisórios.
-
-**Atualização de 18 de novembro de 2026.** O FINNv2.9.1, divulgado em 2026 depois do download dos arquivos NRT (os de
-2024 em 30 de maio de 2025), também traz arquivos por fogo, em um arquivo `.tgz` por ano, sensor e especiação no GDEX
-(`<ano>_eachfire_modisviirs/FINNv2.9.1_modvrs_{MOZART,SAPRC,base_FRP}_<ano>.tgz`). O segundo notebook agora consegue
-usar esses arquivos na rota por fogo. Ele foi testado com dados sintéticos, e recalcular eventos, área e valores
-municipais de 2024 e 2025 com esses arquivos fica para trabalhos futuros
-([`finn_2024_2025_check.pt-BR.md`](finn_2024_2025_check.pt-BR.md)).
+**Como ler.** Os dias sem arquivo retiram emissões, e de janeiro a abril de 2024 os arquivos NRT deram mais CO₂ que os
+finais dos mesmos meses. Os manuscritos e o relatório mantêm os valores dos arquivos NRT, os únicos do FINN v2.5.1 que
+cobrem os dois anos inteiros, e informam os dias sem arquivo. As emissões finais de 2024 e 2025, rotuladas FINNv2.9.1, foram divulgadas depois no conjunto d312009 do NCAR GDEX. O acesso
+a esses arquivos estava intermitente quando este texto foi escrito, e eles não foram usados.
 
 ## 4. O que segue em aberto
 
-- Ler os arquivos compactados por fogo do FINNv2.9.1 com o notebook atualizado, recalcular detecções, eventos, área e
-  valores municipais de 2024 e 2025 e decidir se a série continua com o FINNv2.9.1, depois de compará-lo ao FINN v2.5
-  onde os dois existem.
-- Obter MP₂,₅, OC e BC do FINNv2.9.1 em unidades de massa (as grades estão em moléculas cm⁻² s⁻¹, sem massa molar).
-- Medir o efeito do código FINNv2.9.1 numa estação de queimadas completa (até agora só de janeiro a abril de 2024) e
-  examinar o FINNv2.6 (janeiro a abril de 2024, fatores de emissão da base NEIVA) e as pastas `2024_FINNv2.7/` e
+- Recalcular detecções, eventos, área e valores municipais de 2024 e 2025 a partir de detecções finais (só janeiro a
+  abril de 2024 foi verificado).
+- Examinar o FINNv2.6 (janeiro a abril de 2024, fatores de emissão da base NEIVA) e as pastas `2024_FINNv2.7/` e
   `FINN2.9/` da pasta ACOM do NCAR.
-- Validar as estimativas de forma independente, com inventários baseados em outros modelos e com observações de
-  qualidade do ar (registro 9).
+- Validar os totais de emissão com observações da atmosfera. O trabalho posterior aos dez registros deste caderno
+  comparou o FINN com o GFAS v1.2, um inventário baseado na potência radiativa do fogo, conferiu a área do FINN com
+  imagens do Sentinel-2 em células de 1 km e testou os totais com colunas de CO do TROPOMI, teste em que as emissões
+  ficaram abaixo do limite de detecção. Esse trabalho está na Supporting Information do manuscrito da ES&T (Seções S29
+  e S31 a S33) e no [`results_map.pt-BR.md`](results_map.pt-BR.md).
 - Em regiões entre cerca de 23,5° N e 23,5° S, o FINN v2.5 conta os fogos por dois dias, e as contagens deste código
   incluem essas repetições (README).
 
@@ -386,8 +365,7 @@ municipais de 2024 e 2025 com esses arquivos fica para trabalhos futuros
 | Detecção | Um pixel quente em um dia (dia + `FIREID`) |
 | Evento de fogo | O polígono diário do FINN (dia + `POLYID`), atribuído ao município com a maior parte da sua área |
 | Fonte de calor persistente | Local com detecções em 16 ou mais dias de um ano num raio de 1 km, retirado das contagens e dos mapas |
-| NRT | Arquivos em tempo quase real, feitos em poucos dias com detecções provisórias |
-| FINNv2.9.1 | O código usado pelo NCAR nas emissões finais de 2024 e 2025 divulgadas em 2026 |
+| NRT | Arquivos em tempo quase real, calculados a cada dia com as detecções Rapid Response |
 | Arquivo em grade | Emissões somadas numa grade regular (aqui de 0,1°) em vez de listadas fogo a fogo |
 | Célula interna | Célula da grade inteiramente dentro do Estado |
 | Fator de emissão | Gramas de uma espécie liberados por quilograma de biomassa queimada, por tipo de vegetação |

@@ -1,0 +1,40 @@
+Part C, check sample (60 cells, 1,500 points): agreement after adjudication (protocol Sections 8-9)
+
+Differing points adjudicated: 566 (by source: adjudication page export, 14 Dec 2026 12:40: 553; correction in chat, 14 Dec 2026 12:45: 4; review page, 14 Dec 2026 13:02: 9)
+Final equal to A: 544; equal to B: 18; equal to neither: 4
+  2020: 174 points; = A 172; = B 1
+  2021: 173 points; = A 166; = B 7
+  2022: 219 points; = A 206; = B 10
+Final answers of the adjudicated points: {0: 527, 1: 14, 9: 25}
+Reasons: nothing new at the point (unchanged or gradual browning) [430]; harvest, tillage or bare soil in a field, light or May-bare tone [46]; water or pond, nothing new [32]; a patch passes beside the point; the ring centre stays outside it [19]; cloud, shadow or haze over the point in the deciding frames [18]; inside a new dark or red-brown patch with a sharp edge (June-November) [14]; too few clear frames to judge the point [4]; dark change only inside a field, without a black phase [3]
+
+A vs adjudicated, all years: points 1500; both 0/1 1469; agreement 99.9%; kappa 0.985; cells with both fractions 60; mean fraction 0.0491 vs 0.0520 (difference +0.0029); r 0.998
+F     0   1   9
+A              
+0  1396   2  17
+1     0  71   0
+9     2   1  11
+
+A vs adjudicated, 2020: points 500; both 0/1 494; agreement 100.0%; kappa 1.000; cells with both fractions 20; mean fraction 0.0846 vs 0.0865 (difference +0.0019); r 1.000
+A vs adjudicated, 2021: points 500; both 0/1 491; agreement 99.6%; kappa 0.958; cells with both fractions 20; mean fraction 0.0502 vs 0.0564 (difference +0.0062); r 0.992
+A vs adjudicated, 2022: points 500; both 0/1 484; agreement 100.0%; kappa 1.000; cells with both fractions 20; mean fraction 0.0125 vs 0.0131 (difference +0.0006); r 0.999
+B vs adjudicated, all years: points 1500; both 0/1 1035; agreement 90.4%; kappa 0.514; cells with both fractions 45; mean fraction 0.1456 vs 0.0664 (difference -0.0792); r 0.765
+F    0   1   9
+B             
+0  873   8   1
+1   91  63  11
+9  434   3  16
+
+B vs adjudicated, 2020: points 500; both 0/1 371; agreement 88.1%; kappa 0.584; cells with both fractions 16; mean fraction 0.2061 vs 0.1025 (difference -0.1036); r 0.833
+B vs adjudicated, 2021: points 500; both 0/1 359; agreement 92.2%; kappa 0.522; cells with both fractions 17; mean fraction 0.1159 vs 0.0638 (difference -0.0521); r 0.762
+B vs adjudicated, 2022: points 500; both 0/1 305; agreement 91.1%; kappa 0.249; cells with both fractions 12; mean fraction 0.1070 vs 0.0219 (difference -0.0851); r 0.861
+A vs B (before adjudication), all years: points 1500; both 0/1 1036; agreement 89.9%; kappa 0.486; cells with both fractions 45; mean fraction 0.0635 vs 0.1456 (difference +0.0821); r 0.760
+B    0   1    9
+A              
+0  871  97  447
+1    8  60    3
+9    3   8    3
+
+A vs B (before adjudication), 2020: points 500; both 0/1 371; agreement 87.9%; kappa 0.577; cells with both fractions 16; mean fraction 0.1001 vs 0.2061 (difference +0.1060); r 0.832
+A vs B (before adjudication), 2021: points 500; both 0/1 357; agreement 91.6%; kappa 0.458; cells with both fractions 17; mean fraction 0.0591 vs 0.1159 (difference +0.0568); r 0.751
+A vs B (before adjudication), 2022: points 500; both 0/1 308; agreement 90.3%; kappa 0.228; cells with both fractions 12; mean fraction 0.0209 vs 0.1070 (difference +0.0861); r 0.839

@@ -52,8 +52,13 @@ de revisão).
 Colunas `year, precip_mm_fs, Tc_fs, VPD_kPa_fs, soil_moist_fs, ONI_fs` (julho a novembro), subconjunto de
 `raw/paper2_annual_drivers.csv`, produzido pelo NotebookB dos autores (Google Earth Engine, agregados mensais do
 ERA5-Land; ONI do NOAA CPC); a receita está transcrita em `gee/era5land_oni_fire_season.py`. A coluna de SPI do
-arquivo original não é usada (série menor que os 30 anos exigidos; Svoboda; Hayes; Wood, 2012). **Pendência:**
-data de acesso ao arquivo do ONI.
+arquivo original não é usada (série menor que os 30 anos exigidos; Svoboda; Hayes; Wood, 2012). O índice é o Oceanic
+Niño Index tradicional (coluna ANOM do arquivo `oni.ascii.txt` do NOAA CPC, lido em 15/8/2026), diferente do índice
+relativo (RONI) que a NOAA usa no monitoramento oficial do ENOS desde 1/2/2026 (NWS Public Information Statement
+26-05). A conferência com o RONI está em `python/analysis/a31_roni_check.py`. A entrada,
+`data/external/oni_roni_cpc_seasons_2012_2025.csv`, traz JAS, ASO e SON de 2012 a 2025 dos arquivos `oni.ascii.txt` e
+`RONI.ascii.txt`, calculados com o ERSST v6, modificados em 3/12/2026 e lidos em 23/12/2026 num navegador. As médias
+dos três trimestres do ONI desse arquivo são iguais a `ONI_fs`.
 
 ## 6. Frações de cobertura da terra — `data/external/mapbiomas_lulc2023_SC_municipal_fractions.csv` (PROVISÓRIO)
 
@@ -134,11 +139,41 @@ e para compará-las com os totais do FINN v2.5 de 2020 calculados a partir do §
   Correlações em `python/analysis/a23_est_v6_review.py` (bloco D), saída `results/tables/climate_mesoregion_correlations.csv`.
 * `gee/mapbiomas_lulc_annual_2012_2025.ipynb`, rodado no Colab em 07/12/2026. O asset `projects/mapbiomas-public/assets/brazil/lulc/v1`
   tem collection_id 10.0 e 10.1 (versão v1, 1985 a 2024) e 11.0 (versão v1, 1985 a 2025). Os 14 mapas de 2012 a 2025 da
-  Coleção 11.0 foram exportados com 4 vezes o pixel original (0,0010780°, cerca de 120 m, vizinho mais próximo). Em
-  07/12/2026 só `brazil_coverage_c11_2012_SC.tif` e `brazil_coverage_c11_2013_SC.tif` tinham sido baixados (5 204 × 3 274
-  pixels, EPSG:4326; não distribuídos), e `tools/extract_mapbiomas_sc.py` com FACTOR 1 os lê. Os `.npz` de 2012 a 2025 e
-  `python/analysis/a22_recurrence_yearpaired.py` esperam os outros 12 mapas.
+  Coleção 11.0 foram exportados com 4 vezes o pixel original (0,0010780°, cerca de 120 m, vizinho mais próximo). Os 14
+  GeoTIFFs (`brazil_coverage_c11_<ano>_SC.tif`, 5 204 × 3 274 pixels, EPSG:4326, uint8, grades idênticas) foram baixados
+  do Google Drive pelos autores em 09/12/2026 e copiados para `data/external/raw/mapbiomas_lulc_c11/` (não distribuídos:
+  `.gitignore`; SHA-256 de cada arquivo em `SHA256SUMS.txt`, cujo SHA-256 é
+  `9d096afbc90985d64eb1158985526b93ddd6bed4ed9de4e5dc018b3283e7bbb6`). `tools/extract_mapbiomas_sc.py` com FACTOR 1
+  gerou `data/external/mapbiomas_c11_lulc<ano>_SC_120m.npz` de 2012 a 2025 (3 246 × 5 204 células, 0,0010780°; os
+  16 primeiros dígitos hexadecimais do SHA-256 estão na versão em inglês), e `python/analysis/a22_recurrence_yearpaired.py`
+  rodou com eles em 09/12/2026 (`results/tables/recurrence_yearpaired_*`, `results/logs/a22_recurrence_yearpaired.txt`).
 * `data/external/mapbiomas_fogo_raf2025_values.csv`: 12 valores transcritos à mão do *RAF 2025: Relatório anual do fogo
   no Brasil* (MapBiomas Fogo, Coleção 5, 1985 a 2025; DOI 10.58053/MapBiomas/4HQABO; PDF `RAF2025_17.07.26_v2.pdf`),
   Tabela 4 (área queimada anual por bioma) e Tabela 15 (estados), com a tabela de cada valor. As proporções citadas no
   artigo saem de `a23_est_v6_review.py` (bloco E). SHA-256 `566690c4e1f2f75a028c649dfbc2553bdd81a2bf0cbee992813590fc9a0855da`.
+* `data/external/mapbiomas_fire_c4_SC_burned_by_lulc9_class_2012_2024.csv` e
+  `data/external/mapbiomas_fire_c4_SC_municipal_crop_burned_2012_2023.csv` (incluídos em 09/12/2026): saídas de
+  `gee/mapbiomas_fire_c4_mask_check.ipynb`, rodado pelos autores no Colab em 08/12/2026 (projeto `ee-jessicajcss`; cópia
+  executada em `gee/mapbiomas_fire_c4_mask_check_run_2026-12-08.ipynb`). A camada anual de área queimada do MapBiomas Fogo
+  Coleção 4 (`projects/mapbiomas-public/assets/brazil/fire/collection4/mapbiomas_fire_collection4_annual_burned_v1`, queimado =
+  valor > 0) foi cruzada a 30 m, na grade da camada de fogo, com a classe da Coleção 9 do MapBiomas do mesmo ano
+  (`projects/mapbiomas-public/assets/brazil/lulc/collection9/mapbiomas_collection90_integration_v1`; 2024 com o mapa de 2023),
+  no contorno do Estado (13 exportações anuais) e nos 295 municípios (totais de 2012 a 2023; uma exportação). As duas grades
+  diferem só na origem, por 1 313 e 4 269 pixels inteiros. As exportações brutas do Drive estão em
+  `data/external/raw/mapbiomas_fire_c4_mask_check/` (14 arquivos CSV; SHA-256 do municipal `8982086dd891df681abc31a6c4ce9a9e94992cd3c79601f1e582492006897964`), e as cópias limpas
+  mantêm as colunas usadas (SHA-256 `b7fff00ec90b2f15c50b1792542e475ec0a2e3d38cde6f818635b9da69a4b220` e `cf8f75dde0e86011d127d721c2713331163958b8e890632f0f89447c0d5ab914`). Uso em `python/analysis/a24_mapbiomas_fire_masks.py` (bloco B), para o
+  manuscrito da ES&T (SI, seção S3, Tabela S3d).
+
+## 14. CAMS GFAS v1.2 em Santa Catarina (10/12/2026)
+
+* `data/external/raw/gfas_v12_SC/`: `notebooks/gfas_check/GFAS_SC_2012_2025.ipynb`, rodado pelos autores no Colab e
+  concluído em 11/12/2026, 01:27 UTC (cópia executada `notebooks/gfas_check/GFAS_SC_2012_2025_run_2026-12-10.ipynb`).
+  Fonte: Copernicus Atmosphere Data Store, conjunto `cams-global-fire-emissions-gfas` (CC-BY 4.0; DOI 10.24381/a05253c7),
+  versão 1.2 (FRP do MODIS Terra e Aqua), médias diárias do dia UTC, de 01/01/2012 a 31/12/2025, variáveis `co2fire`,
+  `cofire`, `pm2p5fire` e `crfire` (taxa de combustão; parâmetros GRIB 210080, 210081, 210087 e 210100), kg m-2 s-1, netCDF.
+  O formulário do ADS não tem campo de área, então cada mês foi baixado para o globo todo (168 pedidos, nenhum com falha,
+  3,9 GB) e recortado nas 38 x 59 células da caixa de SC (`box/gfas_v12_SC_box_AAAAMM.nc`). As datas do netCDF (fim do
+  período da média) recuaram um dia, deslocamento medido num download de teste (`test_info.json`). São 5 114 dias, sem
+  falhas. SHA-256 de cada arquivo em `SHA256SUMS.txt` (cujo SHA-256 é
+  `23c0781561bf397402abc5b03b0c7811fad85ba34233fe7b8db9cd027c11a983`). Comparação com o FINN em
+  `python/analysis/a25_gfas_vs_finn.py` (`results/tables/gfas_vs_finn_*.csv`, `results/logs/a25_gfas_vs_finn.txt`).

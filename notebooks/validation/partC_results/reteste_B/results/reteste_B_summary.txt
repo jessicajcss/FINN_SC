@@ -1,0 +1,30 @@
+Second session of B: export and sealed key match the SHA-256 of the log; 60 items x 25 points; key rebuilt from the seed
+Answers 0/1/9 at the 1,500 check points: A 1415/71/14; B first session 882/165/453; B second session 1341/121/38; final 1379/90/31
+A (rows) by B second session (columns), 0/1/9/total: 1331 46 38 1415; 4 67 0 71; 6 8 0 14; 1341 121 38 1500
+   A vs B second session        points 1448  1/1  67  1/0   4  0/1  46  0/0 1331  overall 96.5%  kappa 0.71  specific +72.8% -98.2%
+   A vs B first session         points 1036  1/1  60  1/0   8  0/1  97  0/0  871  overall 89.9%  kappa 0.49  specific +53.3% -94.3%
+   B first vs second session    points 1022  1/1  86  1/0  74  0/1  22  0/0  840  overall 90.6%  kappa 0.59  specific +64.2% -94.6%
+   final vs B second session    points 1432  1/1  78  1/0  12  0/1  31  0/0 1311  overall 97.0%  kappa 0.77  specific +78.4% -98.4%
+   burned points in the main group / outside it: A 71/0; B first 139/26; B second 112/9; final 89/1
+   B first session: cells all 0 7, all 9 1, with fewer than 13 points 0/1 15
+   B second session: cells all 0 31, all 9 0, with fewer than 13 points 0/1 0
+   of the 453 answers 9 of the first session, 427 became 0 in the second; of its 165 answers 1, 74 became 0
+Set 3, main group 2020-2022 (FINN area 6905.6 km2), two-phase total with the labels of B in the second phase
+   first session : check cells 23  T  8079.1 ( 4345.3- 13186.6) km2  FINN/T 0.85 (0.52-1.59)  [= delivered 17 Dec]
+   second session: check cells 33  T  4054.3 ( 3045.9-  5249.2) km2  FINN/T 1.70 (1.32-2.27)
+      2020: T  1868.4 (1074.6- 2811.8)  FINN/T 1.48 (0.98-2.57)
+      2021: T  1254.0 ( 800.3- 1752.0)  FINN/T 2.05 (1.46-3.21)
+      2022: T   931.8 ( 514.0- 1369.7)  FINN/T 1.69 (1.15-3.06)
+   FINN/T across the label sets: final labels (primary) 1.76; 1. A alone 2.29; 2. A, check cells replaced by the final labels 2.14; 3. labels of B (second session) 1.70; 4. answers 9 counted as 0 1.82; 4. answers 9 counted as 1 1.41
+   range across the label sets: 1.41-2.29
+   one check cell left out: T 3896.7-4128.2 km2, FINN/T 1.67-1.77; largest contribution 170.0 km2 (2020 k 1, S4a, weight 4249.1)
+   final labels, 60 check cells (primary)                       T  3927.8 km2  FINN/T 1.76
+   labels of B, second session                                  T  4054.3 km2  FINN/T 1.70
+   final labels, points labeled 0 or 1 by both A and B          T  3867.7 km2  FINN/T 1.79
+   labels of B, points labeled 0 or 1 by both A and B           T  3984.7 km2  FINN/T 1.73
+   final labels, points that B could not judge left unlabeled   T  4048.6 km2  FINN/T 1.71
+Three steps at the 1,500 check points (step 1, A; step 2, B blind; step 3, third reader and B with the guide)
+   step 2: A and B differed at 566 points: 105 between 0 and 1 (B alone burned 97, A alone burned 8) and 461 with one answer 9 (B at 450, A at 11)
+   step 3 at the 105 points: third reader judged 98 (= A 80, = B of step 2 18; 9 at 7); B judged 100 (= A 75, = her answer of step 2 25; 9 at 5); both judged 93 and agreed at 76
+   B of step 3 = final label: 496 of the 566 points that differed in step 2 (76 of 105 between 0 and 1; 420 of 461 with one answer 9: 418 of 450 where B answered 9, 2 of 11 where A did); = A at 504 of the 566; changed from step 2 at 521
+   B of step 3 differs from the final label at 110 of 1,500 points: 43 between 0 and 1 (17 read by the third reader, 26 not, in 12 cells) and 67 with a 9

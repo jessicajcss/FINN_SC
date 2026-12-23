@@ -1,0 +1,14 @@
+GFAS box files: 3 (gfas_v12_SC_box_202007.nc to gfas_v12_SC_box_202408.nc)
+box 38 x 59 cells; 753 interior; area inside SC from the fractions 95,891 km2
+GFAS days with data: 93; by year: {2020: 62, 2024: 31}
+NRT days without a file (excluded in 2024-2025): 42
+CO2 per kg of dry matter: GFAS 1.586-1.592, FINN 1.586-1.592; GFAS combustion rate read as dry matter: True
+Empty DataFrame
+Columns: []
+Index: []
+
+annual ratios FINN/GFAS, State, CO2 (MV; MODIS):
+      days  ratio_FINN_MV_over_GFAS_State_CO2  ratio_FINN_MODIS_over_GFAS_State_CO2  ratio_FINN_MV_over_GFAS_interior_CO2  ratio_FINN_MV_over_GFAS_State_DM  ratio_FINN_MODIS_over_GFAS_State_DM
+year                                                                                                                                                                                            
+2020    62                              2.061                                 1.428                                   2.0                             2.060                                 1.43
+2024    27                              2.055                                   NaN                                   2.0                             2.056                                  NaN

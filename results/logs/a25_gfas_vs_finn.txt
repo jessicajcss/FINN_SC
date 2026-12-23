@@ -1,0 +1,40 @@
+GFAS box files: 168 (gfas_v12_SC_box_201201.nc to gfas_v12_SC_box_202512.nc)
+box 38 x 59 cells; 753 interior; area inside SC from the fractions 95,891 km2
+GFAS days with data: 5114; by year: {2012: 366, 2013: 365, 2014: 365, 2015: 365, 2016: 366, 2017: 365, 2018: 365, 2019: 365, 2020: 366, 2021: 365, 2022: 365, 2023: 365, 2024: 366, 2025: 365}
+NRT days without a file (excluded in 2024-2025): 42
+CO2 per kg of dry matter: GFAS 1.626-1.626, FINN 1.573-1.594; GFAS combustion rate read as dry matter: True
+species  finn    scope     years  n_years  ratio_median  ratio_min  ratio_max  spearman_annual  spearman_annual_p  spearman_monthly  spearman_monthly_p  pearson_log_monthly  daily_days_with_fire  spearman_daily
+    CO2    MV    State 2012-2025       14         3.063      2.364      3.491            0.930                0.0             0.929                 0.0                0.683                  3832           0.660
+    CO2    MV interior 2012-2025       14         3.141      2.405      3.754            0.930                0.0             0.929                 0.0                0.686                  3706           0.654
+    CO2 MODIS    State 2012-2023       12         2.127      1.693      2.330            0.986                0.0             0.928                 0.0                0.703                  2537           0.645
+    CO2 MODIS interior 2012-2023       12         2.138      1.729      2.490            0.986                0.0             0.927                 0.0                0.706                  2365           0.635
+     CO    MV    State 2012-2025       14         3.052      2.323      3.534            0.938                0.0             0.931                 0.0                0.737                  3832           0.653
+     CO    MV interior 2012-2025       14         3.151      2.365      3.804            0.947                0.0             0.930                 0.0                0.737                  3706           0.646
+     CO MODIS    State 2012-2023       12         2.099      1.674      2.414            0.958                0.0             0.926                 0.0                0.743                  2537           0.634
+     CO MODIS interior 2012-2023       12         2.123      1.710      2.567            0.972                0.0             0.924                 0.0                0.744                  2365           0.624
+   PM25    MV    State 2012-2025       14         4.052      3.081      4.702            0.938                0.0             0.931                 0.0                0.783                  3832           0.652
+   PM25    MV interior 2012-2025       14         4.182      3.138      5.062            0.947                0.0             0.930                 0.0                0.783                  3706           0.645
+   PM25 MODIS    State 2012-2023       12         2.788      2.202      3.225            0.958                0.0             0.925                 0.0                0.785                  2537           0.633
+   PM25 MODIS interior 2012-2023       12         2.816      2.271      3.424            0.972                0.0             0.924                 0.0                0.786                  2365           0.622
+     DM    MV    State 2012-2025       14         3.155      2.423      3.594            0.930                0.0             0.930                 0.0                0.692                  3832           0.659
+     DM    MV interior 2012-2025       14         3.236      2.465      3.866            0.930                0.0             0.928                 0.0                0.694                  3706           0.653
+     DM MODIS    State 2012-2023       12         2.179      1.736      2.406            0.986                0.0             0.926                 0.0                0.709                  2537           0.644
+     DM MODIS interior 2012-2023       12         2.198      1.773      2.571            0.986                0.0             0.926                 0.0                0.712                  2365           0.634
+
+annual ratios FINN/GFAS, State, CO2 (MV; MODIS):
+      days  ratio_FINN_MV_over_GFAS_State_CO2  ratio_FINN_MODIS_over_GFAS_State_CO2  ratio_FINN_MV_over_GFAS_interior_CO2  ratio_FINN_MV_over_GFAS_State_DM  ratio_FINN_MODIS_over_GFAS_State_DM
+year                                                                                                                                                                                            
+2012   366                              2.542                                 1.715                                 2.755                             2.602                                1.758
+2013   365                              3.152                                 2.137                                 3.253                             3.240                                2.201
+2014   365                              3.438                                 2.201                                 3.597                             3.534                                2.268
+2015   365                              3.278                                 2.128                                 3.285                             3.359                                2.185
+2016   366                              3.111                                 2.126                                 3.265                             3.173                                2.173
+2017   365                              3.067                                 2.127                                 3.112                             3.159                                2.195
+2018   365                              3.491                                 2.282                                 3.754                             3.594                                2.355
+2019   365                              2.658                                 1.774                                 2.746                             2.719                                1.818
+2020   366                              2.800                                 1.927                                 2.783                             2.894                                1.995
+2021   365                              2.364                                 1.693                                 2.405                             2.423                                1.736
+2022   365                              2.823                                 1.955                                 2.855                             2.911                                2.016
+2023   365                              3.335                                 2.330                                 3.421                             3.439                                2.406
+2024   326                              3.058                                   NaN                                 3.170                             3.151                                  NaN
+2025   363                              2.385                                   NaN                                 2.553                             2.463                                  NaN

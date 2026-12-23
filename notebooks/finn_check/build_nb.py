@@ -35,8 +35,7 @@ Santa Catarina for 2024 and 2025, and compares them with the values archived in 
 8. **NRT against final detections** for January–April 2024: NCAR's README (`finn_emis_txt/1README.txt`, entry of
    2025-03-22) says that FINNv2.5 emissions from final archived fire detections for January–April 2024 are in
    `2024_FINNv2final/eachfire_txt/`. The notebook processes them the same way and compares the months.
-9. **Optional**: any other FINN text files you download by hand (for example the 2024–2025 files computed from final
-   detections with FINNv2.9.1 and announced on the FINN wiki for NCAR GDEX, dataset d312009), placed in a Drive folder.
+9. **Optional**: any other FINN text files you download by hand, placed in a Drive folder.
 
 **Inputs from the FINN_SC repository** (put them in `MyDrive/FINN_check/inputs/`, or let the notebook clone the repository
 if it is public):
@@ -76,7 +75,7 @@ DRIVE_DIR = "/content/drive/MyDrive/FINN_check"
 INPUT_DIR = DRIVE_DIR + "/inputs"
 FINN_SC_GIT = "https://github.com/jessicajcss/FINN_SC.git"   # tried only if an input is missing from INPUT_DIR
 # Other FINN text files to compare, downloaded by hand: {"label": "folder with .txt or .txt.gz files"}
-EXTRA_DIRS = {}   # e.g. {"FINNv2.9.1 final (GDEX d312009)": DRIVE_DIR + "/gdex_2024_2025"}
+EXTRA_DIRS = {}   # e.g. {"other FINN files": DRIVE_DIR + "/extra_files"}
 
 COMPARE_DUPLICATE_COPIES = True    # download every copy of a day found in two folders and compare them
 KEEP_RAW = False

@@ -1,0 +1,493 @@
+point_id,k,ai,conf,pre,in_check_100,note,jess,_merge,src
+F000,17,1,h,0,0,large dark scar covers ring 08-11 absent 08-01,1,both,F
+F001,51,0,h,0,1,ring at field/road edge unchanged; dark-red field NE 08-13 and hotspot E 09-12 not at ring,0,both,F
+F002,484,1,l,0,1,red-brown burn reaches ring 08-31 (active fire nearby 08-18) absent 08-13,1,both,F
+F003,7,0,h,0,1,green field/forest unchanged,9,both,F
+F004,432,0,l,0,0,dark-red cross-shaped patch appears NE 08-03; ring centre on tan field,1,both,F
+F005,210,0,h,0,0,green unchanged; dark-red patches SE 08-01,9,both,F
+F006,289,0,l,0,0,ring on brownish crop patch; seasonal change only,1,both,F
+F007,340,0,l,0,0,ring on road/hedge; small red patch appears S 07-24 not at ring,1,both,F
+F008,482,0,l,0,0,ring on green; small brown patch appears just SW 12-26 then field greys 01-25,1,both,F
+F009,365,9,l,0,0,grey-mauve patch covers ring 10-10 absent 09-30 (field-like,1,both,F
+F010,133,0,h,0,0,agricultural mosaic unchanged at ring,1,both,F
+F011,341,0,l,0,1,ring on tan field; harvest/tillage seasonal change only,0,both,F
+F012,391,0,h,0,0,green; red stripes N 02-09,0,both,F
+F013,64,0,h,0,0,stream/forest edge unchanged,9,both,F
+F014,120,0,h,0,0,forest/field edge unchanged; dark-red patch SE 08-11,0,both,F
+F015,377,0,h,0,0,green unchanged; red streak E,0,both,F
+F016,394,0,h,0,1,green field unchanged,0,both,F
+F017,336,0,h,0,1,ring on green field edge unchanged,0,both,F
+F018,313,0,h,0,1,green field at ring; brown fields S tilled,0,both,F
+F019,285,0,h,0,0,bright green field unchanged; dark scar NE 10-02,0,both,F
+F020,372,0,h,0,0,green unchanged; red fields around,0,both,F
+F021,375,9,l,0,0,stripes of crop field darken 05-24/29 reaching ring (residue burn or tillage); field-confined,1,both,F
+F022,126,0,h,0,0,forest/green unchanged; hotspot SE 08-10,0,both,F
+F023,70,0,h,0,1,green mosaic unchanged,1,both,F
+F024,332,0,l,0,1,ring at forest/field edge; field S harvested to pale (no dark scar),9,both,F
+F025,480,9,l,0,0,green crop at ring turns grey-olive 10-12 then pale 11-06 (harvest-like but greyish),1,both,F
+F026,131,9,l,0,0,crop field at ring turns chocolate-brown 04-04 then pale pink; tillage or residue burn,1,both,F
+F027,466,0,l,0,1,ring on green/tan edge; red-brown field S 11-08 not at ring,1,both,F
+F028,177,0,h,0,0,riverside green unchanged; red field NW 03-20,0,both,F
+F029,65,9,l,0,0,small field at ring turns dark red-brown 02-29 (absent 02-19); field-confined strip,1,both,F
+F030,337,0,l,0,0,brown patch appears SW 09-19 adjacent; ring centre green,0,both,F
+F031,303,0,h,0,0,green unchanged,1,both,F
+F032,92,0,l,0,1,mosaic at ring unchanged; hotspot far N 09-06,0,both,F
+F033,91,0,h,0,0,forest edge/tan field unchanged,0,both,F
+F034,384,9,l,0,0,small dark spot at ring 11-15 then fades; tiny and ambiguous,9,both,F
+F035,380,0,l,0,1,ring on pale tan field; harvest/tillage; small red patch W,9,both,F
+F036,36,0,l,0,0,ring at junction of tilled/cropped fields; seasonal field changes; no scar at ring,9,both,F
+F037,52,0,l,0,0,grey-tan grassland unchanged at ring,9,both,F
+F038,273,0,l,0,0,ring next to tree clumps; fields around darken from 05-14 (fire S 05-19); ring centre unchanged,1,both,F
+F039,159,9,l,0,0,rectangular crop field at ring turns chocolate-brown 04-24 (absent 04-09),1,both,F
+F040,205,0,h,0,0,green unchanged,0,both,F
+F041,364,1,l,0,0,tan harvested area incl ring turns maroon 11-28/12-03 after active fire nearby 11-13; irregular,1,both,F
+F042,429,0,h,0,1,forest unchanged,9,both,F
+F043,222,0,h,0,1,green unchanged; dark field E 04-14,0,both,F
+F044,351,1,l,0,0,red-brown burn reaches ring 12-25 with active fire just S (absent 12-20),1,both,F
+F045,324,0,h,0,0,green; red-brown field E present from first frame,0,both,F
+F046,292,0,h,0,0,green unchanged,0,both,F
+F047,44,0,h,0,1,riparian/stream junction unchanged; small orange hotspot far SW 08-20,9,both,F
+F048,457,9,l,0,0,tiny dark-red spot appears just SE of ring 08-20 on riparian edge,1,both,F
+F049,348,0,l,0,0,red triangle field appears 11-28 just E of ring; ring centre on tan,1,both,F
+F050,245,0,l,0,0,green field; later frames cloudy then field tilled; no dark scar,1,both,F
+F051,201,0,l,0,0,dark patches appear NW/NE 08-15/20 adjacent; ring centre dark green,1,both,F
+F052,473,0,h,0,0,green unchanged; grey fields S,0,both,F
+F053,229,0,h,0,1,green; red strip appears W 11-05,0,both,F
+F054,343,9,l,0,0,fewer than two clear images,9,both,F
+F055,246,0,h,0,0,green agricultural mosaic unchanged,0,both,F
+F056,302,1,l,0,1,red-brown burn covers ring 09-09 absent 08-30,1,both,F
+F057,61,0,l,0,0,brownish patch beside ring from first frame; hotspots NW 08-20/30 not at ring,1,both,F
+F058,48,0,l,0,0,dark-red field appears W 04-19 adjacent; ring on pale bare patch,0,both,F
+F059,87,0,h,0,0,green unchanged,0,both,F
+F060,122,0,l,0,0,small red-brown patch adjacent E 09-04; ring centre green,1,both,F
+F061,361,0,h,0,0,green unchanged,0,both,F
+F062,424,0,h,0,0,green unchanged,0,both,F
+F063,454,0,l,0,1,ring on field that greens (crop); no scar,9,both,F
+F064,422,0,l,1,1,ring on green strip between red-brown fields present from first frame,0,both,F
+F065,440,0,h,0,0,green; red-brown fields S 01-12 (fire 01-07 SE),0,both,F
+F066,381,0,h,0,1,forest unchanged,9,both,F
+F067,478,0,h,0,0,green unchanged,9,both,F
+F068,400,0,h,0,1,two frames; green,0,both,F
+F069,109,0,h,0,0,ring on green field; red-brown patch NW 09-04,0,both,F
+F070,10,0,h,0,0,forest unchanged; red patch appears SE outside ring,0,both,F
+F071,81,0,h,0,1,red-brown patch appears NW 09-04 adjacent; ring stays green,1,both,F
+F072,256,0,h,0,0,green unchanged,0,both,F
+F073,241,0,h,0,0,ring on road edge/green; dark patches SE 08-30 not at ring,0,both,F
+F074,114,0,l,0,0,red-brown patch W from first frame grows 03-18 to ring edge; ring centre green,1,both,F
+F075,192,0,h,0,0,riparian forest strip unchanged,0,both,F
+F076,175,0,h,0,0,green unchanged,0,both,F
+F077,282,0,h,0,1,forest unchanged,0,both,F
+F078,117,0,h,0,0,peri-urban; persistent hot pixel NW in several frames (industrial-like heat source); no scar at ring,0,both,F
+F079,207,0,l,0,1,grey-brown patch appears 11-18 just E of ring (clearing-like,1,both,F
+F080,13,9,l,0,0,small dark-brown patch appears 09-16 over upper half of ring; centre on boundary,1,both,F
+F081,6,0,h,0,0,new dark-red patch appears by 03-08 adjacent east of ring; ring stays on vegetation,0,both,F
+F082,160,0,l,0,1,ring on green next to pre-existing tan bare patch N; no scar,0,both,F
+F083,459,0,l,0,0,brown patch appears NE 07-23 adjacent; ring centre green,1,both,F
+F084,4,0,l,0,1,ring at field edge; green field turns tan (harvest-like) no dark scar; clouds 06-01/06,1,both,F
+F085,123,0,h,0,1,field edge near buildings unchanged,0,both,F
+F086,385,0,h,0,0,ring on riparian green; fields change seasonally,9,both,F
+F087,18,0,h,0,0,forest edge unchanged; dark blue-green flooded fields south,9,both,F
+F088,206,0,l,0,0,ring at forest/field edge; fields change (harvest) around,1,both,F
+F089,401,0,h,0,0,industrial/urban area unchanged (hot pixels on rooftops),9,both,F
+F090,113,0,h,0,0,dark-red patch appears N 01-27; ring stays green,1,both,F
+F091,194,0,h,0,0,green clearing unchanged; red streak NE,0,both,F
+F092,173,0,l,0,0,red-brown burned area appears W 09-04 adjacent; ring stays green,9,both,F
+F093,330,0,h,0,0,forest edge unchanged,0,both,F
+F094,12,1,h,0,0,dark patch covers ring 11-05 absent 10-11 then fades,1,both,F
+F095,481,0,l,0,0,ring at field/hedge junction; field harvested to pale; no dark scar,0,both,F
+F096,138,0,l,0,1,ring at field corner; field dark-brown then pale (harvest/tillage) from first frame,0,both,F
+F097,298,0,l,0,0,three frames (last cloudy); green field edge unchanged,9,both,F
+F098,224,0,l,0,0,ring on grey strip; dark-brown patch appears NE 07-06 not at ring,1,both,F
+F099,397,9,l,0,0,green field at ring turns grey-brown 04-27 then brown (harvest/tillage or burn); field-confined,1,both,F
+F100,21,0,h,0,0,ring on green; red-brown stripes appear west (not at ring),0,both,F
+F101,490,0,h,0,0,green unchanged; red spot S,0,both,F
+F102,67,0,h,0,1,forest unchanged,0,both,F
+F103,153,0,h,0,0,forest unchanged,0,both,F
+F104,359,0,l,0,0,dark patches near ring from first frame,1,both,F
+F105,474,0,h,0,0,forest edge unchanged,0,both,F
+F106,374,0,h,0,0,green; red triangle W 10-10,0,both,F
+F107,328,1,l,0,0,red-brown burn at ring 09-17 absent 08-13 (08-28 cloudy; 09-17 hazy),1,both,F
+F108,271,0,l,0,0,small dark spots appear S 08-13; ring on grass unchanged,0,both,F
+F109,382,0,l,0,0,brownish strips appear near ring 09-10 (hazy); ring centre unchanged,1,both,F
+F110,26,1,l,0,0,brown patch with sharp edges covers ring 09-10 absent 08-21; no dark stage seen,1,both,F
+F111,464,0,h,0,0,three frames; green,0,both,F
+F112,310,0,h,0,0,forest unchanged,0,both,F
+F113,253,0,l,0,1,ring on grey-tan patch; small red patch appears N 12-24; ring unchanged,0,both,F
+F114,93,0,h,0,0,forest/stream unchanged,0,both,F
+F115,249,0,h,0,0,green unchanged,0,both,F
+F116,339,0,h,0,1,forest edge unchanged; red patches W,0,both,F
+F117,189,0,l,0,0,tan/brown harvested plantation at ring from first clear frame,9,both,F
+F118,426,1,l,0,1,grassland incl ring turns grey-brown 09-15 with sharp edges (absent 08-26; red patches E 08-13),1,both,F
+F119,147,0,h,0,0,forest unchanged,0,both,F
+F120,62,0,h,0,0,ring on tree crowns unchanged; fire and scars W 08-27,9,both,F
+F121,74,0,h,0,1,forest unchanged; red patch SE 08-22,0,both,F
+F122,211,0,h,0,0,green field unchanged,9,both,F
+F123,80,0,h,0,0,green unchanged,0,both,F
+F124,193,0,l,0,1,small red-brown strip appears SE 11-23 adjacent; ring centre green,1,both,F
+F125,414,1,l,0,0,red-brown patch covers ring 09-11 absent 08-27,1,both,F
+F126,425,9,l,0,0,small dark-red spot appears just S of ring 07-23 and touches ring; tiny,1,both,F
+F127,216,0,l,0,1,dark-red patches appear 10-26 just S of ring; ring centre stays light,1,both,F
+F128,275,0,h,0,0,forest edge unchanged,0,both,F
+F129,38,0,h,0,0,field edges unchanged at ring,9,both,F
+F130,434,0,h,0,0,forest unchanged; dark scar W 08-27,0,both,F
+F131,19,9,l,0,0,dark grey sharp patch appears at ring 09-26 (absent 09-11); grey not brown and ponds nearby: flooding or burn unclear,1,both,F
+F132,433,0,h,0,0,green mosaic unchanged,0,both,F
+F133,472,0,l,0,0,ring on green; brown cleared patch SE adjacent present from first frame,0,both,F
+F134,333,0,l,0,0,small dark-red patch appears N 09-24; ring centre green,1,both,F
+F135,139,0,l,0,1,pale pink bare patch appears at ring 10-21 (bright soil,0,both,F
+F136,428,0,l,1,0,ring at S tip of red-brown patch present from first frame,1,both,F
+F137,66,0,h,0,1,forest edge by road unchanged,0,both,F
+F138,105,0,l,0,0,red-brown patch NW 08-22 adjacent; ring centre on green/grey,1,both,F
+F139,307,0,l,0,0,red streak appears 08-22 just E of ring; ring centre on green,0,both,F
+F140,99,0,h,0,0,forest; transient dark spot 09-09 only (shadow),0,both,F
+F141,106,0,h,0,0,green unchanged; small red spots E,0,both,F
+F142,182,0,l,0,0,red-brown striped harvested plantation at ring from first clear frame (07-08 cloudy),0,both,F
+F143,39,0,h,0,0,green field unchanged,0,both,F
+F144,144,0,l,0,0,ring at corner of brownish field; persistent small bright-red spot SW adjacent from 11-25,1,both,F
+F145,28,0,l,0,0,ring on green; grey-brown fields and red streak appear around but not at ring,1,both,F
+F146,235,0,l,0,0,two frames (first cloudy); green,0,both,F
+F147,291,0,h,0,0,green unchanged,0,both,F
+F148,149,0,h,0,0,green; red patch N 09-11,0,both,F
+F149,25,0,l,1,0,tan field with dark grey blotches at ring in first frame 04-04 then crop greens,0,both,F
+F150,55,0,l,0,0,only two frames; green unchanged,1,both,F
+F151,59,9,l,0,0,grey (not brown) patch appears E 09-04 and reaches ring 09-09; clearing or burn unclear,1,both,F
+F152,488,0,h,0,1,green unchanged; red patch NE,0,both,F
+F153,156,0,h,0,1,green; red patches E 12-20,0,both,F
+F154,204,0,l,0,0,three frames (last cloudy); forest unchanged,0,both,F
+F155,42,0,h,0,1,ring on green strip between tilled fields; unchanged,0,both,F
+F156,221,0,l,0,0,thin dark strip appears 09-01 just S of ring; ring centre green,1,both,F
+F157,2,0,h,0,0,dense forest unchanged,0,both,F
+F158,252,0,h,0,1,green unchanged,0,both,F
+F159,49,0,h,0,1,green unchanged; red patch far NE,0,both,F
+F160,371,0,h,0,0,forest/green unchanged,0,both,F
+F161,178,0,l,0,0,ring on forest edge; field E browns and active fire just SE 08-15; ring stays green,9,both,F
+F162,23,0,h,0,0,ring at road/field edge unchanged; later frames cloudy,9,both,F
+F163,442,0,h,0,0,green patch unchanged,0,both,F
+F164,75,0,h,0,0,ring at field edge; tan strip greens (crop),0,both,F
+F165,243,0,h,0,0,green unchanged; red patch NW 11-28,0,both,F
+F166,238,0,h,0,1,forest unchanged; red patch S,0,both,F
+F167,315,0,l,0,0,three frames; green,0,both,F
+F168,416,0,h,0,0,green crop unchanged; brown fields N,0,both,F
+F169,191,0,h,0,0,forest unchanged; tilled fields W,0,both,F
+F170,188,0,h,0,1,three frames; forest/green unchanged,0,both,F
+F171,54,0,h,0,0,green unchanged,0,both,F
+F172,409,0,h,0,0,green/industrial unchanged,0,both,F
+F173,11,0,h,0,0,dark-red patch appears 08-22/27 adjacent SE of ring; ring stays green,9,both,F
+F174,212,0,l,0,0,ring at green/bare-patch edge; unchanged,9,both,F
+F175,215,0,h,0,0,ring at forest edge unchanged; field W tilled,0,both,F
+F176,20,9,l,0,1,field at ring turns dark brown 07-28 then orange; confined to field (residue burn or tillage),1,both,F
+F177,353,0,h,0,1,green unchanged,0,both,F
+F178,27,0,h,0,0,ring at forest/field edge unchanged; later cloudy,9,both,F
+F179,468,0,l,0,0,ring on green tree strip inside striped harvested field,0,both,F
+F180,72,1,l,0,0,black patch beside ring 09-14 then field incl ring red-brown 09-24; ring brownish before,1,both,F
+F181,248,0,h,0,0,green unchanged,0,both,F
+F182,334,0,h,0,0,forest/green unchanged,0,both,F
+F183,233,0,l,0,0,dark scars appear 08-05 W and NE of ring; ring centre on green tree clump,1,both,F
+F184,441,9,l,0,0,ring at stream junction among red-brown fields that appear 03-08/28 with active fires; ring on line,1,both,F
+F185,43,0,l,1,1,small dark-grey patch at ring from first frame then greens; active fire visible far NE 02-08,9,both,F
+F186,404,0,h,0,0,green unchanged,0,both,F
+F187,427,0,l,0,0,active fire 05-24 and dark-red scar W of ring 06-01; ring centre on grey-brown grass edge,1,both,F
+F188,254,0,l,0,0,ring at green/brown edge unchanged,0,both,F
+F189,244,0,l,0,0,ring at tip of brown strip present from first frame; no new scar,0,both,F
+F190,96,0,l,0,0,ring on brownish cleared patch from first frame; no dark change,0,both,F
+F191,476,0,h,0,0,green unchanged; red patches W 12-30,0,both,F
+F192,46,0,h,0,0,ring unchanged; dark-red patches appear E 09-16/21,0,both,F
+F193,203,0,h,0,0,green unchanged; cleared area N,0,both,F
+F194,274,0,h,0,1,forest unchanged; red patch E 06-08,0,both,F
+F195,15,0,h,0,0,forest unchanged at ring,9,both,F
+F196,172,0,h,0,0,green; red patch S 02-08,0,both,F
+F197,183,0,h,0,0,field edge unchanged,0,both,F
+F198,231,0,h,0,0,green field unchanged,0,both,F
+F199,439,0,h,0,1,grass at ring unchanged,0,both,F
+F200,184,1,l,0,0,area at ring red-brown 09-22 (absent 08-13); active fire pixels beside ring 09-27,1,both,F
+F201,350,0,l,0,0,grassland at ring browns gradually without edges (senescence); dark spot SE 08-13,0,both,F
+F202,40,1,h,0,0,dark scar covers ring 08-28 absent 08-08,1,both,F
+F203,32,0,h,0,0,mosaic unchanged at ring,1,both,F
+F204,118,1,l,0,0,grass at ring turns brown with sharp edges by 09-22 absent 08-13,1,both,F
+F205,383,0,l,0,1,ring on road/forest edge; field N brown then pale; no scar at ring,1,both,F
+F206,305,0,h,0,0,forest edge unchanged; brown field SE 09-22,0,both,F
+F207,88,0,h,0,0,dark patch appears E 10-12 adjacent; ring on green,9,both,F
+F208,267,9,l,0,0,ring at stream/forest edge; many frames cloudy; fields brown 09-02 then green,0,both,F
+F209,410,0,h,0,0,grass at ring unchanged,9,both,F
+F210,234,1,h,0,0,dark scar covers ring 08-08 absent 07-09,1,both,F
+F211,103,0,l,0,0,grassland browns gradually without edges by 09-22 (senescence-like),1,both,F
+F212,367,1,l,0,0,red-brown burn reaches ring 08-28 absent 08-08,1,both,F
+F213,346,0,l,0,0,dark scar 08-03 bends around ring; ring centre on unburned green,9,both,F
+F214,354,1,l,0,0,dark scar apex covers ring 08-28 absent 08-03,1,both,F
+F215,487,0,h,0,0,green field unchanged; dark patch E 08-16 not at ring,9,both,F
+F216,406,0,l,0,0,grassland browns patchily without sharp edges 09-22 (senescence-like); dark scars N/W 08-13 not at ring,9,both,F
+F217,219,0,l,0,0,ring on road/grass junction unchanged; brown fields around,0,both,F
+F218,308,0,h,0,0,green unchanged,0,both,F
+F219,463,0,l,0,0,ring on green edge beside red-brown field present from first frame,1,both,F
+F220,179,9,l,0,1,small brown patch at ring 08-02 (absent 07-03) at edge of brown field; field-like,1,both,F
+F221,357,0,l,0,0,ring on tree clump; small dark-red patch appears just SW 08-22,0,both,F
+F222,45,9,l,0,0,red-brown patches appear 08-22 around ring; boundary runs through ring,1,both,F
+F223,444,0,l,0,0,ring on tree line between dark scars N and S (08-07),1,both,F
+F224,247,0,l,0,0,ring on unburned tan grass beside large red-brown scar present from first frame,0,both,F
+F225,16,0,h,0,0,ring on forest edge stays green; brown patches appear S and SW,9,both,F
+F226,195,0,h,0,0,ring inside forest patch; burns around 08-07 not at ring,0,both,F
+F227,362,1,l,0,0,ring area turns brown 08-22 absent 08-07; red-brown patches around,1,both,F
+F228,220,0,l,0,0,dark-brown patch appears 08-22 just NW of ring; ring centre stays tan,1,both,F
+F229,208,0,l,0,0,dark patches appear NW and NE 08-22; ring on green strip,1,both,F
+F230,95,1,h,0,0,active fire front at ring 08-05 and dark scar covers ring 08-10; absent 07-21,1,both,F
+F231,284,1,l,0,0,patchy dark-brown burn 08-27 around and over ring then brown; absent 08-22,1,both,F
+F232,447,1,l,0,0,brown patch covers ring 08-17 absent 08-07 (sharp edges,1,both,F
+F233,83,0,h,0,1,forest edge unchanged; small dark-red patch SW 09-11 and scar SE 08-27,0,both,F
+F234,128,0,h,0,1,bright green patch unchanged,0,both,F
+F235,199,1,l,0,0,brown patch covers ring 08-22 absent 08-07,1,both,F
+F236,297,1,h,0,0,dark scar covers ring 08-07 absent 08-02,1,both,F
+F237,257,0,l,1,0,ring on green gap within dark-burned landscape present from first frame,1,both,F
+F238,443,0,h,0,0,green field unchanged,0,both,F
+F239,22,0,l,0,0,ring stays green; dark patches appear NW 08-07 and adjacent SE 08-27,9,both,F
+F240,150,1,l,0,0,dark patch over ring 08-10 then red arcs around ring; absent 07-31,1,both,F
+F241,342,1,l,0,0,red-brown patch covers ring 08-17 absent 07-23 (07-28 cloudy at ring),1,both,F
+F242,71,1,h,0,0,dark-brown patch covers ring 08-22 absent 08-17 (hotspot N 08-17),1,both,F
+F243,180,0,h,0,0,grassland at ring unchanged; dark patches NW 08-22,9,both,F
+F244,376,0,h,0,0,green unchanged,0,both,F
+F245,437,0,l,0,1,dark patch appears W 07-31 adjacent; ring centre on light grass,1,both,F
+F246,475,0,h,0,0,grassland at ring unchanged; dark scar S 08-22,0,both,F
+F247,458,1,h,0,0,dark scar covers whole area incl ring 08-22 absent 08-17,1,both,F
+F248,258,0,h,0,0,grassland at ring unchanged; dark scar W 08-22,0,both,F
+F249,197,1,l,0,0,dark red-brown strip reaches ring 08-22 (ring grey 08-17),1,both,F
+F250,240,9,l,0,0,dark scar 07-23 reaches ring from NE and W; ring centre on its S edge,1,both,F
+F251,58,0,h,0,0,grassland at ring unchanged; dark patches appear W and NE 08-22,0,both,F
+F252,321,0,l,0,0,ring inside green forest island; burns around 08-22 (active fire S),1,both,F
+F253,171,0,l,0,1,dark red-brown patch appears 08-22 touching ring from S; ring centre green,1,both,F
+F254,451,0,l,0,0,grassland browns patchily 08-17 around ring without sharp edge; ring centre unclear (left 0),1,both,F
+F255,405,1,h,0,0,dark scar arm covers ring 08-22 absent 08-17,1,both,F
+F256,445,0,h,0,1,green field edge unchanged,0,both,F
+F257,352,0,l,0,0,dark patches appear N 08-22 near ring; ring centre stays light (edge zone),0,both,F
+F258,37,1,l,0,0,red-brown patch with darker core covers ring 10-21/26 absent 09-11,1,both,F
+F259,89,1,l,0,0,red-brown patch covers ring 08-17 absent 08-02,1,both,F
+F260,60,0,h,0,1,green unchanged at ring,1,both,F
+F261,338,1,h,0,1,dark scar covers ring 08-02 absent 07-28,1,both,F
+F262,152,1,h,0,0,dark scar covers ring 08-27 absent 08-02,1,both,F
+F263,294,1,l,0,0,patchy red-brown burn covers ring area 02-03 absent 12-25,9,both,F
+F264,31,0,h,0,0,ring inside forest strip; large scar burns surrounding pasture 08-02 but not the strip,0,both,F
+F265,198,0,h,0,0,green field unchanged,0,both,F
+F266,187,0,h,0,0,green unchanged; field NW turns red-brown 08-02,0,both,F
+F267,317,1,h,0,0,dark scar covers ring 07-28 absent 07-23,1,both,F
+F268,431,1,l,0,0,dark patches 08-27 reach ring (ring at edge of dark patch) absent 08-02; ring brown 09-01,1,both,F
+F269,164,0,l,0,0,dark fire lines appear 08-02 next to ring; ring centre stays tan,1,both,F
+F270,77,0,l,0,0,green unchanged; later frames cloudy,9,both,F
+F271,190,0,h,0,0,green field unchanged,0,both,F
+F272,329,0,h,0,0,green unchanged; dark strip SW 08-27,0,both,F
+F273,29,0,h,0,0,ring on green field; dark red patch appears S near buildings 08-02,9,both,F
+F274,223,0,l,0,0,dark patch appears W 09-01 adjacent; ring on light grass,0,both,F
+F275,287,0,h,0,1,green; active fire and brown patch N 09-01,0,both,F
+F276,100,0,h,0,0,ring on green; red field appears SW 11-20; hotspot S 11-15,0,both,F
+F277,386,0,h,0,0,green field edge unchanged,0,both,F
+F278,270,0,l,0,0,green crop field at ring harvested to tan by 04-19 (no dark scar),1,both,F
+F279,293,1,h,0,0,dark scar covers ring 08-27 absent 08-17,1,both,F
+F280,295,0,l,0,0,dark scar N 08-02 reaches near ring; ring centre on green strip,1,both,F
+F281,1,1,h,0,0,dark patch covers ring 08-17 absent 08-02 then fades,1,both,F
+F282,170,0,l,0,0,ring on tree/green; dark patches appear S and N 08-02/17 not at ring centre,1,both,F
+F283,102,0,l,0,1,dark patches appear around 08-17 but ring centre on unburned grass between them,1,both,F
+F284,489,1,h,0,1,dark scar covers ring 08-17 absent 08-02,1,both,F
+F285,389,0,h,0,0,ring on tree/green; active fire S 09-21 not at ring,0,both,F
+F286,299,0,h,0,1,ring in forest strip unchanged,0,both,F
+F287,82,0,l,0,0,ring on riparian green between dark scar W and red-brown field E (08-02),0,both,F
+F288,462,0,h,0,1,green unchanged; small hot pixel S 06-08 not at ring,0,both,F
+F289,477,0,l,0,1,tan-brown grassland at ring unchanged; red scars E 08-07 not at ring,1,both,F
+F290,319,0,l,0,0,dark scar 08-07 surrounds ring but ring centre on green tree patch,9,both,F
+F291,316,1,h,0,1,dark scar covers ring 08-02 absent 07-03,1,both,F
+F292,154,0,h,0,0,ring on forest; dark patch N 08-17,0,both,F
+F293,78,0,l,0,0,dark wedge appears 09-01 adjacent W of ring along hedgerow; ring centre on green; hotspot N 08-07,1,both,F
+F294,261,0,l,0,1,dark patch appears S 08-17 adjacent; ring centre green,0,both,F
+F295,369,9,l,0,1,dark-brown patch 08-22 at ring edge; ring centre on mixed green/brown,1,both,F
+F296,263,0,l,0,0,ring on grey road/clearing; brown patch E 08-17 not at ring; active fire N 08-17,0,both,F
+F297,320,0,l,0,0,ring on tan field unchanged; red strip appears N 09-11,0,both,F
+F298,151,0,l,0,1,ring on green strip between dark scar W and red-brown area E (08-17),1,both,F
+F299,479,0,l,0,0,green grassland at ring unchanged; later frames cloudy,9,both,F
+M000,202,1,h,0,0,red-brown patch covers ring 10-10 absent 09-30,1,both,M
+M001,155,1,h,0,0,dark scar covers ring 08-08 absent 08-03,1,both,M
+M002,168,0,l,0,0,dark scars 08-11 all around but ring on an unburned light grass island,1,both,M
+M003,347,1,h,0,0,dark scar covers ring 08-03 absent 07-24,1,both,M
+M004,186,0,l,0,1,red tilled crop field at ring (first frame cloudy) then crop,9,both,M
+M005,3,0,h,0,0,grey-green grassland unchanged at ring; red patch far south from 08-01,9,both,M
+M006,461,1,l,0,1,red-brown burn covers ring 10-10 absent 09-30,1,both,M
+M007,335,9,l,0,1,red fields beside ring 08-28; ring area dark blue-green/brown 09-22 (burned or wet),1,both,M
+M008,115,0,l,1,0,darker area already under ring in hazy first frame 07-24; brown 08-03 then regreens,0,both,M
+M009,218,0,l,1,0,ring on road between dark eucalyptus-like stands present from first frame,0,both,M
+M010,227,0,l,0,0,three frames; brownish grassland unchanged,0,both,M
+M011,309,1,h,0,0,dark scar covers ring 08-08 absent 08-03,1,both,M
+M012,112,0,l,0,0,rice-type fields (flooded then bare orange soil); no scar at ring,9,both,M
+M013,360,0,l,0,0,grassland at ring unchanged apart from seasonal browning,0,both,M
+M014,185,0,l,1,0,dark-brown patch at ring already 08-03 (first frame) then fades,0,both,M
+M015,158,1,h,0,0,dark scar covers ring 08-08 absent 08-03,1,both,M
+M016,94,1,l,0,0,landscape incl ring turns red-brown 09-30 absent 09-15 (09-25 hazy),9,both,M
+M017,331,1,l,0,0,dark scar 08-01 reaches ring; ring covered 08-11 (07-27 partly cloudy); absent 07-17,1,both,M
+M018,318,1,h,0,1,dark-red scar covers ring 08-16 absent 08-11,1,both,M
+M019,286,0,l,1,0,ring on brown strip (bare/tilled) present from first frame,1,both,M
+M020,86,0,l,1,0,dark-brown burned-looking corridor at ring in first frame 09-30 (partly cloudy) then lighter,9,both,M
+M021,396,0,l,0,0,grassland at ring unchanged; pale bare patches S,0,both,M
+M022,107,9,l,0,0,dark maroon patch W 07-22 becomes brown field 08-01 whose E edge runs through ring,1,both,M
+M023,387,1,l,0,0,whole frame incl ring turns dark maroon 09-17 and stays brown (no edge visible in frame); absent 08-28,1,both,M
+M024,370,1,l,0,0,dark-red patch covers ring 10-12 absent 09-27 (older red blotches nearby),1,both,M
+M025,436,0,l,1,0,dark-brown area at ring present from first frame 09-10 then regreens,0,both,M
+M026,373,1,l,0,0,dark scar covers ring 08-08 absent 08-03 (08-03 partly cloudy),1,both,M
+M027,169,1,h,0,0,red-brown burned area with dark parts covers ring 09-15 absent 08-26,1,both,M
+M028,104,1,h,0,0,dark scar covers ring 08-11 absent 08-06,1,both,M
+M029,430,1,l,0,0,dark scar covers ring 08-08 (08-03 partly cloudy,1,both,M
+M030,111,0,l,0,0,three frames; brown field at ring from first frame then greener,0,both,M
+M031,137,1,h,0,1,dark elongated patch covers ring 07-14 absent 07-09,1,both,M
+M032,485,0,l,1,0,ring on green spot in mottled red-brown area at first frame 08-28 (cloud/smoke),0,both,M
+M033,108,1,h,0,1,dark red-brown scar covers ring 08-03 absent 07-24,1,both,M
+M034,259,0,l,1,0,ring in dark-red area present from first frame then turns orange-red (tillage/burned field),0,both,M
+M035,148,0,l,0,0,dark plantation-like landscape; no change at ring,0,both,M
+M036,110,1,h,0,0,dark red-brown patch covers ring 08-13 absent 08-08,1,both,M
+M037,327,1,h,0,1,dark scar covers ring 09-27 absent 09-22,1,both,M
+M038,35,1,h,0,0,dark-red scar covers ring 08-11 absent 08-06,1,both,M
+M039,300,1,h,0,0,dark scar covers ring 08-13 absent 08-03,1,both,M
+M040,250,1,l,0,1,area incl ring turns brown 09-11 absent 08-27 (09-11 hazy; brown persists 09-21),1,both,M
+M041,465,1,l,0,0,dark-red scar tip reaches ring 08-07 then area incl ring red-brown 08-17; absent 08-02,1,both,M
+M042,312,0,l,0,0,patchy brownish change near ring 08-17; ring centre unchanged; burn S 09-11 not at ring,1,both,M
+M043,140,1,h,0,0,dark scar covers ring 08-27 absent 08-22,1,both,M
+M044,127,0,l,1,0,red-brown area at ring from first frame 08-02 then fades,0,both,M
+M045,163,1,h,0,0,dark scar expands over ring 08-07 absent 08-02,1,both,M
+M046,266,9,l,0,0,red-brown scars both sides of stream 08-17; ring on stream line itself,1,both,M
+M047,446,0,l,1,0,ring at top of red-brown strip present from first frame (cleared/tilled strip),0,both,M
+M048,279,1,h,0,0,dark scar covers ring 09-26 absent 09-11 (active fire 09-24),0,both,M
+M049,101,1,h,0,0,dark red-brown patch covers ring 10-16 absent 10-06,1,both,M
+M050,453,1,l,0,0,dark-brown burn covers ring 08-27 absent 08-22 (some brown strips nearby before),0,both,M
+M051,79,0,l,0,0,ring at boundary of tilled/cropped fields; seasonal changes only,1,both,M
+M052,232,0,l,0,0,grassland at forest edge browns slightly 09-21 without sharp edge (senescence-like),0,both,M
+M053,403,0,l,1,1,ring at edge of dark-brown field present from first frame (tilled soil),1,both,M
+M054,176,1,h,0,1,dark red-brown scar covers ring 08-27 absent 08-22,1,both,M
+M055,345,1,h,0,0,dark scar covers ring 08-10 absent 08-05,1,both,M
+M056,483,1,h,0,0,dark scar covers ring 08-27 absent 08-22,1,both,M
+M057,392,1,l,0,0,dark patch covers ring 08-27 absent 08-22 then fades,1,both,M
+M058,402,1,l,0,0,brown burn covers area incl ring 08-17 absent 08-07 (ring on small green spot inside),1,both,M
+M059,225,1,h,0,0,large dark-maroon scar covers ring 05-04 absent 04-29 (irregular,1,both,M
+M060,304,0,l,0,0,large dark scar 08-25 reaches ring edge; ring centre on light-green island next to forest patch,1,both,M
+M061,174,9,l,0,0,crop field at ring: tan,1,both,M
+M062,470,1,h,0,0,dark scar covers ring 08-07 absent 08-02,1,both,M
+M063,209,1,l,0,1,brown patch covers ring 09-11 absent 08-27 then fades,1,both,M
+M064,492,1,h,0,0,dark scar covers ring 09-26 absent 09-21,1,both,M
+M065,213,1,h,0,0,red-brown burned area covers ring 08-17/22 absent 08-07,1,both,M
+M066,56,1,h,0,0,dark scar covers ring 08-02 absent 07-23; hotspot SE same day,1,both,M
+M067,121,1,l,0,0,whole fenced field incl ring turns black-brown 08-27 absent 08-22 then regreens (field-confined but charred),1,both,M
+M068,379,1,l,0,0,dark scar covers ring 08-07 absent 08-02 (mottled field),1,both,M
+M069,98,1,h,0,0,dark red-brown scar covers ring 09-21 absent 08-27,1,both,M
+M070,272,0,l,0,0,dark scar appears 08-22 just S of ring (edge touches); ring centre on light grass,1,both,M
+M071,24,0,h,1,0,dark scar already covers ring 07-23 (first frame) and fades; new scar appears S 09-11 outside,0,both,M
+M072,135,0,l,0,0,ring at N edge of dark-maroon field present from first frame (bare red soil or old scar); ring centre green,0,both,M
+M073,47,1,l,0,1,area around ring turns red-brown after fire front seen W 08-27 (09-21); absent 08-22,1,both,M
+M074,9,1,l,0,0,ring area turns red-brown with sharp edges between 08-07 and 08-22 then regreens; dark patch nearby,1,both,M
+M075,85,0,l,0,0,ring inside red-brown field present from first frame; fire line S 09-11 not at ring,0,both,M
+M076,388,1,l,0,0,dark-brown burn reaches ring 08-20 (ring at its SE edge) absent 08-10,1,both,M
+M077,368,1,h,0,0,dark scar covers ring 08-17 absent 07-23,1,both,M
+M078,63,0,l,1,0,red-brown area around ring already 07-23 (first frame) then fades,9,both,M
+M079,134,0,l,1,1,ring at edge of red-brown area already present 09-26 (first frame),0,both,M
+M080,349,1,h,0,0,dark scar covers ring 08-17 absent 07-23,1,both,M
+M081,452,1,h,0,0,dark scar covers ring 08-20 absent 07-26 (08-10/15 cloudy),1,both,M
+M082,486,1,l,0,0,dark scar 07-23 covers ring (ring at stream head,1,both,M
+M083,469,1,h,0,0,dark scar covers ring 08-22 absent 08-17,1,both,M
+M084,283,0,l,0,0,ring at edge of red-brown tilled field; field changes seasonally,1,both,M
+M085,161,1,h,0,0,dark-red scar covers ring 08-22 absent 08-17,1,both,M
+M086,288,1,h,0,0,active fire pixels at ring 07-21 then field strip dark 08-10 (burn of field strip),1,both,M
+M087,322,1,l,0,1,brown burn covers ring area 08-17 absent 07-23 (ring on its NW edge),1,both,M
+M088,76,9,l,0,0,dark scar N 08-25 whose edge crosses ring,1,both,M
+M089,165,9,l,0,0,red-brown patch appears 06-03/13 in forest opening; edge runs through ring,1,both,M
+M090,230,0,l,1,0,ring at edge of red field present from first frame among tilled fields,9,both,M
+M091,166,1,h,0,0,dark scar covers ring 08-20 absent 08-17,1,both,M
+M092,325,0,l,0,0,red-brown patches appear 08-12/17 around but ring centre on green,1,both,M
+M093,314,0,l,1,0,ring at edge of dark scar present from first frame 07-18,9,both,M
+M094,411,0,l,0,0,ring inside large tilled field (tan then dark-brown 07-23,1,both,M
+M095,296,1,h,0,1,dark scar covers ring 08-22 absent 08-17,1,both,M
+M096,167,0,l,0,0,three frames; ring in striped brown harvested/tilled field from first frame,0,both,M
+M097,356,0,l,0,0,ring at river-bank field edge; brownish crop field unchanged,0,both,M
+M098,407,1,h,0,1,dark scar covers ring 09-01 absent 08-22,1,both,M
+M099,97,0,l,0,0,dark patches appear SE 08-22 and N 09-01 adjacent; ring centre on lighter cover,1,both,M
+M100,130,1,l,0,0,pasture opening incl ring turns red-brown 07-28 absent 07-23,1,both,M
+M101,226,0,l,0,0,dark scars appear 08-22 just N and S of ring; ring centre on unburned grass,1,both,M
+M102,278,1,l,0,1,dark-brown strip crosses ring 08-20 absent 08-17,1,both,M
+M103,255,1,h,0,0,red-brown scar covers ring 08-22 absent 08-17,1,both,M
+M104,366,1,h,0,0,dark scar covers ring 08-20 absent 08-17,1,both,M
+M105,124,1,h,0,0,dark red-brown scar covers ring 08-22 absent 08-17,1,both,M
+M106,53,9,l,0,1,hotspot NW 07-13 then red-brown patch 07-18 whose southern edge crosses ring,0,both,M
+M107,30,1,h,0,0,large dark scar appears 08-17 (ring at edge) and covers ring 08-22; absent 07-28,1,both,M
+M108,413,1,h,0,0,red-brown scar covers ring 05-22 absent 05-19 (irregular,1,both,M
+M109,146,1,h,0,1,dark scar covers ring 08-17 absent 07-23,1,both,M
+M110,448,1,l,0,0,dark scar covers ring 08-22 absent 07-28 (08-02/17 cloudy),1,both,M
+M111,239,1,l,0,0,dark scar 07-23 covers ring at its NE corner; ring brown afterwards; absent 07-18,1,both,M
+M112,355,1,h,0,0,dark scar covers ring 07-23 absent 07-18,1,both,M
+M113,420,1,l,0,1,whole grassland incl ring turns red-brown 09-09 absent 08-30 then regreens quickly,1,both,M
+M114,471,0,l,0,0,brown patch appears 08-17 just W of ring; ring centre on green,1,both,M
+M115,200,1,h,0,0,dark scar covers ring 07-23 absent 07-18,1,both,M
+M116,399,0,l,1,0,ring in red-brown field present from first frame then whole area greens (crop),1,both,M
+M117,142,1,h,0,0,dark scar covers ring 08-27 absent 08-17,1,both,M
+M118,145,1,h,0,0,dark-brown scar covers ring 08-17 absent 08-12,1,both,M
+M119,217,0,l,1,1,ring on grey-tan field among red-brown patches present from first frame,0,both,M
+M120,306,1,h,0,0,dark scar covers ring 08-27 absent 08-22,1,both,M
+M121,181,0,l,0,1,ring on light green at forest edge; brown areas NE spread,1,both,M
+M122,157,1,h,0,0,dark scar covers ring 08-27 absent 08-12,1,both,M
+M123,68,0,h,0,0,red-brown harvested/tilled area from first frame then crop greens; no new scar,0,both,M
+M124,141,0,l,0,0,rectangular field at ring turns bright orange-brown 07-08 (tillage-like,1,both,M
+M125,242,1,h,0,0,dark-brown scar covers ring 08-25 absent 08-20,1,both,M
+M126,363,1,l,0,0,dark-red burn 07-31 at ring edge then covers ring 08-15; absent 07-26,1,both,M
+M127,326,0,l,1,0,red-brown cleared/burned patch at ring present from first frame 07-23,0,both,M
+M128,136,9,l,0,0,dark-brown patch covers ring 08-27; first frame 08-22 cloudy at ring so emergence unseen,1,both,M
+M129,73,0,l,0,0,three frames; red-brown tilled field at ring edge in first frame then crop greens,0,both,M
+M130,132,9,l,0,1,dark band appears 08-30 (absent 08-25) whose W edge runs through ring,1,both,M
+M131,33,0,l,0,0,ring on red-brown field present from first frame among many tilled fields; no new scar,0,both,M
+M132,435,1,h,0,0,dark scar covers ring 09-01 absent 08-27,1,both,M
+M133,438,9,l,0,0,field at ring turns red-brown 06-13 then tan (harvest/tillage pattern,1,both,M
+M134,421,0,l,1,0,red-brown strip field at ring present from first frame,1,both,M
+M135,449,9,l,0,0,dark scar 09-04 along valley; ring on its W edge (absent 08-30),1,both,M
+M136,412,0,l,1,0,ring on small brown bare plot present from first frame then greens,0,both,M
+M137,264,0,h,1,0,dark-brown scar already covers ring 08-17 (first frame); larger burn 08-27,1,both,M
+M138,290,0,l,0,0,dark scar with active fire 09-11 extends to just S of ring; ring centre on edge of forest,1,both,M
+M139,398,0,l,1,0,red-brown patches at ring present from first frame 08-20,1,both,M
+M140,395,1,h,0,1,red-brown scar covers ring 08-02 absent 07-13 (07-23 hazy),1,both,M
+M141,456,1,l,0,0,active fire at ring 08-20 then dark scar just W touching ring 08-25 (ring at its E end),1,both,M
+M142,323,0,l,0,0,ring on brownish grass patch present from first frame; unchanged,0,both,M
+M143,34,0,l,0,1,field N turns red-brown 01-02 reaching ring top; ring centre stays on dark green,1,both,M
+M144,41,1,h,0,0,dark scar covers ring 08-27 absent 08-25,1,both,M
+M145,116,1,h,0,0,dark scar covers ring 08-27 absent 08-22,1,both,M
+M146,90,1,h,0,0,large dark scar covers ring 08-27 absent 08-17,1,both,M
+M147,390,9,l,0,0,ring at forest edge; field turns tan then orange 07-23 (tillage-like) field-confined,1,both,M
+M148,5,0,h,1,0,dark brown oval at ring already 03-18 then tillage-like light brown,1,both,M
+M149,378,1,h,0,1,dark scar covers ring 08-27 absent 08-22,1,both,M
+M150,228,9,l,0,0,ring at W edge of brown patch first seen 10-21 (10-16 cloud/shadow),9,both,M
+M151,277,1,l,0,0,dark-brown patch at ring edge 10-16 absent 09-11; ring brown 10-26,1,both,M
+M152,69,1,h,0,0,dark scar covers ring 08-27 absent 08-22,1,both,M
+M153,423,1,l,0,0,dark scar arm covers ring 08-27 absent 08-22,1,both,M
+M154,393,0,h,0,1,green patch unchanged; brown strips around,1,both,M
+M155,84,1,h,0,0,dark burn band covers ring 08-17 absent 08-07,1,both,M
+M156,237,1,l,0,0,brown patch covers ring 09-01 absent 08-17 (08-07 cloud shadow),1,both,M
+M157,57,1,l,0,0,dark-brown wedge covers ring 07-21 (ring olive 07-16) then fades,1,both,M
+M158,419,1,l,0,0,dark-brown burn around ring 09-01 (ring at edge) then red-brown covers ring 09-06; absent 08-22,1,both,M
+M159,408,0,l,1,1,dark burn at ring already in first frame 08-02 (hazy) then brown,0,both,M
+M160,8,0,l,0,0,ring inside brown field present from first frame (clear-cut or tilled) then greening; no new scar,0,both,M
+M161,450,1,l,0,0,dark scar arm reaches ring 08-17 absent 08-07; ring at edge then inside brown,1,both,M
+M162,491,0,l,1,0,ring at edge of red-brown field present from first frame,0,both,M
+M163,125,1,l,0,0,dark scar 08-07 reaches ring; ring brown afterwards among dark patches,1,both,M
+M164,358,9,l,0,1,dark scar covers ring at first clear frame 08-02 (07-23 cloudy); emergence unseen,1,both,M
+M165,251,0,h,0,0,ring on green N of brown tilled field,0,both,M
+M166,268,0,h,1,1,dark-grey wetland/burned-looking area at ring unchanged from first frame,0,both,M
+M167,265,1,h,0,0,dark scar covers ring 08-07 absent 08-02,1,both,M
+M168,269,1,h,0,0,red-brown scar covers ring 08-22 absent 08-17,1,both,M
+M169,281,9,l,0,0,ring on bare red strip; strip turns dark-brown 06-18 then lighter (field/track,1,both,M
+M170,236,1,l,0,0,dark-brown patch covers ring 08-17 absent 08-02 then fades,1,both,M
+M171,467,9,l,0,0,cleared/plantation block at ring mottled brown from first frame,1,both,M
+M172,262,1,h,0,0,red-brown patch covers ring 03-20 absent 02-28 (irregular,1,both,M
+M173,455,0,l,0,0,ring on dark-green patch unchanged; first frame hazy,9,both,M
+M174,14,1,l,0,0,dark patches appear 08-07 around ring (ring in gap) then whole area incl ring red-brown by 08-17,1,both,M
+M175,50,9,l,0,0,red-brown burned-looking area covers ring at first usable frame 08-02 (07-23 cloudy) then fades; relabelled 9 at #136 rule (first frame cloudy at ring),9,both,M
+M176,417,0,l,1,1,dark-brown patch at ring already 08-02 (first frame) then fades,0,both,M
+M177,418,0,l,1,0,dark scar covers ring at first frame 08-02 then fades,0,both,M
+M178,162,0,l,0,0,ring at edge of red-brown tilled circular field present from first frame,0,both,M
+M179,301,1,h,0,0,dark scar covers ring 08-17 absent 08-07,1,both,M
+M180,311,1,h,0,0,red-brown burn covers ring 08-15 absent 08-05,1,both,M
+M181,129,1,h,0,0,dark arc covers ring 08-17 absent 08-02,1,both,M
+M182,214,1,h,0,0,dark-brown scar covers ring 08-05 (07-31 partly cloudy) absent 07-21,1,both,M
+M183,276,0,l,1,0,ring on green island within dark-burned landscape present from first frame,0,both,M
+M184,260,1,l,0,0,brown patch covers ring 08-17 absent 08-02,1,both,M
+M185,460,1,l,0,0,red-brown patch covers ring 08-17 absent 08-02 then fades,1,both,M
+M186,119,0,l,1,1,ring in mottled brown area with dark spots from first frame 08-02 then fades,0,both,M
+M187,143,1,h,0,0,dark scar covers ring 08-07 absent 08-02,1,both,M
+M188,415,9,l,0,0,dark scar tip reaches ring 08-17 then ring on dark-brown riparian edge; boundary through ring,1,both,M
+M189,196,0,l,0,0,ring at E end of red-brown strip field present from first frame,0,both,M
+M190,344,1,h,0,0,dark scar covers ring 08-17 absent 08-02,1,both,M
+M191,280,1,h,0,0,dark scar covers ring 08-17 absent 08-02,1,both,M

@@ -1,0 +1,8 @@
+year,k,point,answer_A,answer_B,final,reason
+2020,16,1,0,1,0,nothing new at the point (unchanged or gradual browning)
+2020,16,2,0,1,0,nothing new at the point (unchanged or gradual browning)
+2020,16,3,0,1,0,nothing new at the point (unchanged or gradual browning)
+2020,16,6,0,1,0,nothing new at the point (unchanged or gradual browning)
+2020,16,7,0,1,0,nothing new at the point (unchanged or gradual browning)
+2020,16,8,0,1,0,nothing new at the point (unchanged or gradual browning)
+2020,55,4,9,1,9,"dark change only inside a field, without a black phase"

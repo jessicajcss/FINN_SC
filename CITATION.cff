@@ -16,7 +16,7 @@ keywords:
   - "Santa Catarina"
   - "air quality"
 repository-code: "https://github.com/jessicajcss/FINN_SC"
-# A Zenodo DOI will be added here (identifiers) before publication.
+doi: "10.5281/zenodo.24960339"
 license: MIT
 date-released: "2026-11-01"
 references:

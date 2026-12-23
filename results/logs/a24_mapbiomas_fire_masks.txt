@@ -1,0 +1,19 @@
+a24 - FINN area (MODIS+VIIRS, all records) on the classes removed by MapBiomas Fire Collection 4 in the Atlantic Forest
+  map 2019, 2012-2024: whole-biome classes 2.4% of the FINN area (yearly 1.2-6.1%; rice 0.2-4.9%, urban 0.4-1.9%, water 0.3-0.7%); regions 6-7 crop classes 10.8% (yearly 8.6-12.6%; soybean 4.6-7.3%, other temporary crops 3.9-6.2%); unclassified or outside 0.0%
+    both groups together: 13.2%
+  map 2023, 2012-2024: whole-biome classes 2.9% of the FINN area (yearly 1.7-7.1%; rice 0.2-5.6%, urban 0.6-2.1%, water 0.5-0.7%); regions 6-7 crop classes 10.5% (yearly 8.5-12.1%; soybean 5.0-7.3%, other temporary crops 3.2-5.0%); unclassified or outside 0.0%
+    both groups together: 13.4%
+  map 2019: median FINN / MapBiomas 17.2 (all records), 16.7 (without the whole-biome classes), 15.3 (without both groups); range without both 11.7-31.0
+  map 2023: median FINN / MapBiomas 17.2 (all records), 16.7 (without the whole-biome classes), 15.2 (without both groups); range without both 11.6-31.0
+B. MapBiomas Fire C4 x Collection 9 (same year; 2024 with the 2023 map): whole-biome classes 0.000 km2 in 2012-2024; soybean and other temporary crops 0.19-4.58 km2 per year in 2012-2023 (0.17-5.63% of the burned area), 16.97 km2 in total (0.87%); 2024 3.97 km2 (2.27%)
+   municipalities without any burned crop pixel in 2012-2023: 210 of 295; they hold 9325 of 11205 km2 of these crops (2019) and 1535 of 1951 km2 of the burned area
+   FINN area 2012-2024 (2019 map): on the crop classes 10.8%, of which 9.0% in the municipalities without burned crop pixels and 1.8% in the others; on the whole-biome classes 2.4%
+   median FINN / MapBiomas without the FINN area on the whole-biome classes and on the crops of the municipalities without burned crop pixels: 15.5 (yearly 11.9-32.0); all records 17.2
+   by mesoregion, 2012-2023 (MapBiomas Fire; FINN MODIS+VIIRS, 2019 map):
+     Grande Florianópolis: 5 of 21 municipalities with burned crop pixels; crops 101 km2; MapBiomas burned 39.7 km2, on crops 0.17 km2; FINN 1108 km2, on crops 22 km2
+     Norte Catarinense: 9 of 26 municipalities with burned crop pixels; crops 2187 km2; MapBiomas burned 133.0 km2, on crops 2.40 km2; FINN 3781 km2, on crops 550 km2
+     Oeste Catarinense: 0 of 118 municipalities with burned crop pixels; crops 5702 km2; MapBiomas burned 375.4 km2, on crops 0.00 km2; FINN 9427 km2, on crops 1716 km2
+     Serrana: 3 of 30 municipalities with burned crop pixels; crops 2035 km2; MapBiomas burned 1297.9 km2, on crops 0.49 km2; FINN 15052 km2, on crops 1045 km2
+     Sul Catarinense: 38 of 46 municipalities with burned crop pixels; crops 357 km2; MapBiomas burned 94.1 km2, on crops 11.81 km2; FINN 2885 km2, on crops 203 km2
+     Vale do Itajaí: 30 of 54 municipalities with burned crop pixels; crops 823 km2; MapBiomas burned 10.5 km2, on crops 2.09 km2; FINN 2064 km2, on crops 199 km2
+     Santa Catarina: 85 of 295 municipalities with burned crop pixels; crops 11205 km2; MapBiomas burned 1950.6 km2, on crops 16.97 km2; FINN 34317 km2, on crops 3735 km2
