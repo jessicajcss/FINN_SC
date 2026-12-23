@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """toc_graphic_est - TOC graphic of the ES&T manuscript (3.25 x 1.75 in): the factor by which each choice changes the
-CO2 of this inventory, against the 2.9-fold range between years. The area term comes from the Sentinel-2 check (FINN
-area divided by 1.76; 1.41 to 2.29 with the other label sets of Table S32c).
+CO2 of this inventory, against the 2.9-fold range between years. The model version shows the range of the nine years
+with both versions (2012-2020, a32). The area term comes from the Sentinel-2 check in the cells with FINN area and
+their neighbors (FINN area divided by 1.76; 1.41 to 2.29 with the other label sets of Table S32c).
 
 The first block prepares the values that the graphic shares with Figure 8 and lays that figure out without saving it;
 Figure 8 is drawn and saved by figures_est.py.
 Output: results/figures/EST_TOC_graphic.png.
-Inputs: sensitivity_factors.csv, forest_class_scenario_annual.csv, finn15_v25_2020_records.csv (results/tables), the
+Inputs: sensitivity_factors.csv, forest_class_scenario_annual.csv, finn15_v25_ratio_by_year.csv (results/tables), the
 archived records (load_records) and C_label_sets_ratio.csv (notebooks/validation/partC_results/reteste_B/results).
 Usage: python toc_graphic_est.py   or   python toc_graphic_est.py --flat DIR --out DIR"""
 import argparse
@@ -40,9 +41,13 @@ PROV = (2024, 2025)
 # ---------------------------------------------------------------- values
 F = pd.read_csv(IN / "sensitivity_factors.csv"); FC = pd.read_csv(IN / "forest_class_scenario_annual.csv")
 F = pd.concat([F, pd.DataFrame({"item": "forest_class", "year": FC.year, "value": FC.scenario_vs_reported})])
-v15 = pd.read_csv(IN / "finn15_v25_2020_records.csv")
+VR = pd.read_csv(IN / "finn15_v25_ratio_by_year.csv")          # FINN v1.5 over FINN v2.5, 2012-2020 (a32)
 m25 = REC[(REC.year == 2020) & (REC.sensor == "MODIS") & (REC.version == "v2.5")].CO2.sum()
-F = pd.concat([F, pd.DataFrame({"item": ["finn_v15_modis"], "year": [2020], "value": [v15.CO2.sum() / m25]})])
+assert abs(VR.set_index("year").CO2_v25_modis_t[2020] - m25) < 1e-6 * m25
+F = F[~F.item.isin(["finn_v15", "finn_v15_modis"])]
+F = pd.concat([F, pd.DataFrame({"item": "finn_v15_modis", "year": VR.year, "value": VR.ratio_all_over_v25_modis}),
+               pd.DataFrame({"item": "finn_v15", "year": VR.year, "value": VR.ratio_all_over_v25_modis_viirs})])
+ver = F[F.item == "finn_v15_modis"].value
 CR = pd.read_csv(CRES).set_index("label_set").finn_over_T    # main group, 2020-2022, one ratio per label set
 r_prim = float(CR["final labels (primary)"])
 oth = CR.drop("final labels (primary)")
@@ -55,8 +60,8 @@ BLUE, SCEN, GREY = "#2a78d6", "#b35806", "#7a7a7a"
 # ---------------------------------------------------------------- Figure 8
 rows = [("interannual", "Interannual variability\n(annual CO$_2$ / 2012–2025 mean)", GREY),
         ("modis_only", "MODIS only instead of MODIS+VIIRS\n(2012–2023)", BLUE),
-        ("finn_v15_modis", "FINN v1.5 instead of v2.5,\nboth MODIS (2020)", BLUE),
-        ("finn_v15", "FINN v1.5 (MODIS) instead of\nv2.5 MODIS+VIIRS (2020)", BLUE),
+        ("finn_v15_modis", "FINN v1.5 instead of v2.5,\nboth MODIS (2012–2020)", BLUE),
+        ("finn_v15", "FINN v1.5 (MODIS) instead of\nv2.5 MODIS+VIIRS (2012–2020)", BLUE),
         ("forest_class", "Scenario: tropical forest class\n(FINN v2.5 parameters, 2012–2025)", SCEN),
         ("sentinel2", "Scenario: FINN area / 1.76, from the\nSentinel-2 check (2020–2022 cells)", SCEN),
         ("mapbiomas_area", "Scenario: MapBiomas Fire area\ninstead of FINN area (2012–2024)", SCEN),
@@ -112,11 +117,12 @@ add_viirs = (1 / vi.max(), 1 / vi.min())                       # MODIS+VIIRS / M
 fo = F[F.item == "forest_class"].value
 toc = [("Between years\n(max/min CO$_2$, 2012–2025)", (span, span), "×2.9", "#6b6b6b"),
        ("Adding VIIRS to MODIS\n(2012–2021)", add_viirs, "×1.4–1.6", "#08519c"),
-       ("FINN v1.5 instead of v2.5\n(2020, MODIS)", (v15.CO2.sum() / m25,) * 2, "×2.8", "#e6550d"),
+       ("FINN v1.5 instead of v2.5\n(2012–2020, MODIS)", (ver.min(), ver.max()), "×1.2–3.1", "#e6550d"),
        ("Tropical forest class\n(2012–2025)", (fo.min(), fo.max()), "×2.4–2.7", "#31a354"),
-       ("Area term from Sentinel-2\n(sampled cells, 2020–2022)", (s2["primary"], s2["primary"]), "÷1.76 (1.41–2.29)", "#a63603")]
-assert ["%.2f" % add_viirs[0], "%.2f" % add_viirs[1], "%.2f" % toc[2][1][0], "%.2f" % fo.min(), "%.2f" % fo.max()] == \
-    ["1.40", "1.56", "2.82", "2.42", "2.74"], (add_viirs, toc[2][1][0], fo.min(), fo.max())
+       ("Area term from Sentinel-2\n(FINN cells and neighbors)", (s2["primary"], s2["primary"]), "÷1.76 (1.41–2.29)",
+        "#a63603")]
+assert ["%.2f" % add_viirs[0], "%.2f" % add_viirs[1], "%.2f" % ver.min(), "%.2f" % ver.max(), "%.2f" % fo.min(), "%.2f" % fo.max()] == \
+    ["1.40", "1.56", "1.24", "3.05", "2.42", "2.74"], (add_viirs, ver.min(), ver.max(), fo.min(), fo.max())
 fig, ax = plt.subplots(figsize=(3.25, 1.75))
 fig.subplots_adjust(left=0.385, right=0.98, top=0.86, bottom=0.2)
 fig.text(0.02, 0.965, "FINN CO$_2$ emissions, Santa Catarina (Brazil): choices vs. years", fontsize=6.2,
@@ -145,5 +151,5 @@ ax.set_yticks(range(m)); ax.set_yticklabels([t[0] for t in toc][::-1], fontsize=
 ax.spines["left"].set_visible(False); ax.tick_params(axis="y", length=0, pad=2); ax.tick_params(axis="x", length=2, pad=1)
 ax.set_ylim(-0.55, m - 0.45)
 fig.savefig(FIG / "EST_TOC_graphic.png", dpi=600); plt.close(fig)
-print(f"interannual max/min {span:.3f}; FINN v1.5 / v2.5 MODIS {v15.CO2.sum() / m25:.3f}; Sentinel-2 anchors "
+print(f"interannual max/min {span:.3f}; FINN v1.5 / v2.5 MODIS {ver.min():.3f}-{ver.max():.3f} (2020: {ver.iloc[-1]:.3f}); Sentinel-2 anchors "
       f"{s2['A alone']:.3f} {s2['primary']:.3f} {s2['lowest ratio']:.3f}; VIIRS {add_viirs[0]:.3f}-{add_viirs[1]:.3f}")

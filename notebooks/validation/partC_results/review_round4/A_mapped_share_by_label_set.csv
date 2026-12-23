@@ -1,0 +1,6 @@
+label_set,file,points,mapped_share_pct,lo95_pct,hi95_pct
+adjudicated (main),A_labels_v3_final,275,8.852,2.37,19.943
+0 and 9 pairs left out,A_labels_v3_final_S_zero_nine_blank,234,8.579,2.33,19.768
+both interpreters agreed,A_labels_v3_consensus,182,11.678,3.074,25.038
+AI model alone,A_labels_v3,279,11.747,3.24,26.522
+first author alone,A_labels_v3_jess,257,3.456,0.851,7.1

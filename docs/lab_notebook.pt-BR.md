@@ -242,8 +242,10 @@ eventos, área do FINN e CO₂ (Spearman, correção de Holm, n = 14 anos; insum
 **Como repetir.** `python python/analysis/a06_climate_drivers.py`
 
 **O que mostrou.** Estações mais chuvosas tiveram menos eventos (ρ = −0,68) e menos área do FINN e CO₂
-(ρ = −0,71), com p ajustado por Holm de 0,022 a 0,035
-(`results/tables/climate_correlations.csv`).
+(ρ = −0,71), com p ajustado por Holm de 0,029 a 0,044 no teste exato de permutação
+(`results/tables/spearman_exact_p.csv`, gerada por `a32_presubmission_checks.py`; de 0,022 a 0,035 com a aproximação t
+de `results/tables/climate_correlations.csv`). A precipitação de julho a novembro se correlacionou com o CO₂ dos
+mesmos meses (ρ = −0,71) e pouco com o dos outros meses (ρ = −0,12; `results/tables/climate_matched_season.csv`).
 
 **Como ler.** O clima molda as diferenças entre anos. Com 14 anos, só associações fortes podem ser detectadas.
 
@@ -261,7 +263,9 @@ célula.
 **O que mostrou.** A densidade de eventos subiu com a fração de silvicultura (ρ = 0,42) e caiu com a de
 floresta (ρ = −0,25) (`results/tables/landcover_spearman.csv`). Entre as células dominadas por campo,
 53,6% tiveram eventos em 7 ou mais dos 14 anos, contra 4,0% das dominadas por
-floresta (`results/tables/recurrence_by_landcover.csv`).
+floresta (`results/tables/recurrence_by_landcover.csv`). Das 1.445 células dominadas por campo, 1.433 ficam na Serrana.
+Dentro da Serrana, 53,8% delas tiveram eventos em 7 ou mais anos, contra 19,9% de todas as células da mesorregião
+(`results/tables/recurrence_within_serrana.csv`, gerada por `a32_presubmission_checks.py`).
 
 **Como ler.** Na maioria das células dominadas por campo, o fogo volta em pelo menos metade dos anos, frequência rara
 nas células dominadas por floresta.
@@ -282,7 +286,10 @@ docstrings listam os insumos do FINN v1.5).
 **O que mostrou.** Os registros do FINN v1.5 de 2020 somam 12,88 Mt de CO₂, contra 12,91
 Mt no relatório do LCQAR (`data/external/legacy_finn15_lcqar_2020.csv`). As continuações do dia seguinte respondem por
 27,0% a 32,4% do CO₂ anual do FINN v1.5 (`results/tables/finn15_2002_2020_correction.csv`).
-O FINN v2.5 MODIS+VIIRS dá 6,63 Mt em 2020 (`results/tables/series_state_all_products.csv`).
+O FINN v2.5 MODIS+VIIRS dá 6,63 Mt em 2020 (`results/tables/series_state_all_products.csv`). Com detecções MODIS nas
+duas versões, o FINN v1.5 deu de 1,24 a 3,05 vezes o CO₂ do FINN v2.5 nos anos de 2012 a 2020 (2,82 em 2020). Seus
+arquivos tinham cerca de metade das detecções originais do FINN v2.5 em 2012–2015 e o mesmo número em 2016–2020
+(`results/tables/finn15_v25_ratio_by_year.csv`, gerada por `a32_presubmission_checks.py`).
 
 **Como ler.** O FINN_SC reproduz o inventário anterior quando usa a mesma versão do FINN, e a distância para o FINN v2.5
 reflete a versão do modelo e a fonte de detecção.

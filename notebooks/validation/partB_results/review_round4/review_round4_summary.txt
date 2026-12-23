@@ -1,0 +1,26 @@
+Part C: MapBiomas Fire at the points, two-phase estimator, joint bootstrap (20000 replicates, seed 20261223)
+   all cells  burned 4158.74 km2 (3091-5349) | overlap 428.73 km2 | mapped share 10.31% (6.06-16.27) | commission 6.45% (-8.64 to 21.42); overlap above the mapped area in 3529 of 20000 replicates
+   main group burned 3927.85 km2 (2872-5108) | overlap 386.35 km2 | mapped share 9.84% (5.54-15.96) | commission 4.75% (-2.91 to 14.47); overlap above the mapped area in 2195 of 20000 replicates
+   point estimates equal those of review_round3 (burned and overlap, both groups); the replicates equal valmath.two_phase_total on the same resampled cells (first ten, three quantities)
+Part C: correction of the second phase in the main group: labels of the AI model alone 3020.93 km2, correction 906.92 km2, total 3927.85 km2 (correction 23.1% of the total)
+   check cells of the main group: 33; with a contribution different from zero: 12; sum of the contributions 906.92 km2
+   three largest: 2020 cell 1 (S4a) 169.97; 2021 cell 77 (S4a) 161.25; 2020 cell 36 (S2) 149.78 = 481.00 km2, 53.0% of the correction and 12.2% of the total
+Part A: share of the burned land inside the FINN circles mapped by MapBiomas Fire (every labeled point of every stratum)
+   adjudicated (main)         points 275  8.85% (2.37-19.94)
+   0 and 9 pairs left out     points 234  8.58% (2.33-19.77)
+   both interpreters agreed   points 182  11.68% (3.07-25.04)
+   AI model alone             points 279  11.75% (3.24-26.52)
+   first author alone         points 257  3.46% (0.85-7.10)
+Part B: days with a valid mass balance 646, of which with a FINN file 626
+   days with a FINN file: 626 days, 301 null days, median -2.97e-04 and robust SD 1.619e-03 mol m-2, threshold 3.238e-03 mol m-2
+      informative days [1, 0, 0, 0] (FINN flat: 2019-08-29); largest implied / threshold [np.float64(1.229), np.float64(0.782), np.float64(0.846), np.float64(0.627)]
+      median difference implied by FINN (flat) 1.72e-05 mol m-2 = 1.06% of the robust SD
+      difference implied by FINN (flat), 90th and 99th percentiles and maximum: 6.47e-04, 2.13e-03, 3.98e-03 mol m-2
+      smallest detectable CO emission, kg/s (p10, p50, p90): 49.2, 89.9, 165.7 = 7.76 kt/day at the median
+      FINN rate, flat profile, kg/s: median 0.43 (July-September 1.40); FINN / detectable: median 0.0053, max 1.229
+   all days: 646 days, 313 null days, median -2.97e-04 and robust SD 1.644e-03 mol m-2, threshold 3.288e-03 mol m-2
+      informative days [1, 0, 0, 0] (FINN flat: 2019-08-29); largest implied / threshold [np.float64(1.21), np.float64(0.771), np.float64(0.833), np.float64(0.617)]
+      median difference implied by FINN (flat) 1.27e-05 mol m-2 = 0.77% of the robust SD
+      difference implied by FINN (flat), 90th and 99th percentiles and maximum: 6.40e-04, 2.09e-03, 3.98e-03 mol m-2
+      smallest detectable CO emission, kg/s (p10, p50, p90): 50.0, 92.4, 168.5 = 7.99 kt/day at the median
+      FINN rate, flat profile, kg/s: median 0.38 (July-September 1.01); FINN / detectable: median 0.0039, max 1.210

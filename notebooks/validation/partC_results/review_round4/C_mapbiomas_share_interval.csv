@@ -1,0 +1,3 @@
+group,burned_km2,mapped_points_km2,overlap_km2,mapped_share_pct,mapped_share_lo95_pct,mapped_share_hi95_pct,commission_pct,commission_lo95_pct,commission_hi95_pct,replicates,replicates_overlap_above_mapped,burned_lo95_km2,burned_hi95_km2
+all cells,4158.7412,458.294,428.7349,10.3092,6.0551,16.2707,6.4498,-8.6361,21.4223,20000,3529,3090.7929,5349.0587
+main group,3927.847,405.6254,386.3529,9.8363,5.5364,15.9569,4.7513,-2.9059,14.4705,20000,2195,2871.5953,5108.1943

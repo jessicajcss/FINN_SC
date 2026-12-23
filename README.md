@@ -9,7 +9,7 @@ Brazil* (in preparation for Environmental Science & Technology), of the article 
 2012-2025) and of the 2025 state inventory report of biomass-burning emissions. Both build on the Fire INventory from NCAR (FINN; Wiedinmyer et al., 2011, 2023). The
 same code builds a FINN inventory for any other region.
 
-* **Address:** https://github.com/jessicajcss/FINN_SC; archived version: [10.5281/zenodo.24960339](https://doi.org/10.5281/zenodo.24960339).
+* **Address:** https://github.com/jessicajcss/FINN_SC; archived on Zenodo, all versions: [10.5281/zenodo.24960338](https://doi.org/10.5281/zenodo.24960338).
 * **Contact:** J. C. dos Santos Silva, jessica.jcss@gmail.com.
 * **Licence:** code and documentation under the [MIT](LICENSE) licence. Data follow the terms of their providers
   (FINN/NSF NCAR, MapBiomas, IBGE, NASA LP DAAC, ERA5-Land/Copernicus, NOAA).
@@ -33,7 +33,7 @@ Rscript install_r_packages.R                                  # R, only for the 
 python python/run_analysis.py --no-r     # without --no-r it also runs R (the annual sensitivity takes about 40 min)
 
 # 3. Check
-python -m pytest -q tests                # expected: 142 passed
+python -m pytest -q tests                # expected: 156 passed
 python tools/verify_manifest.py          # expected: 148 files: OK 148
 ```
 
@@ -41,7 +41,7 @@ Shortcuts: `make reproduce`, `./run_all.sh analysis` (Linux, macOS) or `run_all.
 to `results/tables/`, `results/figures/` and `results/logs/`. The copies kept in the repository are the published
 outputs, and `tools/verify_manifest.py` compares yours with them by SHA-256 (`results/MANIFEST.sha256`).
 
-`python/run_analysis.py` runs the scripts a01 to a20 and a22 to a25. The scripts a21 and a26 to a31, the figure scripts
+`python/run_analysis.py` runs the scripts a01 to a20 and a22 to a25. The scripts a21 and a26 to a32, the figure scripts
 of the ES&T manuscript and the validation notebooks run one by one; [`docs/results_map.md`](docs/results_map.md) lists
 them next to each table and figure.
 
@@ -97,7 +97,7 @@ FINN_SC/
 ├── data/external/                    MapBiomas, MCD64A1, ERA5-Land, ONI, IBGE, 2020 inventory
 ├── data/inputs/                      IBGE 2024 municipal mesh of SC
 ├── python/00_… 06_*.py               route A in Python
-├── python/analysis/a01_… a31_*.py    route B, one script per group of results (fig*.py: figures of the manuscripts)
+├── python/analysis/a01_… a32_*.py    route B, one script per group of results (fig*.py: figures of the manuscripts)
 ├── python/finn_sc/                   shared functions (units, dates, events, statistics, maps)
 ├── python/run_analysis.py            route B in one command
 ├── R/                                route A in R and the kernel density (R/analysis/kde_events.R)
@@ -107,7 +107,7 @@ FINN_SC/
 │                                     validation/ (Sentinel-2 and TROPOMI checks), gfas_check/, finn_check/,
 │                                     mapbiomas_c51/
 ├── tools/                            study-area map, flowchart, BRAIN cell-day check, verify_manifest.py
-├── tests/                            142 automated tests
+├── tests/                            156 automated tests
 ├── results/                          published tables, figures and run logs (brain_2019/, brain_2020/: BRAIN)
 └── docs/                             methods, provenance, data dictionary, results map, lab notebook, validation handbook
 ```

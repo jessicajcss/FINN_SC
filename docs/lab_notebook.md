@@ -232,8 +232,11 @@ Holm correction, n = 14 years; inputs built by `gee/era5land_oni_fire_season.py`
 **Run it again.** `python python/analysis/a06_climate_drivers.py`
 
 **What it showed.** Wetter fire seasons had fewer events (ρ = −0.68) and less FINN area and CO₂
-(ρ = −0.71), with Holm-adjusted p from 0.022 to 0.035
-(`results/tables/climate_correlations.csv`).
+(ρ = −0.71), with Holm-adjusted p from 0.029 to 0.044 in the exact permutation test
+(`results/tables/spearman_exact_p.csv`, written by `a32_presubmission_checks.py`; 0.022 to 0.035 with the t
+approximation of `results/tables/climate_correlations.csv`). The precipitation of July–November was correlated with
+the CO₂ of the same months (ρ = −0.71) and not with that of the other months (ρ = −0.12;
+`results/tables/climate_matched_season.csv`).
 
 **How to read it.** Weather shapes the differences between years. With 14 years, only strong associations can
 be detected.
@@ -251,7 +254,9 @@ least one event, by the land cover that dominates each cell.
 **What it showed.** Event density rose with the share of forest plantation (ρ = 0.42) and fell with the
 share of forest (ρ = −0.25) (`results/tables/landcover_spearman.csv`). Of the grassland-dominated
 cells, 53.6% had events in 7 or more of the 14 years, against 4.0% of the
-forest-dominated cells (`results/tables/recurrence_by_landcover.csv`).
+forest-dominated cells (`results/tables/recurrence_by_landcover.csv`). Of the 1,445 grassland-dominated cells, 1,433 lie
+in Serrana; within Serrana, 53.8% of them had events in 7 or more years, against 19.9% of all cells of the mesoregion
+(`results/tables/recurrence_within_serrana.csv`, written by `a32_presubmission_checks.py`).
 
 **How to read it.** In most grassland-dominated cells, fire returns in at least half of the years; forest-dominated cells
 rarely burn that often.
@@ -271,7 +276,10 @@ half its emissions unless detected again; Wiedinmyer et al., 2011) were identifi
 **What it showed.** The FINN v1.5 records of 2020 give 12.88 Mt of CO₂, against 12.91 Mt
 in the LCQAR report (`data/external/legacy_finn15_lcqar_2020.csv`). The next-day continuations hold 27.0%
 to 32.4% of the yearly FINN v1.5 CO₂ (`results/tables/finn15_2002_2020_correction.csv`). FINN v2.5
-MODIS+VIIRS gives 6.63 Mt for 2020 (`results/tables/series_state_all_products.csv`).
+MODIS+VIIRS gives 6.63 Mt for 2020 (`results/tables/series_state_all_products.csv`). With MODIS detections in
+both versions, FINN v1.5 gave 1.24 to 3.05 times the CO₂ of FINN v2.5 in the years 2012–2020 (2.82 in 2020), because
+its files held about half as many original detections as FINN v2.5 in 2012–2015 and as many in 2016–2020
+(`results/tables/finn15_v25_ratio_by_year.csv`, written by `a32_presubmission_checks.py`).
 
 **How to read it.** FINN_SC reproduces the earlier inventory when it uses the same FINN version, so the gap to FINN v2.5
 reflects the model version and the detection source.

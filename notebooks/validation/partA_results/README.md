@@ -34,3 +34,11 @@ mix the size of the FINN area with the position of the fire inside a 375 m to 1 
 (user's accuracy 0.651; burned land mapped by MapBiomas 0.090) and the agreement between interpreters compare two
 fine-resolution views at the same point and stand. Part C of the notebook (1 km cells over the fire season) replaces
 the FINN check; see `../README.md`. Files here are kept unchanged so that the numbers of that first reading can be traced.
+
+**Note (23 Dec 2026): estimator of the burned land mapped by MapBiomas Fire.** `run_partA.py` (cell A4 of the notebook)
+now uses every labelled point of the 15 strata in the two totals of this share; before, it used the burned points only
+and left out the strata with fewer than two of them. The six `outputs/<label set>/A_results_v3.csv` were written again
+and differ from those of 13 Dec in one row, "share of burned FINN area not mapped by MapBiomas": in the final set the
+share mapped is 0.089 (0.024-0.199), before 0.090 (0.021-0.184). The md5 of `outputs/A_labels_v3_final/A_results_v3.csv`
+is now 19f4b64ebfcd587e761866dc6b9f713b. The user's accuracy and the agreement tables keep their values. See
+`../README.md`, section "Checks before submission (23 Dec 2026)".

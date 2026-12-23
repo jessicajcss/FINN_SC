@@ -7,7 +7,7 @@ Catarina em cada tabela, estatística e figura do artigo (v5) e do relatório do
 cada entrada está em [`provenance.pt-BR.md`](provenance.pt-BR.md), e o local onde cada número é publicado,
 com o teste que o confere, em [`results_map.pt-BR.md`](results_map.pt-BR.md).
 
-As seções 1 a 14 descrevem as etapas a01 a a10. A seção 15 lista os scripts incluídos depois (a11 a a31) e os notebooks
+As seções 1 a 14 descrevem as etapas a01 a a10. A seção 15 lista os scripts incluídos depois (a11 a a32) e os notebooks
 de validação que sustentam o manuscrito preparado para a Environmental Science & Technology, cujos métodos estão na
 Supporting Information.
 
@@ -197,12 +197,12 @@ bruto → registros arquivados). Execução: `python -m pytest -q tests` depois 
   plantada da nativa, de modo que as associações com a cobertura da terra descrevem como o inventário distribui as
   emissões e não o comportamento do fogo.
 
-## 15. Scripts incluídos depois da primeira versão (a11 a a31) e notebooks de validação
+## 15. Scripts incluídos depois da primeira versão (a11 a a32) e notebooks de validação
 
 Cada script declara a pergunta, as entradas e as saídas no comentário de abertura, e os métodos estão na Supporting
 Information (SI) do manuscrito preparado para a Environmental Science & Technology. As tabelas, as figuras e os testes
 de cada um estão em [`results_map.pt-BR.md`](results_map.pt-BR.md). O `python/run_analysis.py` roda a11 a a20 e a22 a
-a25, e os scripts a21 e a26 a a31 rodam um a um.
+a25, e os scripts a21 e a26 a a32 rodam um a um.
 
 | Script ou notebook | O que calcula | Seção da SI |
 |---|---|---|
@@ -227,4 +227,5 @@ a25, e os scripts a21 e a26 a a31 rodam um a um.
 | `a29_review_round3.py` | sentido da variação na troca da fonte de detecção, somas das detecções pareadas, cenários restritos a 2012–2023 | S6, S17, S23, S30 |
 | `a30_species_ratio_2020.py` | por que a razão FINN v1.5 / FINN v2.5 difere entre CO2, CO e PM2,5 | S17 |
 | `a31_roni_check.py` | a associação com o ENOS com o índice relativo (RONI) no lugar do ONI | S7 |
+| `a32_presubmission_checks.py` | razão entre o FINN v1.5 e o FINN v2.5 e seus três fatores em cada ano de 2012–2020; fontes de detecção emendadas em cada data possível, também com os valores do MODIS multiplicados por 1,25; valores exatos de p dos coeficientes de Spearman entre séries anuais; precipitação de julho a novembro contra o CO2 dos mesmos meses e dos outros meses; recorrência em campo dentro da Serrana e com limiares de 6 e 8 anos | S2, S7, S15, S17, S19, S22, S30 |
 | `notebooks/validation/` | verificações com o Sentinel-2 em pontos amostrados (Parte A) e em células de 1 km (Parte C); colunas de CO do TROPOMI (Parte B) | S31, S32, S33 |

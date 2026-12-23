@@ -10,8 +10,8 @@ Catarina (Brasil) entre 2012 e 2025* e do relatório
 Fire INventory from NCAR (FINN; Wiedinmyer et al., 2011, 2023). O mesmo código monta um inventário do FINN para
 qualquer outra região.
 
-* **Endereço:** https://github.com/jessicajcss/FINN_SC; versão arquivada no Zenodo:
-  [10.5281/zenodo.24960339](https://doi.org/10.5281/zenodo.24960339).
+* **Endereço:** https://github.com/jessicajcss/FINN_SC; arquivo no Zenodo, com todas as versões:
+  [10.5281/zenodo.24960338](https://doi.org/10.5281/zenodo.24960338).
 * **Contato:** J. C. dos Santos Silva, jessica.jcss@gmail.com.
 * **Licença:** código e documentação sob a licença [MIT](LICENSE). Os dados seguem os termos dos provedores (FINN/NSF
   NCAR, MapBiomas, IBGE, NASA LP DAAC, ERA5-Land/Copernicus, NOAA).
@@ -36,7 +36,7 @@ Rscript install_r_packages.R                                  # R, só para a de
 python python/run_analysis.py --no-r     # sem --no-r, roda também o R (a sensibilidade anual leva cerca de 40 min)
 
 # 3. Conferência
-python -m pytest -q tests                # esperado: 142 passed
+python -m pytest -q tests                # esperado: 156 passed
 python tools/verify_manifest.py          # esperado: 148 files: OK 148
 ```
 
@@ -44,7 +44,7 @@ Atalhos: `make reproduce`, `./run_all.sh analysis` (Linux, macOS) ou `run_all.ba
 ficam em `results/tables/`, `results/figures/` e `results/logs/`. As cópias guardadas no repositório são as saídas
 publicadas, e `tools/verify_manifest.py` compara as suas com elas pela soma SHA-256 (`results/MANIFEST.sha256`).
 
-O `python/run_analysis.py` roda os scripts a01 a a20 e a22 a a25. Os scripts a21 e a26 a a31, os scripts das figuras do
+O `python/run_analysis.py` roda os scripts a01 a a20 e a22 a a25. Os scripts a21 e a26 a a32, os scripts das figuras do
 manuscrito da ES&T e os notebooks de validação rodam um a um, e o [`docs/results_map.pt-BR.md`](docs/results_map.pt-BR.md)
 os lista ao lado de cada tabela e figura.
 
@@ -104,7 +104,7 @@ FINN_SC/
 ├── data/external/                    MapBiomas, MCD64A1, ERA5-Land, ONI, IBGE, inventário de 2020
 ├── data/inputs/                      malha municipal de SC do IBGE de 2024
 ├── python/00_… 06_*.py               rota A em Python
-├── python/analysis/a01_… a31_*.py    rota B, um script por grupo de resultados (fig*.py: figuras dos manuscritos)
+├── python/analysis/a01_… a32_*.py    rota B, um script por grupo de resultados (fig*.py: figuras dos manuscritos)
 ├── python/finn_sc/                   funções comuns (unidades, datas, eventos, estatística, mapas)
 ├── python/run_analysis.py            rota B em um comando
 ├── R/                                rota A em R e a densidade kernel (R/analysis/kde_events.R)
@@ -114,7 +114,7 @@ FINN_SC/
 │                                     validation/ (verificações com Sentinel-2 e TROPOMI), gfas_check/, finn_check/,
 │                                     mapbiomas_c51/
 ├── tools/                            mapa da área de estudo, fluxograma, verificação BRAIN, verify_manifest.py
-├── tests/                            142 testes automáticos
+├── tests/                            156 testes automáticos
 ├── results/                          tabelas, figuras e registros de execução publicados (brain_2019/, brain_2020/: BRAIN)
 └── docs/                             métodos, procedência, dicionário de dados, mapa dos resultados, caderno de laboratório, handbook da validação
 ```

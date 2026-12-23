@@ -1,5 +1,35 @@
 # Changelog
 
+## 2026-12-23 (second entry): checks before submission
+
+Changes that followed a pre-submission review of the manuscript. The earlier results keep their values, except one
+estimate of the Sentinel-2 point check (third item).
+
+* `python/analysis/a32_presubmission_checks.py`, with six tables and its log: the ratio between FINN v1.5 and FINN v2.5
+  with MODIS detections in each year of 2012–2020 and its three factors (`finn15_v25_ratio_by_year.csv`; 1.24 to 3.05);
+  the detection sources joined at each possible date, also with the MODIS values multiplied by 1.25
+  (`splice_date_test.csv`); the exact p values of the 514 Spearman coefficients between annual series
+  (`spearman_exact_p.csv`, `spearman_exact_p_family_of_15.csv`); the July–November precipitation against the CO2 of the
+  same months and of the other months (`climate_matched_season.csv`); and the grassland recurrence within Serrana and
+  with thresholds of 6 and 8 years (`recurrence_within_serrana.csv`).
+* `python/finn_sc/stats.py`: `spearman_null_distribution` and `spearman_exact_p`, the exact permutation distribution of
+  Spearman's ρ for series without ties (2 to 16 values).
+* Sentinel-2 point check (cell A4 of the validation notebook, `partA_results/run_partA.py`): the share of the burned
+  land inside the FINN circles that MapBiomas Fire mapped now uses every labelled point of the 15 strata. Final set:
+  8.9% (2.4–19.9%); before, 9.0% (2.1–18.4%). The six `A_results_v3.csv` were written again; only this row changed.
+* `notebooks/validation/review_round4_checks.py`: joint bootstrap interval of the share of the burned area that
+  MapBiomas Fire mapped, with the two-phase estimator (9.8%, 5.5–16.0%, in the main group); contribution of each check
+  cell to the correction of the second phase; TROPOMI screening with the 626 days that have a FINN file as the main
+  case.
+* Figures 3 and 8 and the TOC graphic drawn again (`figures_est.py`, `toc_graphic_est.py`): exact p values in Figure 3,
+  the version ratio of each year in Figure 8 and its range in the TOC graphic.
+* 11 new tests (`tests/test_presubmission_checks.py`; 156 in all) and the manifest with the seven new tables and logs
+  (157 files).
+* `docs/results_map`, `docs/analysis`, `docs/lab_notebook`, the README files of `notebooks/validation/` and the handbook
+  page (`docs/validation_handbook.html`) follow the revised text.
+* `README.md`, `README.pt-BR.md` and `CITATION.cff` cite the Zenodo DOI of all versions (10.5281/zenodo.24960338),
+  which resolves to the latest release.
+
 ## 2026-12-23: update for the manuscript prepared for Environmental Science & Technology
 
 Everything added since the first public release, in one entry. The repository now also reproduces the tables, statistics

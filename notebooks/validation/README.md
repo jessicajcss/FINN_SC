@@ -596,3 +596,38 @@ one sentence of Section S32. Step 3 at the 105 points: the third reader judged 9
 and sided with A at 75; the two agreed at 76 of the 93 points both judged. B of step 3 equals the final label at 496 of
 the 566 points (420 of the 461 with one answer 9). Panel (c) of Figure 7
 counts the six comparable label sets of Table S32c (final labels, sets 1, 2 and 3, and the two of set 4).
+
+## Checks before submission (23 Dec 2026)
+
+`review_round4_checks.py`, run from `notebooks/validation/`, answers a pre-submission review. It changes no label and no
+estimate of `run_partC.py`.
+
+    python review_round4_checks.py      # outputs in partC_results/review_round4/ and partB_results/review_round4/
+
+Part C. The share of the burned area that MapBiomas Fire mapped is now reported with one estimator, the two-phase
+one, for the burned area and for the overlap with its burned pixels: 9.8% in the main group and 10.3% over all cells.
+A bootstrap of 20,000 replicates (seed 20261223) resamples the first-phase cells within year and stratum and computes
+the two totals from the same resample, which gives joint intervals of 5.5-16.0% and 6.1-16.3%. The replicates equal
+`valmath.two_phase_total` on the same resampled cells. The commission is not reported as a rate: 4.8% (-2.9 to 14.5%)
+in the main group, with the estimated overlap above the estimated mapped area in 2,195 of the 20,000 replicates.
+`C_correction_by_cell.csv` lists the contribution of each check cell of the main group to the correction of the second
+phase (906.9 km2 on 3,020.9 km2): 12 of the 33 cells contribute, and the three largest add 481.0 km2, 53.0% of the
+correction and 12.2% of the total. SI, Section S32, paragraphs "Estimator.", "Results.", "Additional checks." and
+"MapBiomas Fire estimators.".
+
+Part A. Cell A4 of the notebook (and `partA_results/run_partA.py`) estimated the share of the burned land inside the
+FINN circles that MapBiomas Fire mapped from the burned points only, with the record counts of the strata as weights,
+and left out the strata with fewer than two burned points. It now uses every labeled point of the 15 strata in both
+totals: a point judged unburned adds zero to the burned area and to its mapped part. Final set: 8.9% (2.4-19.9%), 275
+points; before, 9.0% (2.1-18.4%), 43 burned points. The six `A_results_v3.csv` were written again, and only this row
+changed. `A_mapped_share_by_label_set.csv` holds the five sets of Table S31d. SI, Section S31, paragraphs
+"Estimators." and "Results.", Table S31d.
+
+Part B. A day without a near-real-time FINN file has no FINN record, so its FINN emission is missing, not zero. The
+626 days with a valid mass balance and a FINN file are now the main case, with the percentiles that define the null
+days, the noise and the threshold computed on them: 301 null days, threshold 3.238e-3 mol m-2, one informative day for
+FINN with the flat profile (29 Aug 2019) and none otherwise; smallest detectable CO emission 89.9 kg/s at the median
+(p10 49.2, p90 165.7); FINN flat-profile rate 0.43 kg/s at the median (1.40 in July-September). With all 646 days the
+values are those of the section of 18 Dec. `B_days_with_finn_file.csv` holds both cases. SI, Section S33.
+
+`tests/test_presubmission_checks.py` reads the three output folders.

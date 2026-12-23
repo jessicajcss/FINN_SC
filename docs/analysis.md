@@ -7,7 +7,7 @@ Catarina into every table, statistic and figure of the manuscript (v5) and of th
 (v2). Provenance of each input: [`provenance.md`](provenance.md). Where each number is printed and
 which test checks it: [`results_map.md`](results_map.md).
 
-Sections 1 to 14 describe the steps a01 to a10. Section 15 lists the scripts added afterwards (a11 to a31) and the
+Sections 1 to 14 describe the steps a01 to a10. Section 15 lists the scripts added afterwards (a11 to a32) and the
 validation notebooks behind the manuscript prepared for Environmental Science & Technology, whose methods are in its
 Supporting Information.
 
@@ -185,11 +185,11 @@ archived records). Run: `python -m pytest -q tests` after `python python/run_ana
   from native forest, so the land-cover associations describe how the inventory distributes emissions and not
   fire behaviour.
 
-## 15. Scripts added after the first release (a11 to a31) and validation notebooks
+## 15. Scripts added after the first release (a11 to a32) and validation notebooks
 
 Each script states its question, inputs and outputs in its opening comment, and the Supporting Information (SI) of the
 manuscript prepared for Environmental Science & Technology gives the methods. Tables, figures and tests of each one:
-[`results_map.md`](results_map.md). `python/run_analysis.py` runs a11 to a20 and a22 to a25; a21 and a26 to a31 run one by
+[`results_map.md`](results_map.md). `python/run_analysis.py` runs a11 to a20 and a22 to a25; a21 and a26 to a32 run one by
 one.
 
 | Script or notebook | What it computes | SI section |
@@ -215,4 +215,5 @@ one.
 | `a29_review_round3.py` | direction of change across the switch of detection source, sums of the matched detections, scenarios restricted to 2012–2023 | S6, S17, S23, S30 |
 | `a30_species_ratio_2020.py` | why the FINN v1.5 / FINN v2.5 ratio differs between CO2, CO and PM2.5 | S17 |
 | `a31_roni_check.py` | the association with ENSO with the relative index (RONI) in place of the ONI | S7 |
+| `a32_presubmission_checks.py` | ratio between FINN v1.5 and FINN v2.5 and its three factors in each year of 2012–2020; detection sources joined at each possible date, also with the MODIS values multiplied by 1.25; exact p values of the Spearman coefficients between annual series; July–November precipitation against the CO2 of the same months and of the other months; grassland recurrence within Serrana and with thresholds of 6 and 8 years | S2, S7, S15, S17, S19, S22, S30 |
 | `notebooks/validation/` | Sentinel-2 checks at sampled points (Part A) and in 1 km cells (Part C); TROPOMI CO columns (Part B) | S31, S32, S33 |

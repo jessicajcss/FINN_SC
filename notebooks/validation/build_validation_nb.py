@@ -566,8 +566,10 @@ if LAB is not None:
         return pd.DataFrame(out).T
     T_F = pd.concat([finn_share(LF), finn_share(LF, "lc")])
     print("share of the FINN area that burned inside the window (area-weighted):\n", T_F.round(3))
-    B = LF[LF.label == 1].assign(yv=lambda d: d.AREA * (1 - d.mb_burned), xv=lambda d: d.AREA)
-    T_O = finn_share(B) if len(B) else None
+    # every labelled point enters both totals: a point judged unburned adds zero to the burned area and to the part of
+    # it that MapBiomas did not map, so each stratum weighs by how often its points burned
+    B = LF.assign(yv=lambda d: d.miss, xv=lambda d: d.AREA * d.label)
+    T_O = finn_share(B) if (LF.label == 1).any() else None
     if T_O is not None:
         print("share of the burned FINN area that MapBiomas did not map that year:\n", T_O.round(3))
     MBY = pd.read_csv(inp("results/tables/mapbiomas_state.csv")).set_index("year").mb       # km2, weights only

@@ -9,11 +9,14 @@ Sen, P. K. (1968) JASA 63, 1379-1389.                  (Sen slope)
 Holm, S. (1979) Scand. J. Statist. 6, 65-70.           (Holm step-down adjustment)
 Hamed, K. H.; Rao, A. R. (1998) J. Hydrol. 204, 182-196. (positive serial correlation inflates the
                                                        Mann-Kendall rejection rate; lag-1 check)
+van de Wiel, M. A.; Di Bucchianico, A. (2001) J. Statist. Plann. Inference 92, 133-145.
+                                                       (exact null distribution of Spearman's rho)
 """
 from __future__ import annotations
 
 import math
-from typing import Dict, Iterable
+from functools import lru_cache
+from typing import Dict, Iterable, Tuple
 
 import numpy as np
 
@@ -65,6 +68,59 @@ def holm(pvalues: Iterable[float]) -> np.ndarray:
     out = np.empty(m)
     out[order] = adj
     return out
+
+
+@lru_cache(maxsize=None)
+def spearman_null_distribution(n: int) -> Tuple[np.ndarray, int]:
+    """Exact null distribution of D = sum_i (i - pi(i))^2 over the n! permutations pi of n untied ranks.
+
+    Spearman's rho is 1 - 6 D / (n (n^2 - 1)), so the distribution of D is that of rho when the two series
+    have no ties and every pairing of their ranks is equally likely. The permutations are counted by a
+    dynamic programme over the sets of ranks already used (2^n states), with integer arithmetic; the counts
+    add to n!. Returns (probabilities of D = 0..Dmax, Dmax), with Dmax = n (n^2 - 1) / 3. Meant for n <= 16.
+    """
+    if not 2 <= n <= 16:
+        raise ValueError("the exact distribution is implemented for 2 <= n <= 16")
+    dmax = n * (n * n - 1) // 3
+    states = {0: [1] + [0] * dmax}
+    for i in range(n):
+        new: dict = {}
+        for mask, vec in states.items():
+            top = max(k for k, v in enumerate(vec) if v)
+            for j in range(n):
+                if mask >> j & 1:
+                    continue
+                d = (i - j) ** 2
+                tgt = new.get(mask | (1 << j))
+                if tgt is None:
+                    tgt = [0] * (dmax + 1)
+                    new[mask | (1 << j)] = tgt
+                for k in range(top + 1):
+                    if vec[k]:
+                        tgt[k + d] += vec[k]
+        states = new
+    counts = states[(1 << n) - 1]
+    if sum(counts) != math.factorial(n):
+        raise AssertionError("the permutation counts do not add to n!")
+    return np.array([c / math.factorial(n) for c in counts], float), dmax
+
+
+def spearman_exact_p(rho: float, n: int) -> float:
+    """Two-sided exact p-value of a Spearman coefficient of n pairs without ties.
+
+    p = P(|rho*| >= |rho|) under the permutation distribution of spearman_null_distribution. The
+    coefficient must correspond to an integer D (it does when neither series has ties); otherwise a
+    ValueError is raised, because the distribution with ties is another one.
+    """
+    pmf, dmax = spearman_null_distribution(int(n))
+    d = (1.0 - float(rho)) * n * (n * n - 1) / 6.0
+    dr = int(round(d))
+    if abs(d - dr) > 1e-6 or not 0 <= dr <= dmax:
+        raise ValueError("rho does not correspond to untied ranks (D = %.6f)" % d)
+    lo, hi = min(dr, dmax - dr), max(dr, dmax - dr)
+    if lo == hi:
+        return 1.0
+    return float(min(1.0, pmf[:lo + 1].sum() + pmf[hi:].sum()))
 
 
 def gini(x: Iterable[float]) -> float:

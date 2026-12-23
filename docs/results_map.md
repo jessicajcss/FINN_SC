@@ -9,7 +9,7 @@
 Manuscript: *Methodological choices rival interannual variability in satellite-based fire emission estimates for a
 subtropical region of southern Brazil* (in preparation for Environmental Science & Technology). Scripts are in
 `python/analysis/` unless a folder is given, tables in `results/tables/`, logs in `results/logs/` and figures in
-`results/figures/`. `python python/run_analysis.py` runs a01 to a20 and a22 to a25. The scripts a21 and a26 to a31, the
+`results/figures/`. `python python/run_analysis.py` runs a01 to a20 and a22 to a25. The scripts a21 and a26 to a32, the
 figure scripts and the notebooks of this section run one by one from the repository root (for example
 `python python/analysis/a26_review_checks.py`). Tests are in `tests/`; names without a file are in
 `test_results_golden.py`, and a dash means that no automated test reads the file.
@@ -50,6 +50,8 @@ The nine image files have the same MD5 sum as the images of the manuscript file 
 | S6 | Shares by municipality; municipal ranks of 2020 without the flagged events | `a23_est_v6_review.py` (block B), `a28_review_round2.py`, `a29_review_round3.py` | `screening_by_municipality.csv`, `municipal_2020_screening_ranks.csv` | `test_est_v6.py::test_screening_by_municipality` |
 | S7 | Tables S7a, S7b | `a06_climate_drivers.py` (predictors written by `gee/era5land_oni_fire_season.py`) | `climate_correlations.csv`; `data/external/era5land_oni_SC_fire_season_2012_2025.csv`; log `a06_climate_drivers.txt` | `test_climate` |
 | S7 | Check of the correlations with the relative index (RONI) | `a31_roni_check.py` | `climate_correlations_roni.csv`; `data/external/oni_roni_cpc_seasons_2012_2025.csv`; log `a31_roni_check.txt` | `test_enso_index.py` |
+| S7 | Exact p values of the Spearman coefficients between annual series (also in S2, S3, S15, S18, S19, S29 and S30); one family of 15 tests | `a32_presubmission_checks.py` (block C); `python/finn_sc/stats.py` | `spearman_exact_p.csv`, `spearman_exact_p_family_of_15.csv`; log `a32_presubmission_checks.txt` | `test_presubmission_checks.py::test_exact_p_table`, `::test_one_family_of_15_tests`, `::test_exact_distribution_published_value` |
+| S7 | Table S7e | `a32_presubmission_checks.py` (block D) | `climate_matched_season.csv` | `test_presubmission_checks.py::test_matched_season` |
 | S7 | Table S7c | `a15_v7_review.py` | `climate_version_robustness.csv` | `test_round20.py::test_climate_version_robustness` |
 | S7 | Table S7d | `a16_v71_review.py` | `climate_per_event.csv`, `climate_per_event_spearman.csv` | `test_round21.py::test_climate_per_event` |
 | S8 | Table S8 | `a07_landcover.py` | `landcover_municipal.csv`, `landcover_spearman.csv`, `landcover_sem.csv` | `test_landcover`, `test_round6.py::test_landcover_models_use_plain_log` |
@@ -67,6 +69,7 @@ The nine image files have the same MD5 sum as the images of the manuscript file 
 | S17 | Tables S17c, S17d | `a19_v72_followup.py` | `finn15_2020_continuation_rule.csv`, `forest_class_scenario.csv`, `forest_class_scenario_annual.csv` | `test_round22.py::test_continuation_rule_2020`, `::test_forest_class_scenario` |
 | S17 | Table S17e | `a28_review_round2.py`, `a29_review_round3.py` | `finn15_v25_2020_match_flow.csv`; logs `a28_review_round2.txt`, `a29_review_round3.txt` | — |
 | S17 | Table S17f | `a30_species_ratio_2020.py` | `finn15_v25_2020_species_decomposition.csv`, `finn15_v25_2020_species_by_vegetation.csv`, `finn15_v25_2020_species_per_co2_split.csv`; log `a30_species_ratio_2020.txt` | — |
+| S17 | Table S17g and the checks of the two-day rule | `a32_presubmission_checks.py` (blocks A and F) | `finn15_v25_ratio_by_year.csv`; log `a32_presubmission_checks.txt` | `test_presubmission_checks.py::test_version_ratio_by_year` |
 | S18 | Table S18 | `a12_gee_review_outputs.py` (`gee/mcd64a1_municipal_2012_2024.ipynb`) | `mcd64a1_comparison_state.csv`, `mcd64a1_comparison_summary.csv` | `test_round12.py::test_mcd64a1_state_series`, `::test_mcd64a1_summary` |
 | S18 | Table S18b | `a16_v71_review.py` | `area_ratio_screened.csv` | `test_round21.py::test_area_ratio_screened` |
 | S19 | Table S19 | `a12_gee_review_outputs.py` (`gee/era5land_serrana_monthly.ipynb`) | `climate_serrana_correlations.csv` | `test_round12.py::test_climate_serrana` |
@@ -76,6 +79,7 @@ The nine image files have the same MD5 sum as the images of the manuscript file 
 | S21 | Table S21 | `a14_validity_checks.py` | `finn_genveg_vs_mapbiomas.csv` | `test_round15.py::test_finn_class_vs_mapbiomas` |
 | S22 | Table S22 | `a13_recurrence_landcover.py`, `a14_validity_checks.py` | `recurrence_grid_2km.csv`, `recurrence_by_landcover.csv`, `recurrence_sem.csv`, `recurrence_sensitivity.csv`, `recurrence_robustness.csv` | `test_round14.py::test_recurrence_by_dominant_cover`, `::test_recurrence_spatial_error_models`, `::test_recurrence_sensitivity`, `test_round15.py::test_recurrence_robustness` |
 | S22 | Table S22b | `a22_recurrence_yearpaired.py` (`gee/mapbiomas_lulc_annual_2012_2025.ipynb`) | `recurrence_yearpaired_by_landcover.csv`, `recurrence_yearpaired_sem.csv` | `test_est_v6.py::test_recurrence_collection11` |
+| S22 | Table S22c | `a32_presubmission_checks.py` (block E) | `recurrence_within_serrana.csv` | `test_presubmission_checks.py::test_recurrence_within_serrana` |
 | S23 | Table S23 | `a14_validity_checks.py`, `a15_v7_review.py`, `a28_review_round2.py`, `a29_review_round3.py` | `emission_scenario_mapped_area.csv`, `emission_scenario_mapped_area_municipal.csv`, `year_ranks_mapped_area_scenarios.csv` | `test_round15.py::test_mapped_area_scenario`, `test_round20.py::test_municipal_scenario` |
 | S24 | Tables S24a to S24e | `notebooks/BRAIN_FINN_comparison_SC.ipynb` (2019 run: `BRAIN_FINN_comparison_SC_2019.ipynb`), `tools/brain_cells_and_finn15_check.py` | `results/brain_2019/tables/`, `results/brain_2020/tables/` | — |
 | S25 | Table S25 | `a18_exports.py` | `exports_2025_by_mesoregion.csv`, `exports_2025_by_municipality.csv` | `test_round22.py::test_exports_2025` |
@@ -90,15 +94,18 @@ The nine image files have the same MD5 sum as the images of the manuscript file 
 | S29 | Table S29b | `a26_review_checks.py` | `gfas_implied_area.csv` | `test_est_v6.py::test_review_checks` |
 | S30 | Table S30a | `a26_review_checks.py`, `a28_review_round2.py`, `a29_review_round3.py` | `review_log_metric.csv`, `sensor_year_ln_decomposition.csv`, `detection_source_switch_signs.csv` | `test_est_v6.py::test_review_checks` |
 | S30 | Table S30b | `a26_review_checks.py` | `climate_without_2024.csv` | `test_est_v6.py::test_review_checks` |
+| S30 | Detection sources joined with the MODIS values multiplied by 1.25; FINN v1.5 rows of Table S30a | `a32_presubmission_checks.py` (blocks A and B) | `splice_date_test.csv`, `finn15_v25_ratio_by_year.csv` | `test_presubmission_checks.py::test_joined_detection_sources`, `::test_version_ratio_by_year` |
 | S30 | Tables S30c, S30d | `a27_review_extensions.py` | `recurrence_without_2024.csv`, `factorial_ensemble.csv`, `factorial_variance_shares.csv` | `test_est_v6.py::test_review_extensions` |
 | S30 | Table S30e | `a28_review_round2.py` | `factorial_variance_shares_sentinel2_level.csv` | — |
 | S31 | Tables S31a to S31d | Part A of `notebooks/validation/validation_S2_TROPOMI.ipynb`; `notebooks/validation/partA_results/` (`strata_table_partA.py`, `agreement_tables_partA.py`, `run_partA.py`) | `notebooks/validation/partA_results/outputs/agreement/`, `notebooks/validation/partA_results/outputs/A_labels_v3*/A_results_v3.csv`; the mapped area of Table S31b is that of `mapbiomas_state.csv` | `test_valmath.py` (formulas) |
+| S31 | Share mapped by MapBiomas Fire in Table S31d, by label set | cell A4 of the notebook (`run_partA.py`); `notebooks/validation/review_round4_checks.py` | `notebooks/validation/partC_results/review_round4/A_mapped_share_by_label_set.csv` | `test_presubmission_checks.py::test_mapbiomas_share_interval` |
 | S32 | Tables S32a, S32b | `notebooks/validation/partC_results/scripts/run_partC.py` | `notebooks/validation/partC_results/design/C_population_v2.csv`; `notebooks/validation/partC_results/results_third_reader_confirmed/` | `test_valmath.py` (formulas) |
 | S32 | Tables S32c, S32d and the three labeling steps | `notebooks/validation/partC_results/scripts/reteste_B.py` | `notebooks/validation/partC_results/reteste_B/results/` (`C_label_sets_ratio.csv`, `C_table_A_by_B_first_session.csv`, `C_table_A_by_B_second_session.csv`, `C_three_steps_points.csv`, `reteste_B_summary.txt`) | — |
 | S32 | Table S32e and the specific agreement | `notebooks/validation/review_round3_checks.py` | `notebooks/validation/partC_results/review_round3/` | — |
+| S32 | Joint interval of the share mapped by MapBiomas Fire; correction of the second phase by check cell | `notebooks/validation/review_round4_checks.py` | `notebooks/validation/partC_results/review_round4/` (`C_mapbiomas_share_interval.csv`, `C_correction_by_cell.csv`) | `test_presubmission_checks.py::test_mapbiomas_share_interval` |
 | S32 | Influence of each check cell; coverage of the intervals | `notebooks/validation/partC_results/scripts/review_round2_checks.py`, `bootstrap_mc_check.py` | `notebooks/validation/partC_results/review_round2/`, `bootstrap_check/` | — |
 | S32 | Protocol, guide, labeling pages and labels | — | `notebooks/validation/partC_results/partC_labelling_share/` | — |
-| S33 | TROPOMI CO columns | Part B of `notebooks/validation/validation_S2_TROPOMI.ipynb`; `notebooks/validation/valmath.py`, `review_round3_checks.py` | `notebooks/validation/partB_results/` (`B_days.csv`, `B_settings.json`, `B_slopes.csv`, `B_wind.csv`, `B_goes16_hourly_frp.csv`), `partB_results/review_round3/` | `test_valmath.py` (formulas) |
+| S33 | TROPOMI CO columns | Part B of `notebooks/validation/validation_S2_TROPOMI.ipynb`; `notebooks/validation/valmath.py`, `review_round3_checks.py`, `review_round4_checks.py` (days with a FINN file) | `notebooks/validation/partB_results/` (`B_days.csv`, `B_settings.json`, `B_slopes.csv`, `B_wind.csv`, `B_goes16_hourly_frp.csv`), `partB_results/review_round3/`, `partB_results/review_round4/` | `test_valmath.py` (formulas) |
 
 ## Article v3.2, supplementary material v3.1 and inventory report v4.1
 

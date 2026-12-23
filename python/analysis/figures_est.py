@@ -16,7 +16,7 @@ notebooks/validation/partC_results/scripts/fig7_partC.py and the TOC graphic by 
 Inputs (read only): results/tables/series_state_all_products.csv, municipal_events_by_year.csv, municipal_<year>.csv,
 kde_<year>_grid.csv, recurrence_grid_2km.csv, recurrence_by_landcover.csv, recurrence_robustness.csv,
 climate_correlations.csv, mapbiomas_state.csv, sensitivity_factors.csv, forest_class_scenario_annual.csv,
-finn15_v25_2020_records.csv; notebooks/validation/partC_results/reteste_B/results/C_label_sets_ratio.csv; the records and
+finn15_v25_ratio_by_year.csv; notebooks/validation/partC_results/reteste_B/results/C_label_sets_ratio.csv; the records and
 the climate table of config (inputs.records, inputs.climate); the municipal mesh and the mesoregions of config
 (inputs.municipalities_shp, municipalities).
 Usage: python figures_est.py [out_dir]   (default: results/figures)"""
@@ -33,6 +33,7 @@ from scipy import stats
 from scipy.stats import spearmanr
 from _setup import CFG, TAB, FIG, path, load_records
 from finn_sc import figcheck
+from finn_sc.stats import holm, spearman_exact_p
 
 FS = 8                                          # smallest text size, in points, at the size of the figure
 RC_BARS = {"font.family": "DejaVu Sans", "font.size": FS, "axes.titlesize": FS, "savefig.dpi": 400,
@@ -88,9 +89,13 @@ def fig8(out=FIG):
     # ---------------------------------------------------------------- values
     F = pd.read_csv(TAB / "sensitivity_factors.csv"); FC = pd.read_csv(TAB / "forest_class_scenario_annual.csv")
     F = pd.concat([F, pd.DataFrame({"item": "forest_class", "year": FC.year, "value": FC.scenario_vs_reported})])
-    v15 = pd.read_csv(TAB / "finn15_v25_2020_records.csv")
+    # FINN v1.5 over FINN v2.5 in each year of 2012-2020 (a32), with MODIS detections in both and against MODIS+VIIRS
+    VR = pd.read_csv(TAB / "finn15_v25_ratio_by_year.csv")
     m25 = REC[(REC.year == 2020) & (REC.sensor == "MODIS") & (REC.version == "v2.5")].CO2.sum()
-    F = pd.concat([F, pd.DataFrame({"item": ["finn_v15_modis"], "year": [2020], "value": [v15.CO2.sum() / m25]})])
+    assert abs(VR.set_index("year").CO2_v25_modis_t[2020] - m25) < 1e-6 * m25
+    F = F[~F.item.isin(["finn_v15", "finn_v15_modis"])]
+    F = pd.concat([F, pd.DataFrame({"item": "finn_v15_modis", "year": VR.year, "value": VR.ratio_all_over_v25_modis}),
+                   pd.DataFrame({"item": "finn_v15", "year": VR.year, "value": VR.ratio_all_over_v25_modis_viirs})])
     CR = pd.read_csv(CRES).set_index("label_set").finn_over_T    # main group, 2020-2022, one ratio per label set
     r_prim = float(CR["final labels (primary)"])
     oth = CR.drop("final labels (primary)")
@@ -104,8 +109,8 @@ def fig8(out=FIG):
     # ---------------------------------------------------------------- Figure 8
     rows = [("interannual", "Interannual variability\n(annual CO$_2$ / 2012–2025 mean)", GREY),
             ("modis_only", "MODIS only instead of MODIS+VIIRS\n(2012–2023)", BLUE),
-            ("finn_v15_modis", "FINN v1.5 instead of v2.5,\nboth MODIS (2020)", BLUE),
-            ("finn_v15", "FINN v1.5 (MODIS) instead of\nv2.5 MODIS+VIIRS (2020)", BLUE),
+            ("finn_v15_modis", "FINN v1.5 instead of v2.5,\nboth MODIS (2012–2020)", BLUE),
+            ("finn_v15", "FINN v1.5 (MODIS) instead of\nv2.5 MODIS+VIIRS (2012–2020)", BLUE),
             ("forest_class", "Scenario: tropical forest class\n(FINN v2.5 parameters, 2012–2025)", SCEN),
             ("sentinel2", "Scenario: FINN area / 1.76, from the\nSentinel-2 check (2020–2022 cells)", SCEN),
             ("mapbiomas_area", "Scenario: MapBiomas Fire area\ninstead of FINN area (2012–2024)", SCEN),
@@ -231,10 +236,14 @@ def fig3(out=FIG):
                                 (axs[1], x2, 'Mean ONI (JAS, ASO, and SON)', ORANGE, 'ONI_fs')):
         ax.scatter(x[~prov], yv[~prov], s=26, color=col, edgecolor='white', linewidth=1.0, zorder=3)
         ax.scatter(x[prov], yv[prov], s=26, facecolor='white', edgecolor=col, linewidth=1.2, zorder=3)
-        c = CR[(CR.resposta == 'eventos') & (CR.preditor == key)].iloc[0]
+        # p values from the exact permutation distribution of rho (14 and 12 years without ties); Holm adjustment
+        # across the five predictors of a06
+        ce = CR[CR.resposta == 'eventos'].reset_index(drop=True)
+        pe = np.array([spearman_exact_p(r_, int(n_)) for r_, n_ in zip(ce.rho, ce.n)]); he = holm(pe)
+        c = ce[ce.preditor == key].iloc[0]; k_ = int(ce.index[ce.preditor == key][0])
         keep = [y for y in D.index if y not in (2015, 2023)]
-        r12, p12 = spearmanr(yv.loc[keep], x.loc[keep])
-        boxes_txt[ax] = ax.text(0.02, 0.02, f'\u03c1 = {num(c.rho, 2)} (p = {num(c.p, 3)}; Holm: {num(c.p_holm, 3)})\n'
+        r12 = spearmanr(yv.loc[keep], x.loc[keep])[0]; p12 = spearman_exact_p(r12, len(keep))
+        boxes_txt[ax] = ax.text(0.02, 0.02, f'\u03c1 = {num(c.rho, 2)} (p = {num(pe[k_], 3)}; Holm: {num(he[k_], 3)})\n'
                                 f'first differences: \u03c1 = {num(c.rho_dif, 2)}\nwithout 2015, 2023:\n\u03c1 = {num(r12, 2)} '
                                 f'(p = {num(p12, 3)})', transform=ax.transAxes, ha='left', va='bottom', fontsize=8,
                                 color=INK, linespacing=1.25)
